@@ -222,15 +222,6 @@ const rawMenu = {
           tags: ["VG"],
           photos: ["salade-du-moine"],
         }),
-        item({
-          id: "salade-betteraves",
-          fr: "Salade betteraves",
-          en: "Beetroot salad",
-          dFr: "Mélange de salade aux betteraves arrosé d'huile d'olive, orange et miel, avec du fromage feta et des noix.",
-          dEn: "Beetroot salad dressed with olive oil, orange and honey, with feta and walnuts.",
-          price: 12,
-          tags: ["V"],
-        }),
       ],
     },
     {
