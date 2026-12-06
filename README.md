@@ -87,6 +87,7 @@ The site runs on Cloudflare Workers through [`@opennextjs/cloudflare`](https://o
 3. Set the variables (see `.env.example`) under Settings → Build → Variables and secrets. They are inlined at **build** time, so they must be build variables:
    - `NEXT_PUBLIC_SITE_URL`: the final domain, e.g. `https://maison-l.fr` (canonical URLs, sitemap, OG). Defaults to that value when unset.
    - `RESERVATION_URL`: the online booking link, if any. When empty, every "Réserver" button calls the restaurant.
+   - `NEXT_PUBLIC_RESERVATIONS_URL`: base URL of the reservations platform (repo `HadyCloud/reservations`), e.g. `https://reservations.<account>.workers.dev`. When set, the home page shows the booking form (section `#reserver`, before "Infos") and every "Réserver" button scrolls to it. The platform only shows the form on the addresses declared for Maison L in its admin (site URL + preview URL).
 4. Add the custom domain under Settings → Domains & Routes.
 
 Local checks: `pnpm cf:preview` builds and serves the site in the Workers runtime (workerd) on <http://localhost:8787>; `pnpm cf:deploy` deploys from your machine (after `pnpm exec wrangler login`).

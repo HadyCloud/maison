@@ -10,6 +10,8 @@ import { MapPlan } from "./MapPlan";
 /** Last section of the home page, the target of the "Infos" link in the top bar: map, address, phone, hours. */
 export function Info({ dict }: { dict: Dictionary }) {
   const i = dict.info;
+  // The booking form sits just above (section #reserver) when the reservations platform is set up.
+  const onlineHref = site.reservations.url ? "#reserver" : site.reservationUrl;
   return (
     <section
       id="infos"
@@ -67,9 +69,9 @@ export function Info({ dict }: { dict: Dictionary }) {
                   >
                     {site.phone.primary.display}
                   </a>
-                  {site.reservationUrl && (
+                  {onlineHref && (
                     <div className="mt-3">
-                      <ButtonLink href={site.reservationUrl} variant="fill" testId="reserve-online">
+                      <ButtonLink href={onlineHref} variant="fill" testId="reserve-online">
                         {i.online}
                       </ButtonLink>
                     </div>
