@@ -31,10 +31,10 @@
     "assets:logo": "node scripts/logo.ts"
   },
   "dependencies": {
-    "@opennextjs/cloudflare": "^1.20.17",
+    "@opennextjs/cloudflare": "^1.20.20",
     "lenis": "1.3.27",
     "motion": "14.4.0",
-    "next": "16.4.2",
+    "next": "16.4.6",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "zod": "4.6.7"
