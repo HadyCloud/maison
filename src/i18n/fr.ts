@@ -71,9 +71,9 @@ export const fr = {
     closed: "Fermé",
     hoursNote: "Horaires indicatifs, à confirmer par téléphone.",
     privatisation: {
-      label: "Privatisation",
+      label: "Privatisation ou réservation",
       line: "Jusqu'à 120 invités · privatisation partielle ou totale · *soirées lounge*",
-      cta: "Demander une privatisation",
+      cta: "Réserver",
     },
     amenities: ["Terrasse", "Accès PMR", "Climatisation"],
   },

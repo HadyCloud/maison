@@ -96,7 +96,7 @@ export function Info({ dict }: { dict: Dictionary }) {
                   <Emphasis text={i.privatisation.line} />
                 </p>
               </div>
-              <div className="hidden shrink-0 self-start md:block md:self-center">
+              <div className="shrink-0 self-start md:self-center">
                 <ButtonLink href={bookingHref()} variant="outline" testId="privatisation-cta">
                   {i.privatisation.cta}
                 </ButtonLink>

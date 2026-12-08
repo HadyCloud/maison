@@ -4,6 +4,7 @@ import { useMotionValueEvent, useScroll } from "motion/react";
 import { useState } from "react";
 import { TransitionLink } from "@/components/motion/TransitionLink";
 import { Logo } from "@/components/ui/Logo";
+import { bookingHref } from "@/config/site";
 import { type Dictionary, routes } from "@/i18n";
 import { cn } from "@/lib/format";
 import { LangToggle } from "./LangToggle";
@@ -35,13 +36,14 @@ export function Header({ dict }: { dict: Dictionary }) {
             aria-label={dict.a11y.home}
             className="flex items-center text-fg"
           >
-            <Logo className="w-[176px] sm:w-[220px] lg:w-[236px] xl:w-[300px]" />
+            <Logo className="w-[176px] max-[359px]:w-[146px] sm:w-[220px] lg:w-[236px] xl:w-[300px]" />
           </TransitionLink>
 
-          <LangToggle dict={dict} className="lg:order-3" />
+          {/* Below 360px (small phones), logo, languages and links are tightened so both rows fit. */}
+          <LangToggle dict={dict} className="max-[359px]:gap-1.5 max-[359px]:tracking-[0.15em] lg:order-3" />
 
           <nav aria-label={dict.a11y.primaryNav} className="col-span-2 lg:order-2 lg:col-auto lg:ml-auto">
-            <ul className="flex h-11 items-center justify-between border-fg/20 border-t text-[0.6875rem] uppercase tracking-[0.22em] lg:h-auto lg:justify-start lg:gap-10 lg:border-0 lg:text-[0.8125rem] lg:tracking-[0.3em] xl:gap-14">
+            <ul className="flex h-11 items-center justify-between border-fg/20 border-t text-[0.6875rem] uppercase tracking-[0.22em] max-[359px]:tracking-[0.12em] lg:h-auto lg:justify-start lg:gap-10 lg:border-0 lg:text-[0.8125rem] lg:tracking-[0.3em] xl:gap-14">
               {navItems(dict).map((item) => (
                 <li key={item.href}>
                   <TransitionLink
@@ -56,6 +58,20 @@ export function Header({ dict }: { dict: Dictionary }) {
                   </TransitionLink>
                 </li>
               ))}
+              <li>
+                {/* Same look as ButtonLink "fill", sized for the nav row. */}
+                <TransitionLink
+                  href={bookingHref()}
+                  data-testid="nav-reserve"
+                  className="group/btn relative inline-flex min-h-9 items-center overflow-hidden border border-fg bg-fg px-3.5 text-surface transition-colors duration-700 ease-house hover:text-fg focus-visible:text-fg max-[359px]:px-2.5 lg:min-h-10 lg:px-5"
+                >
+                  <span
+                    aria-hidden="true"
+                    className="absolute inset-0 origin-bottom scale-y-0 bg-surface transition-transform duration-700 ease-house group-hover/btn:scale-y-100 group-focus-visible/btn:scale-y-100"
+                  />
+                  <span className="relative">{dict.nav.reserve}</span>
+                </TransitionLink>
+              </li>
             </ul>
           </nav>
         </div>

@@ -72,9 +72,9 @@ export const en = {
     closed: "Closed",
     hoursNote: "Hours given as a guide. Please confirm by phone.",
     privatisation: {
-      label: "Private hire",
+      label: "Private hire or booking",
       line: "Up to 120 guests · partial or full private hire · *lounge evenings*",
-      cta: "Request private hire",
+      cta: "Book",
     },
     amenities: ["Terrace", "Step-free access", "Air conditioning"],
   },
