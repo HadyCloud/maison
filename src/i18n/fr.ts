@@ -77,6 +77,17 @@ export const fr = {
     },
     amenities: ["Terrasse", "Accès PMR", "Climatisation"],
   },
+  reservation: {
+    label: "Réservation",
+    title: "Réserver *une table*",
+    lead: "Choisissez le jour, l'heure et le nombre de couverts : le restaurant confirme votre demande par email.",
+    points: [
+      "Réponse du restaurant par email",
+      "Anniversaire, allergies : laissez une note",
+      "Groupes et privatisation sur demande",
+    ],
+    frameTitle: "Formulaire de réservation de Maison L",
+  },
   footer: {
     sister: "La maison sœur\u00a0: Za'atar, boulangerie libanaise, 139 rue des Postes, 59000 Lille.",
     allergens: "Allergènes",

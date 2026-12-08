@@ -16,7 +16,7 @@ export type Weekday = 0 | 1 | 2 | 3 | 4 | 5 | 6; // 0 = Sunday (JS convention)
 /** "HH:MM" 24h. A close time ≤ open time means "after midnight". */
 export type ServiceWindow = { readonly open: string; readonly close: string };
 
-export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://maison-l.fr";
+export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://restaurantmaisonl.fr";
 
 export const site = {
   name: "Maison L",
@@ -138,6 +138,15 @@ export const site = {
   /** Online booking (env RESERVATION_URL, see next.config.ts). Falls back to tel: when unset. */
   reservationUrl: process.env.NEXT_PUBLIC_RESERVATION_URL || null,
 
+  /**
+   * Reservations platform (HadyCloud/reservations). When NEXT_PUBLIC_RESERVATIONS_URL is set at build time,
+   * the home page shows the booking form (section #reserver) and every "Réserver" button points to it.
+   */
+  reservations: {
+    url: (process.env.NEXT_PUBLIC_RESERVATIONS_URL || "").replace(/\/+$/, "") || null,
+    slug: "maison-l",
+  },
+
   social: {
     instagram: "https://www.instagram.com/maison_l.lille/",
     facebook: "https://www.facebook.com/profile.php?id=100093612533232",
@@ -196,6 +205,8 @@ export function telHref(): string {
   return `tel:${site.phone.primary.value}`;
 }
 
+/** Where "Réserver" buttons go: the booking section when the platform is set up, else the booking URL or the phone. */
 export function bookingHref(): string {
+  if (site.reservations.url) return "/#reserver";
   return site.reservationUrl ?? telHref();
 }

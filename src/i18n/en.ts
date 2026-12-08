@@ -78,6 +78,17 @@ export const en = {
     },
     amenities: ["Terrace", "Step-free access", "Air conditioning"],
   },
+  reservation: {
+    label: "Booking",
+    title: "Book *a table*",
+    lead: "Pick the day, the time and the number of guests: the restaurant confirms your request by email.",
+    points: [
+      "Reply from the restaurant by email",
+      "Birthday, allergies: leave a note",
+      "Groups and private hire on request",
+    ],
+    frameTitle: "Maison L booking form",
+  },
   footer: {
     sister: "The sister house: Za'atar, Lebanese bakery, 139 rue des Postes, 59000 Lille.",
     allergens: "Allergens",
