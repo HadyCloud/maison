@@ -18,7 +18,7 @@ Checked online on 20 Oct 2026.
 | 9 | **Host** | Cloudflare, Inc. (footer small print) | Assumes deployment on Cloudflare Workers. Change `site.legal.host` if hosted elsewhere, and check the registered address on cloudflare.com. |
 | 10 | **TikTok** | Not linked (`social.tiktok: null`) | No account found for "Maison L Lille". |
 | 11 | **Za'atar** (sister bakery) | Footer line without a link (`sister.url: null`) | Nothing found online. Send the URL or address. |
-| 12 | **Site URL** | `https://maison-l.fr` (placeholder) | Set `NEXT_PUBLIC_SITE_URL` to the real domain (canonical, sitemap, OG). |
+| 12 | **Site URL** | `https://restaurantmaisonl.fr` | ✅ Confirmed (Dec 2026): the site is live on this domain. It is the default of `NEXT_PUBLIC_SITE_URL`. |
 
 ## 2. Menu (`src/content/menu.ts`)
 

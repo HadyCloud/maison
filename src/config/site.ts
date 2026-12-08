@@ -16,7 +16,7 @@ export type Weekday = 0 | 1 | 2 | 3 | 4 | 5 | 6; // 0 = Sunday (JS convention)
 /** "HH:MM" 24h. A close time ≤ open time means "after midnight". */
 export type ServiceWindow = { readonly open: string; readonly close: string };
 
-export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://maison-l.fr";
+export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://restaurantmaisonl.fr";
 
 export const site = {
   name: "Maison L",
