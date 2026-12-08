@@ -73,7 +73,7 @@ export const fr = {
     privatisation: {
       label: "Privatisation",
       line: "Jusqu'à 120 invités · privatisation partielle ou totale · *soirées lounge*",
-      cta: "Appeler pour privatiser",
+      cta: "Demander une privatisation",
     },
     amenities: ["Terrasse", "Accès PMR", "Climatisation"],
   },

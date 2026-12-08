@@ -139,11 +139,15 @@ export const site = {
   reservationUrl: process.env.NEXT_PUBLIC_RESERVATION_URL || null,
 
   /**
-   * Reservations platform (HadyCloud/reservations). When NEXT_PUBLIC_RESERVATIONS_URL is set at build time,
-   * the home page shows the booking form (section #reserver) and every "Réserver" button points to it.
+   * Reservations platform (HadyCloud/reservations): the home page shows its booking form (section #reserver)
+   * and every booking button points to it. NEXT_PUBLIC_RESERVATIONS_URL (build variable) overrides the address,
+   * e.g. a local platform for tests.
    */
   reservations: {
-    url: (process.env.NEXT_PUBLIC_RESERVATIONS_URL || "").replace(/\/+$/, "") || null,
+    url: (process.env.NEXT_PUBLIC_RESERVATIONS_URL || "https://reservations.hadyjomaa0.workers.dev").replace(
+      /\/+$/,
+      "",
+    ),
     slug: "maison-l",
   },
 

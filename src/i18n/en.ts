@@ -74,7 +74,7 @@ export const en = {
     privatisation: {
       label: "Private hire",
       line: "Up to 120 guests · partial or full private hire · *lounge evenings*",
-      cta: "Call to book the room",
+      cta: "Request private hire",
     },
     amenities: ["Terrace", "Step-free access", "Air conditioning"],
   },

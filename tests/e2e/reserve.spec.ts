@@ -1,11 +1,13 @@
 import { expect, test } from "@playwright/test";
 import { expectNoA11yViolations } from "./axe";
 
-/** Reservations platform (section #reserver) when set at build time, else the booking URL or the phone. */
-const PLATFORM = process.env.NEXT_PUBLIC_RESERVATIONS_URL?.replace(/\/+$/, "") || null;
-const BOOKING = PLATFORM ? "/#reserver" : process.env.NEXT_PUBLIC_RESERVATION_URL || "tel:+33955316701";
+/** Reservations platform shown in section #reserver (same default as src/config/site.ts). */
+const PLATFORM = (
+  process.env.NEXT_PUBLIC_RESERVATIONS_URL || "https://reservations.hadyjomaa0.workers.dev"
+).replace(/\/+$/, "");
+const BOOKING = "/#reserver";
 
-test("reservation links point to the booking URL or the phone", async ({ page }) => {
+test("reservation links point to the booking section, the phone stays a phone link", async ({ page }) => {
   await page.goto("/", { waitUntil: "networkidle" });
   await expect(page.getByTestId("hero-reserve")).toHaveAttribute("href", BOOKING);
 
@@ -14,6 +16,9 @@ test("reservation links point to the booking URL or the phone", async ({ page })
     .getByRole("link", { name: "Infos" })
     .click();
   await expect(page.locator("#infos")).toBeInViewport({ ratio: 0.2 });
+  await expect(page.getByTestId("reserve-online")).toHaveAttribute("href", "#reserver");
+  await expect(page.getByTestId("privatisation-cta")).toHaveAttribute("href", BOOKING);
+  await expect(page.getByTestId("privatisation-cta")).toHaveText("Demander une privatisation");
   await expect(page.getByTestId("reserve-phone")).toHaveAttribute("href", "tel:+33955316701");
   await expect(page.getByTestId("reserve-phone")).toHaveText("09 55 31 67 01");
   await expect(page.getByRole("link", { name: /Itinéraire/ }).first()).toHaveAttribute(
@@ -23,13 +28,9 @@ test("reservation links point to the booking URL or the phone", async ({ page })
   await expectNoA11yViolations(page);
 });
 
-test("booking section embeds the reservations platform only when it is configured", async ({ page }) => {
+test("booking section embeds the reservations platform", async ({ page }) => {
   await page.goto("/", { waitUntil: "networkidle" });
   const section = page.locator("#reserver");
-  if (!PLATFORM) {
-    await expect(section).toHaveCount(0);
-    return;
-  }
   await page.getByTestId("hero-reserve").click();
   await expect(section).toBeInViewport({ ratio: 0.2 });
   const src = await section.locator("iframe").getAttribute("src");

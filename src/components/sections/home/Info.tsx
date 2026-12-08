@@ -3,7 +3,7 @@ import { Arcade } from "@/components/ui/Arcade";
 import { ButtonLink } from "@/components/ui/ButtonLink";
 import { Emphasis } from "@/components/ui/Emphasis";
 import { SocialLinks } from "@/components/ui/SocialLinks";
-import { site, telHref } from "@/config/site";
+import { bookingHref, site, telHref } from "@/config/site";
 import type { Dictionary } from "@/i18n";
 import { MapPlan } from "./MapPlan";
 
@@ -97,7 +97,7 @@ export function Info({ dict }: { dict: Dictionary }) {
                 </p>
               </div>
               <div className="hidden shrink-0 self-start md:block md:self-center">
-                <ButtonLink href={telHref()} variant="outline">
+                <ButtonLink href={bookingHref()} variant="outline" testId="privatisation-cta">
                   {i.privatisation.cta}
                 </ButtonLink>
               </div>

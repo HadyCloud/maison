@@ -84,10 +84,10 @@ The site runs on Cloudflare Workers through [`@opennextjs/cloudflare`](https://o
    - Build command: `npx opennextjs-cloudflare build`
    - Deploy command: `npx opennextjs-cloudflare deploy`
    - Non-production branches (preview): `npx opennextjs-cloudflare upload`
-3. Set the variables (see `.env.example`) under Settings → Build → Variables and secrets. They are inlined at **build** time, so they must be build variables:
-   - `NEXT_PUBLIC_SITE_URL`: the site's domain (canonical URLs, sitemap, OG). Defaults to `https://restaurantmaisonl.fr`, where the site is live; set it only to override.
-   - `RESERVATION_URL`: the online booking link, if any. When empty, every "Réserver" button calls the restaurant.
-   - `NEXT_PUBLIC_RESERVATIONS_URL`: base URL of the reservations platform (repo `HadyCloud/reservations`), e.g. `https://reservations.<account>.workers.dev`. When set, the home page shows the booking form (section `#reserver`, before "Infos") and every "Réserver" button scrolls to it. The platform only shows the form on the addresses declared for Maison L in its admin (site URL + preview URL).
+3. Variables (see `.env.example`) are optional: the defaults below are the live values. They are inlined at **build** time, so an override must be a build variable (Settings → Build → Variables and secrets); the Worker's runtime "Variables and Secrets" have no effect on them:
+   - `NEXT_PUBLIC_SITE_URL`: the site's domain (canonical URLs, sitemap, OG). Defaults to `https://restaurantmaisonl.fr`, where the site is live.
+   - `NEXT_PUBLIC_RESERVATIONS_URL`: base URL of the reservations platform (repo `HadyCloud/reservations`). Defaults to the live platform, `https://reservations.hadyjomaa0.workers.dev`; override it to point to another one, e.g. a local platform when running the e2e tests. The home page shows its booking form (section `#reserver`, before "Infos"), and "Réserver une table", "Réserver en ligne" and "Demander une privatisation" lead to it. The platform only shows the form on the addresses declared for Maison L in its admin.
+   - `RESERVATION_URL`: an external booking link. Unused while the reservations platform is configured.
 4. Add the custom domain under Settings → Domains & Routes.
 
 Local checks: `pnpm cf:preview` builds and serves the site in the Workers runtime (workerd) on <http://localhost:8787>; `pnpm cf:deploy` deploys from your machine (after `pnpm exec wrangler login`).
