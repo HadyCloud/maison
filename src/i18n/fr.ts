@@ -80,9 +80,9 @@ export const fr = {
   reservation: {
     label: "Réservation",
     title: "Réserver *une table*",
-    lead: "Choisissez le jour, l'heure et le nombre de couverts : le restaurant confirme votre demande par email.",
+    lead: "Choisissez le jour, l'heure et le nombre de couverts : votre table est confirmée tout de suite, par email.",
     points: [
-      "Réponse du restaurant par email",
+      "Confirmation immédiate par email",
       "Anniversaire, allergies : laissez une note",
       "Groupes et privatisation sur demande",
     ],

@@ -81,9 +81,9 @@ export const en = {
   reservation: {
     label: "Booking",
     title: "Book *a table*",
-    lead: "Pick the day, the time and the number of guests: the restaurant confirms your request by email.",
+    lead: "Pick the day, the time and the number of guests: your table is confirmed right away, by email.",
     points: [
-      "Reply from the restaurant by email",
+      "Instant confirmation by email",
       "Birthday, allergies: leave a note",
       "Groups and private hire on request",
     ],
