@@ -144,10 +144,7 @@ export const site = {
    * e.g. a local platform for tests.
    */
   reservations: {
-    url: (process.env.NEXT_PUBLIC_RESERVATIONS_URL || "https://reservations.hadyjomaa0.workers.dev").replace(
-      /\/+$/,
-      "",
-    ),
+    url: (process.env.NEXT_PUBLIC_RESERVATIONS_URL || "https://locabey.com").replace(/\/+$/, ""),
     slug: "maison-l",
   },
 
