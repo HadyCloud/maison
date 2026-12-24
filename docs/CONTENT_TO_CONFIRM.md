@@ -1,6 +1,6 @@
 # Content to confirm with Jalal & Layal
 
-Everything here is published with a `confirmed: false` / `priceConfirmed: false` / `approved: false` flag in code.
+Everything here is published with a `confirmed: false` / `approved: false` flag in code.
 Checked online on 20 Oct 2026.
 
 ## 1. Priority — practical information
@@ -20,9 +20,9 @@ Checked online on 20 Oct 2026.
 | 11 | **Za'atar** (sister bakery) | Footer line without a link (`sister.url: null`) | Nothing found online. Send the URL or address. |
 | 12 | **Site URL** | `https://restaurantmaisonl.fr` | ✅ Confirmed (Dec 2026): the site is live on this domain. It is the default of `NEXT_PUBLIC_SITE_URL`. |
 
-## 2. Menu (`src/content/menu.ts`)
+## 2. Menu (`content/carte.json`)
 
-- **Menu and prices** now come from the printed menu supplied by Jalal (Nov 2026); every price is `priceConfirmed: true`.
+- **Menu and prices** now come from the printed menu supplied by Jalal (Nov 2026): every price is confirmed.
 - **Prices that differ between sources** (seed = Deliveroo):
   - Kafta: 20,50 € (Deliveroo) vs **21 €** (Privateaser, "3 brochettes, accompagnement, salade, frites").
   - Falafel: 9 € vs **8 €**.

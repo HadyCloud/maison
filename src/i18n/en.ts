@@ -106,6 +106,7 @@ export const en = {
     title: "The *Menu*",
     priceTbd: "Price on site",
     pieces: "pieces",
+    extras: "Extras:",
     enlargePhoto: "Enlarge photo",
     closePhoto: "Close photo",
     allergens: "Allergen information available on request.",

@@ -2,11 +2,12 @@
 
 import { useState } from "react";
 import { TransitionLink } from "@/components/motion/TransitionLink";
+import { MenuText } from "@/components/ui/MenuText";
 import { Picture } from "@/components/ui/Picture";
 import type { MenuItem } from "@/content/menu-schema";
 import { photoById } from "@/content/photo-map";
 import { type Lang, routes } from "@/i18n";
-import { cn, formatPrice } from "@/lib/format";
+import { cn, formatPrice, menuText } from "@/lib/format";
 
 const ROMAN = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII"];
 
@@ -34,10 +35,9 @@ export function SignaturesAccordion({
         }}
       >
         {items.map((item, i) => {
-          const photoId = item.photoIds[0];
-          const photo = photoId ? photoById(photoId) : undefined;
+          const photo = item.homePhoto ? photoById(item.homePhoto) : undefined;
           const open = i === active;
-          const name = item.name[lang];
+          const name = menuText(item.name, lang);
           return (
             <article
               key={item.id}
@@ -52,7 +52,8 @@ export function SignaturesAccordion({
                 aria-label={name}
               >
                 <Picture
-                  id={photoId}
+                  id={item.homePhoto}
+                  src={item.photo?.full}
                   alt={photo?.alt[lang] ?? name}
                   placeholder={item.name.fr}
                   sizes="60vw"
@@ -80,7 +81,7 @@ export function SignaturesAccordion({
                     open ? "opacity-0" : "opacity-100 delay-300",
                   )}
                 >
-                  {name}
+                  <MenuText text={item.name} lang={lang} />
                 </span>
                 <span
                   className={cn(
@@ -90,13 +91,22 @@ export function SignaturesAccordion({
                       : "pointer-events-none translate-y-3 opacity-0",
                   )}
                 >
-                  <span className="display text-headline">{name}</span>
+                  <span className="display text-headline">
+                    <MenuText text={item.name} lang={lang} />
+                  </span>
                   <span className="label tabular text-accent">
                     {item.price !== null ? formatPrice(item.price, lang) : priceTbd}
-                    {item.priceNote && <span className="text-paper/70"> · {item.priceNote[lang]}</span>}
+                    {item.priceNote && (
+                      <span className="text-paper/70">
+                        {" · "}
+                        <MenuText text={item.priceNote} lang={lang} />
+                      </span>
+                    )}
                   </span>
-                  {item.description[lang] && (
-                    <span className="max-w-[36ch] text-paper/85">{item.description[lang]}</span>
+                  {item.description && (
+                    <span className="max-w-[36ch] text-paper/85">
+                      <MenuText text={item.description} lang={lang} />
+                    </span>
                   )}
                   <span className="label mt-2">
                     {cta}{" "}

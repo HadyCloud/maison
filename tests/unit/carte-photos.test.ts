@@ -2,21 +2,12 @@ import { existsSync } from "node:fs";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 import { CARTE_DIR, CARTE_WIDTHS, cartePhotos } from "@/content/carte-photos";
-import { dineInCategories, menuItemById } from "@/content/menu";
 
 const ROOT = join(__dirname, "../..");
 /** The raw shoot stays local (like photos/): only check originals when the folder is present. */
 const sourcesPresent = existsSync(join(ROOT, CARTE_DIR));
 
 describe("la carte photos", () => {
-  it("only maps dishes that exist on the dine-in carte", () => {
-    const ids = new Set(dineInCategories.flatMap((c) => c.items.map((i) => i.id)));
-    for (const id of Object.keys(cartePhotos)) {
-      expect(menuItemById(id), id).toBeDefined();
-      expect(ids.has(id), `${id} is not on the dine-in carte`).toBe(true);
-    }
-  });
-
   it("uses a valid square crop for every photo", () => {
     for (const [id, p] of Object.entries(cartePhotos)) {
       expect(p.crop.s, id).toBeGreaterThan(0.2);

@@ -1,26 +1,89 @@
+import { existsSync } from "node:fs";
+import { join } from "node:path";
 import { render, screen, within } from "@testing-library/react";
 import { describe, expect, it } from "vitest";
+import { SignatureCard } from "@/components/sections/home/SignatureCard";
 import { MenuItemRow } from "@/components/sections/menu/MenuItemRow";
 import { MenuSection } from "@/components/sections/menu/MenuSection";
-import { dineInCategories, menu, menuItemById, signatureIds } from "@/content/menu";
+import { menu } from "@/content/menu";
 import { menuSchema } from "@/content/menu-schema";
+import { ar } from "@/i18n/ar";
 import { en } from "@/i18n/en";
 import { fr } from "@/i18n/fr";
 import { formatPrice } from "@/lib/format";
+import { menuJsonLd } from "@/lib/menu-jsonld";
+import carte from "../../content/carte.json" with { type: "json" };
+import { CARTE, dish, fixture } from "../carte-fixture";
 
-describe("menu data", () => {
-  it("validates against the Zod schema", () => {
-    expect(() => menuSchema.parse(menu)).not.toThrow();
+type Raw = { id: string; [key: string]: unknown };
+/** The fixture with some changes to its first dish. */
+const withFirst = (change: object) => {
+  const copy = structuredClone(CARTE) as { categories: { items: Raw[] }[] };
+  Object.assign(copy.categories[0]?.items[0] ?? {}, change);
+  return copy;
+};
+
+describe("content/carte.json", () => {
+  it("is valid", () => {
+    expect(() => menuSchema.parse(carte)).not.toThrow();
+    expect(menu.categories.length).toBeGreaterThan(0);
   });
 
-  it("marks every price as confirmed (taken from the printed menu)", () => {
-    expect(menu.categories.flatMap((c) => c.items).every((i) => i.priceConfirmed === true)).toBe(true);
+  it("only points to photos that are in public/", () => {
+    const files = menu.categories.flatMap((c) =>
+      c.items.flatMap(({ photo }) => {
+        if (!photo) return [];
+        const sets = [photo.srcSet, photo.avif].flatMap((set) => set?.split(", ") ?? []);
+        return [photo.src, photo.full, photo.fullAvif, ...sets.map((s) => s.split(" ")[0])];
+      }),
+    );
+    for (const file of files.filter((f) => f !== undefined))
+      expect(existsSync(join(__dirname, "../../public", file)), file).toBe(true);
+  });
+});
+
+describe("reading the carte", () => {
+  it("leaves out the sold-out dishes, and the categories they leave empty", () => {
+    expect(fixture.categories.map((c) => [c.id, c.items.map((i) => i.id)])).toEqual([
+      ["mezzes", ["mouhammara", "kebbe", "a-partager", "sans-prix"]],
+      ["douceurs", ["knefe-ab12"]],
+    ]);
   });
 
-  it("has exactly six signatures, each with a mapped photo", () => {
-    const sigs = menu.categories.flatMap((c) => c.items).filter((i) => i.signature);
-    expect(sigs.map((s) => s.id).sort()).toEqual([...signatureIds].sort());
-    for (const s of sigs) expect(s.photoIds.length).toBeGreaterThan(0);
+  it("gives prices in euros, with their note", () => {
+    expect(dish("mouhammara")).toMatchObject({ price: 8.5, priceNote: undefined });
+    expect(dish("a-partager")).toMatchObject({ price: 25, priceNote: { en: "per person" } });
+    expect(dish("sans-prix").price).toBeNull();
+  });
+
+  it("drops the translations of a former French text", () => {
+    expect(dish("knefe-ab12").description).toEqual({ fr: "Cheveux d'ange et fleur d'oranger." });
+  });
+
+  it("finds every size of our own photos; a photo sent by the restaurateur is shown everywhere", () => {
+    expect(dish("mouhammara")).toMatchObject({
+      homePhoto: "mouhammara",
+      photo: {
+        src: "/images/carte/mouhammara-480.webp",
+        avif: "/images/carte/mouhammara-240.avif 240w, /images/carte/mouhammara-480.avif 480w",
+        full: "/images/carte/mouhammara-full.webp",
+      },
+    });
+    expect(dish("knefe-ab12")).toMatchObject({
+      homePhoto: undefined,
+      photo: {
+        src: "/carte-photos/knefe-ab12-c3d4e5f6-480.jpg",
+        full: "/carte-photos/knefe-ab12-c3d4e5f6-1280.jpg",
+      },
+    });
+  });
+
+  it("refuses what the pages cannot show", () => {
+    expect(() => menuSchema.parse(withFirst({ id: "kebbe" }))).toThrow(/Duplicate item ids: kebbe/);
+    expect(() => menuSchema.parse(withFirst({ photo: undefined, site: {} }))).toThrow(/needs a photo/);
+    expect(() => menuSchema.parse(withFirst({ prices: [{ amount: 800 }, { amount: 900 }] }))).toThrow();
+    expect(() => menuSchema.parse(withFirst({ prices: [{ amount: 8.5 }] }))).toThrow();
+    expect(() => menuSchema.parse(withFirst({ name: { fr: "" } }))).toThrow();
   });
 
   it("formats prices with two decimals per locale", () => {
@@ -33,64 +96,94 @@ describe("menu list rendering", () => {
   const render2 = (ui: React.ReactElement) => render(<ul>{ui}</ul>);
 
   it("renders name, description and price, and no Arabic name", () => {
-    const item = menuItemById("mouhammara");
-    if (!item) throw new Error("missing item");
-    render2(<MenuItemRow item={item} dict={fr} />);
+    render2(<MenuItemRow item={dish("mouhammara")} dict={fr} />);
     const row = screen.getByTestId("menu-item");
-    expect(within(row).getByRole("heading", { name: /^Mouhammara/ })).toBeInTheDocument();
-    expect(row.querySelector('[lang="ar"]')).toBeNull();
-    expect(within(row).getByText("8,00 €")).toBeInTheDocument();
+    expect(within(row).getByRole("heading", { name: "Mouhammara" })).toBeInTheDocument();
+    expect(within(row).getByText("Poivrons rouges et noix.")).toBeInTheDocument();
+    expect(within(row).getByText("8,50 €")).toBeInTheDocument();
+    expect(row.querySelector("[lang]")).toBeNull();
   });
 
-  it("shows 'Prix sur place' when a price is still unknown", () => {
-    const base = menuItemById("labneh-bel-toum");
-    if (!base) throw new Error("missing item");
-    render2(<MenuItemRow item={{ ...base, price: null }} dict={fr} />);
+  it("shows 'Prix sur place' when a price is not published", () => {
+    render2(<MenuItemRow item={dish("sans-prix")} dict={fr} />);
     expect(screen.getByText("Prix sur place")).toBeInTheDocument();
   });
 
   it("marks per-person pricing and piece counts in English", () => {
-    const mezze = menuItemById("mezze-maison-l");
-    const kebbe = menuItemById("kebbe-citrouille");
-    if (!mezze || !kebbe) throw new Error("missing item");
     render2(
       <>
-        <MenuItemRow item={mezze} dict={en} />
-        <MenuItemRow item={kebbe} dict={en} />
+        <MenuItemRow item={dish("a-partager")} dict={en} />
+        <MenuItemRow item={dish("kebbe")} dict={en} />
       </>,
     );
     expect(screen.getByText("per person")).toBeInTheDocument();
     expect(screen.getByText(/3 pieces/)).toBeInTheDocument();
   });
 
+  it("lists the extras with their price", () => {
+    render2(<MenuItemRow item={dish("kebbe")} dict={fr} />);
+    expect(screen.getByTestId("menu-item")).toHaveTextContent(
+      "En supplément : Sauce tahini +1,50 € · Pain libanais +1,00 €",
+    );
+  });
+
+  it("shows the French text, marked as French, as long as it is not translated", () => {
+    render2(<MenuItemRow item={dish("knefe-ab12")} dict={ar} />);
+    const description = screen.getByText("Cheveux d'ange et fleur d'oranger.");
+    expect(description).toHaveAttribute("lang", "fr");
+    expect(description).toHaveAttribute("dir", "ltr");
+    expect(screen.getByRole("heading", { name: "Knefé au fromage" }).firstChild).toHaveAttribute(
+      "lang",
+      "fr",
+    );
+  });
+
   it("shows a small photo only for items that have one", () => {
-    const withPhoto = menuItemById("kebbe-citrouille");
-    const without = menuItemById("trilogie-houmous");
-    if (!withPhoto || !without) throw new Error("missing item");
     render2(
       <>
-        <MenuItemRow item={withPhoto} dict={fr} />
-        <MenuItemRow item={without} dict={fr} />
+        <MenuItemRow item={dish("mouhammara")} dict={fr} />
+        <MenuItemRow item={dish("knefe-ab12")} dict={fr} />
+        <MenuItemRow item={dish("kebbe")} dict={fr} />
       </>,
     );
-    const [first, second] = screen.getAllByTestId("menu-item");
-    expect(first?.querySelector("img")).toHaveAttribute("src", "/images/carte/kebbe-citrouille-480.webp");
-    expect(first?.querySelector("source")).toHaveAttribute(
+    const [ours, sent, none] = screen.getAllByTestId("menu-item");
+    expect(ours?.querySelector("img")).toHaveAttribute("src", "/images/carte/mouhammara-480.webp");
+    expect(ours?.querySelector("source")).toHaveAttribute(
       "srcset",
-      "/images/carte/kebbe-citrouille-240.avif 240w, /images/carte/kebbe-citrouille-480.avif 480w",
+      "/images/carte/mouhammara-240.avif 240w, /images/carte/mouhammara-480.avif 480w",
     );
-    expect(second?.querySelector("img")).toBeNull();
+    expect(sent?.querySelector("img")).toHaveAttribute("src", "/carte-photos/knefe-ab12-c3d4e5f6-480.jpg");
+    expect(sent?.querySelector("source")).toBeNull();
+    expect(none?.querySelector("img")).toBeNull();
     // The photo is the only interactive element: a button that offers to enlarge it.
-    expect(screen.getAllByRole("button")).toHaveLength(1);
-    expect(first?.querySelector("button")).toHaveAccessibleName("Agrandir la photo, Kebbi citrouille");
-    expect(second?.querySelector("button")).toBeNull();
+    expect(screen.getAllByRole("button")).toHaveLength(2);
+    expect(ours?.querySelector("button")).toHaveAccessibleName("Agrandir la photo, Mouhammara");
   });
 
   it("renders a whole category with its heading and count", () => {
-    const cat = dineInCategories[0];
-    if (!cat) throw new Error("no category");
-    render(<MenuSection category={cat} dict={fr} />);
-    expect(screen.getByRole("heading", { level: 2, name: /Entrées froides/ })).toBeInTheDocument();
-    expect(screen.getAllByTestId("menu-item")).toHaveLength(cat.items.length);
+    const [category] = fixture.categories;
+    if (!category) throw new Error("no category");
+    render(<MenuSection category={category} dict={fr} />);
+    expect(screen.getByRole("heading", { level: 2, name: "Mezzés" })).toBeInTheDocument();
+    expect(screen.getAllByTestId("menu-item")).toHaveLength(category.items.length);
   });
+});
+
+describe("a signature on the home page", () => {
+  it("shows the photo the restaurateur sent", () => {
+    render(<SignatureCard item={dish("knefe-ab12")} index={0} lang="fr" priceTbd="" />);
+    const img = screen.getByRole("img", { name: "Knefé au fromage" });
+    expect(img).toHaveAttribute("src", "/carte-photos/knefe-ab12-c3d4e5f6-1280.jpg");
+  });
+});
+
+it("tells Google what the page shows", () => {
+  const { hasMenuSection } = menuJsonLd(fixture, "en");
+  expect(hasMenuSection.map((s) => s.name)).toEqual(["Mezze", "Sweets"]);
+  expect(hasMenuSection[0]?.hasMenuItem[0]).toMatchObject({
+    description: "Red peppers and walnuts.",
+    suitableForDiet: "https://schema.org/VeganDiet",
+    offers: { price: "8.50", priceCurrency: "EUR" },
+  });
+  expect(hasMenuSection[1]?.hasMenuItem[0]?.name).toBe("Knefé au fromage");
 });

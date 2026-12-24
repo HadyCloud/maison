@@ -1,5 +1,6 @@
 import { expect, test } from "@playwright/test";
 import { expectNoA11yViolations } from "./axe";
+import { signatures } from "./carte";
 
 test("home: hero with poster, video and live service status", async ({ page }) => {
   await page.goto("/");
@@ -18,7 +19,7 @@ test("home: hero with poster, video and live service status", async ({ page }) =
 
   // Home is only: hero, signatures, reviews, booking, infos.
   await expect(page.locator("main > section")).toHaveCount(5);
-  await expect(page.getByTestId("signature-card").filter({ visible: true })).toHaveCount(5);
+  await expect(page.getByTestId("signature-card").filter({ visible: true })).toHaveCount(signatures.length);
   await expectNoA11yViolations(page);
 });
 
