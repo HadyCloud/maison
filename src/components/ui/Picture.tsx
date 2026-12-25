@@ -5,7 +5,7 @@ import { PhotoPlaceholder } from "./PhotoPlaceholder";
 
 type Props = {
   id: string | undefined;
-  /** Shown as it is when there is no processed photo: one sent by the restaurateur from the platform. */
+  /** Shown as it is when there is no processed photo: one sent by the restaurateur from Locabey Editor. */
   src?: string | undefined;
   alt: string;
   sizes: string;

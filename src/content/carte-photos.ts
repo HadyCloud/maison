@@ -167,7 +167,7 @@ export type CarteImage = {
   /** Tap-to-enlarge version. */
   full: string;
   fullAvif?: string;
-  /** Sent by the restaurateur from the platform, instead of made by `pnpm assets:carte`. */
+  /** Sent by the restaurateur from Locabey Editor, instead of made by `pnpm assets:carte`. */
   sent: boolean;
 };
 

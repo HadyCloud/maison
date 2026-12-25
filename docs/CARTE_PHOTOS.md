@@ -13,7 +13,7 @@
 
 Every photo is a button that opens a viewer (native `<dialog>`: Esc, click outside or the close button to dismiss; focus returns to the thumbnail; the page behind is frozen). It shows the enlarged crop with the dish's name, description and price, and mirrors for Arabic. Code: `src/components/sections/menu/MenuPhoto.tsx`.
 
-Each dish points to its files in `content/carte.json` (`photo`). When the restaurateur sends a new photo from locabey.com, the dish points to that one instead, in `public/carte-photos/`.
+Each dish points to its files in `content/carte.json` (`photo`). When the restaurateur sends a new photo from Locabey Editor, the dish points to that one instead, in `public/carte-photos/`.
 
 To change a framing: edit its `crop` in `src/content/carte-photos.ts` (centre `cx,cy` as fractions of the photo, side `s` as a fraction of its width), then run `pnpm assets:carte`.
 

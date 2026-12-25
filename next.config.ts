@@ -29,7 +29,7 @@ const config: NextConfig = {
         headers: [{ key: "Cache-Control", value: "public, max-age=31536000, immutable" }],
       },
       {
-        // Not version.json, next to them: the platform reads it to know that a new carte is online.
+        // Not version.json, next to them: Locabey Editor reads it to know that a new carte is online.
         source: "/carte-photos/:file(.+\\.jpg)",
         headers: [{ key: "Cache-Control", value: "public, max-age=31536000, immutable" }],
       },

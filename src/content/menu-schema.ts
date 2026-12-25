@@ -1,7 +1,7 @@
 /**
- * La carte, as written in content/carte.json. The restaurateur changes that file from "Ma carte" on locabey.com
- * (repo HadyCloud/reservations, which owns the format): each publication there is a commit here. This schema checks
- * the file when the site is built, and turns it into what the pages show.
+ * La carte, as written in content/carte.json. The restaurateur changes that file in Locabey Editor (repo
+ * HadyCloud/locabey-editor, which owns the format): each publication there is a commit here. This schema checks the
+ * file when the site is built, and turns it into what the pages show.
  */
 import { z } from "zod";
 import { cartePhoto } from "./carte-photos";
@@ -41,7 +41,7 @@ const menuItemSchema = z
     hidden: z.boolean().default(false),
     /** One of the signatures of the home page. */
     featured: z.boolean().default(false),
-    /** What only this site knows about a dish. The platform keeps it as it is. */
+    /** What only this site knows about a dish. The editor keeps it as it is. */
     site: z
       .object({
         pieces: z.int().positive().optional(),

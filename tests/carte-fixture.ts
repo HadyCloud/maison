@@ -52,7 +52,7 @@ export const CARTE = {
       name: { fr: "Douceurs", en: "Sweets", ar: "حلويات" },
       items: [
         {
-          // Added by the restaurateur: French only, and a photo sent from the platform.
+          // Added by the restaurateur: French only, and a photo sent from Locabey Editor.
           id: "knefe-ab12",
           name: { fr: "Knefé au fromage" },
           description: { fr: "Cheveux d'ange et fleur d'oranger.", en: "Former text.", stale: ["en"] },
