@@ -2,11 +2,11 @@ import { render, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { beforeAll, describe, expect, it } from "vitest";
 import { MenuItemRow } from "@/components/sections/menu/MenuItemRow";
-import { menuItemById } from "@/content/menu";
 import type { Dictionary } from "@/i18n";
 import { ar } from "@/i18n/ar";
 import { en } from "@/i18n/en";
 import { fr } from "@/i18n/fr";
+import { dish } from "../carte-fixture";
 
 // jsdom has no modal <dialog>: give it the minimum the viewer relies on.
 beforeAll(() => {
@@ -20,33 +20,31 @@ beforeAll(() => {
 });
 
 function row(id: string, dict: Dictionary = fr) {
-  const item = menuItemById(id);
-  if (!item) throw new Error(`missing item ${id}`);
   render(
     <ul>
-      <MenuItemRow item={item} dict={dict} />
+      <MenuItemRow item={dish(id)} dict={dict} />
     </ul>,
   );
 }
 
 describe("tap-to-enlarge photo", () => {
   it("opens the full photo with the dish name, description and price", async () => {
-    row("mouhalabiyeh");
+    row("mouhammara");
     expect(screen.queryByRole("dialog")).not.toBeInTheDocument();
 
-    await userEvent.click(screen.getByRole("button", { name: "Agrandir la photo, Mouhalabiyé" }));
+    await userEvent.click(screen.getByRole("button", { name: "Agrandir la photo, Mouhammara" }));
 
-    const dialog = screen.getByRole("dialog", { name: "Mouhalabiyé" });
+    const dialog = screen.getByRole("dialog", { name: "Mouhammara" });
     const img = dialog.querySelector("img");
-    expect(img).toHaveAttribute("src", "/images/carte/mouhalabiyeh-full.webp");
-    expect(img).toHaveAttribute("alt", "Mouhalabiyé");
-    expect(dialog.querySelector("source")).toHaveAttribute("srcset", "/images/carte/mouhalabiyeh-full.avif");
-    expect(dialog).toHaveTextContent("4,50 €");
-    expect(dialog).toHaveTextContent(/Flan libanais/);
+    expect(img).toHaveAttribute("src", "/images/carte/mouhammara-full.webp");
+    expect(img).toHaveAttribute("alt", "Mouhammara");
+    expect(dialog.querySelector("source")).toHaveAttribute("srcset", "/images/carte/mouhammara-full.avif");
+    expect(dialog).toHaveTextContent("8,50 €");
+    expect(dialog).toHaveTextContent(/Poivrons rouges/);
   });
 
   it("closes from the close button and puts the page back", async () => {
-    row("mouhalabiyeh");
+    row("mouhammara");
     await userEvent.click(screen.getByRole("button", { name: /Agrandir la photo/ }));
     expect(document.documentElement.style.overflow).toBe("hidden");
 
@@ -56,7 +54,7 @@ describe("tap-to-enlarge photo", () => {
   });
 
   it("closes when the dimmed area is clicked, but not when the photo is", async () => {
-    row("mouhalabiyeh");
+    row("mouhammara");
     await userEvent.click(screen.getByRole("button", { name: /Agrandir la photo/ }));
     const dialog = screen.getByRole("dialog", { hidden: true });
 
@@ -68,12 +66,12 @@ describe("tap-to-enlarge photo", () => {
   });
 
   it("is labelled in English", () => {
-    row("mouhalabiyeh", en);
+    row("mouhammara", en);
     expect(screen.getByRole("button", { name: /^Enlarge photo, / })).toBeInTheDocument();
   });
 
   it("is labelled in Arabic", () => {
-    row("mouhalabiyeh", ar);
+    row("mouhammara", ar);
     expect(screen.getByRole("button", { name: /^تكبير الصورة, / })).toBeInTheDocument();
   });
 });

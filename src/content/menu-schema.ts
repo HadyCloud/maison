@@ -1,49 +1,96 @@
+/**
+ * La carte, as written in content/carte.json. The restaurateur changes that file in Locabey Editor (repo
+ * HadyCloud/locabey-editor, which owns the format): each publication there is a commit here. This schema checks the
+ * file when the site is built, and turns it into what the pages show.
+ */
 import { z } from "zod";
+import { cartePhoto } from "./carte-photos";
 
-export const tagSchema = z.enum(["V", "VG", "SG", "EPICE", "A_PARTAGER", "SIGNATURE"]);
-export type MenuTag = z.infer<typeof tagSchema>;
+/** French, and the translations that are up to date. The pages show the French when one is missing. */
+export type Text = { fr: string; en?: string; ar?: string };
 
-const localized = z.object({ fr: z.string().min(1), en: z.string().min(1), ar: z.string().min(1) });
-const optionalLocalized = z.object({ fr: z.string(), en: z.string(), ar: z.string() });
+const text = z
+  .object({
+    fr: z.string().min(1),
+    en: z.string().min(1).optional(),
+    ar: z.string().min(1).optional(),
+    /** Languages whose translation is the one of a former French text. */
+    stale: z.array(z.string()).default([]),
+  })
+  .transform(
+    ({ fr, en, ar, stale }): Text => ({
+      fr,
+      ...(en && !stale.includes("en") && { en }),
+      ...(ar && !stale.includes("ar") && { ar }),
+    }),
+  );
 
-export const menuItemSchema = z.object({
-  id: z.string().regex(/^[a-z0-9-]+$/),
-  name: localized,
-  description: optionalLocalized,
-  /** Euros. `null` = price to confirm (rendered as "Prix sur place"). */
-  price: z.number().positive().nullable(),
-  /** e.g. "par personne" — shown next to the price. */
-  priceNote: localized.optional(),
-  pieces: z.number().int().positive().optional(),
-  tags: z.array(tagSchema),
-  signature: z.boolean().optional(),
-  photoIds: z.array(z.string()),
-  priceConfirmed: z.boolean(),
-  dineIn: z.boolean(),
-});
+/** Integers, in cents. */
+const amount = z.int().positive();
+
+const menuItemSchema = z
+  .object({
+    id: z.string().regex(/^[a-z0-9-]+$/),
+    name: text,
+    description: text.optional(),
+    /** One price per dish on this site, with an optional note ("par personne"). None: "Prix sur place". */
+    prices: z.array(z.object({ label: text.optional(), amount })).max(1),
+    addons: z.array(z.object({ name: text, amount })).default([]),
+    photo: z.object({ small: z.string(), large: z.string() }).optional(),
+    /** Sold out: not shown. */
+    hidden: z.boolean().default(false),
+    /** One of the signatures of the home page. */
+    featured: z.boolean().default(false),
+    /** What only this site knows about a dish. The editor keeps it as it is. */
+    site: z
+      .object({
+        pieces: z.int().positive().optional(),
+        /** Diets go to Google (menu-jsonld.ts); the other tags are not shown. */
+        tags: z.array(z.enum(["V", "VG", "SG", "EPICE", "A_PARTAGER"])).default([]),
+        /** Photo of the dish on the home page, when it is a signature: an id of photo-map.ts. */
+        homePhoto: z.string().optional(),
+      })
+      .prefault({}),
+  })
+  .transform(({ prices: [price], addons, photo: files, site, ...item }) => {
+    const photo = files && cartePhoto(files);
+    return {
+      ...item,
+      /** Euros. */
+      price: price ? price.amount / 100 : null,
+      priceNote: price?.label,
+      addons: addons.map((a) => ({ name: a.name, price: a.amount / 100 })),
+      photo,
+      pieces: site.pieces,
+      tags: site.tags,
+      // A photo sent by the restaurateur replaces the former one everywhere, home page included.
+      homePhoto: photo?.sent ? undefined : site.homePhoto,
+    };
+  });
 export type MenuItem = z.infer<typeof menuItemSchema>;
 
-export const menuCategorySchema = z.object({
+const menuCategorySchema = z.object({
   id: z.string().regex(/^[a-z0-9-]+$/),
-  title: localized,
-  note: localized.optional(),
-  items: z.array(menuItemSchema).min(1),
+  name: text,
+  items: z.array(menuItemSchema),
 });
 export type MenuCategory = z.infer<typeof menuCategorySchema>;
 
 export const menuSchema = z
-  .object({
-    updatedAt: z.iso.date(),
-    categories: z.array(menuCategorySchema).min(1),
-  })
+  .object({ version: z.literal(1), categories: z.array(menuCategorySchema).min(1) })
   .superRefine((menu, ctx) => {
-    const ids = menu.categories.flatMap((c) => c.items.map((i) => i.id));
+    const issue = (message: string) => ctx.addIssue({ code: "custom", message });
+    const items = menu.categories.flatMap((c) => c.items);
+    const ids = items.map((i) => i.id);
     const dupes = ids.filter((id, i) => ids.indexOf(id) !== i);
-    if (dupes.length) ctx.addIssue({ code: "custom", message: `Duplicate item ids: ${dupes.join(", ")}` });
-    for (const item of menu.categories.flatMap((c) => c.items)) {
-      if (item.signature && item.photoIds.length === 0) {
-        ctx.addIssue({ code: "custom", message: `Signature "${item.id}" needs a mapped photo` });
-      }
+    if (dupes.length) issue(`Duplicate item ids: ${dupes.join(", ")}`);
+    for (const { id, featured, photo, homePhoto } of items) {
+      if (featured && !photo && !homePhoto) issue(`Signature "${id}" needs a photo`);
     }
-  });
+  })
+  .transform(({ categories }) => ({
+    categories: categories
+      .map((c) => ({ ...c, items: c.items.filter((i) => !i.hidden) }))
+      .filter((c) => c.items.length > 0),
+  }));
 export type Menu = z.infer<typeof menuSchema>;

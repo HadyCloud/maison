@@ -28,6 +28,11 @@ const config: NextConfig = {
         source: "/(images|video)/:path*",
         headers: [{ key: "Cache-Control", value: "public, max-age=31536000, immutable" }],
       },
+      {
+        // Not version.json, next to them: Locabey Editor reads it to know that a new carte is online.
+        source: "/carte-photos/:file(.+\\.jpg)",
+        headers: [{ key: "Cache-Control", value: "public, max-age=31536000, immutable" }],
+      },
     ];
   },
 };

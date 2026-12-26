@@ -2,13 +2,15 @@
 
 import { useLenis } from "lenis/react";
 import { type ReactNode, useEffect, useId, useRef, useState } from "react";
-import { carteFullSrc } from "@/content/carte-photos";
+import type { CarteImage } from "@/content/carte-photos";
 import { cn } from "@/lib/format";
 
 type Props = {
-  itemId: string;
+  photo: CarteImage;
   name: string;
-  description: string;
+  /** The name and the description, as shown under the photo. */
+  title: ReactNode;
+  description: ReactNode;
   /** Already formatted, e.g. "8,00 €" or "Prix sur place". */
   price: string;
   enlargeLabel: string;
@@ -20,8 +22,9 @@ type Props = {
 
 /** A dish thumbnail that opens the full photo, with its name, description and price, in a modal viewer. */
 export function MenuPhoto({
-  itemId,
+  photo,
   name,
+  title,
   description,
   price,
   enlargeLabel,
@@ -60,8 +63,9 @@ export function MenuPhoto({
       </button>
       {open && (
         <Viewer
-          itemId={itemId}
+          photo={photo}
           name={name}
+          title={title}
           description={description}
           price={price}
           closeLabel={closeLabel}
@@ -74,13 +78,16 @@ export function MenuPhoto({
 
 /** Native <dialog>: focus trap, Esc to close and focus return to the thumbnail come from the platform. */
 function Viewer({
-  itemId,
+  photo,
   name,
+  title,
   description,
   price,
   closeLabel,
   onClose,
-}: Pick<Props, "itemId" | "name" | "description" | "price" | "closeLabel"> & { onClose: () => void }) {
+}: Pick<Props, "photo" | "name" | "title" | "description" | "price" | "closeLabel"> & {
+  onClose: () => void;
+}) {
   const ref = useRef<HTMLDialogElement>(null);
   const titleId = useId();
   const lenis = useLenis();
@@ -135,9 +142,9 @@ function Viewer({
 
       <figure className="flex w-[min(92vw,calc(100dvh-12rem),42rem)] flex-col gap-5 transition duration-300 ease-out starting:scale-95 starting:opacity-0 motion-reduce:transition-none">
         <picture className="block aspect-square w-full overflow-hidden rounded-2xl bg-paper-deep shadow-2xl">
-          <source type="image/avif" srcSet={carteFullSrc(itemId, "avif")} />
+          {photo.fullAvif && <source type="image/avif" srcSet={photo.fullAvif} />}
           <img
-            src={carteFullSrc(itemId, "webp")}
+            src={photo.full}
             alt={name}
             decoding="async"
             fetchPriority="high"
@@ -151,7 +158,7 @@ function Viewer({
         <figcaption className="text-paper">
           <div className="flex items-baseline justify-between gap-4">
             <h2 id={titleId} className="display text-title">
-              {name}
+              {title}
             </h2>
             <p className="label tabular whitespace-nowrap rounded-full bg-paper px-3.5 py-1.5 text-forest">
               {price}

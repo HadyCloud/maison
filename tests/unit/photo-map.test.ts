@@ -42,12 +42,11 @@ describe("photo map", () => {
   });
 
   it("only links menu items to processed photos that are mapped to them", () => {
-    for (const item of menu.categories.flatMap((c) => c.items)) {
-      for (const id of item.photoIds) {
-        const entry = photoMap.find((p) => p.id === id);
-        expect(entry?.process, `${item.id} → ${id}`).toBe(true);
-        expect(entry?.itemIds, `${item.id} → ${id}`).toContain(item.id);
-      }
+    for (const { id, homePhoto } of menu.categories.flatMap((c) => c.items)) {
+      if (!homePhoto) continue;
+      const entry = photoMap.find((p) => p.id === homePhoto);
+      expect(entry?.process, `${id} → ${homePhoto}`).toBe(true);
+      expect(entry?.itemIds, `${id} → ${homePhoto}`).toContain(id);
     }
   });
 

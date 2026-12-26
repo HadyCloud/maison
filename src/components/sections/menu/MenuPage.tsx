@@ -1,15 +1,16 @@
 import { Arcade } from "@/components/ui/Arcade";
 import { Emphasis } from "@/components/ui/Emphasis";
 import { JsonLd } from "@/components/ui/JsonLd";
-import { dineInCategories, menu } from "@/content/menu";
+import { menu } from "@/content/menu";
 import type { Dictionary, Lang } from "@/i18n";
+import { menuText } from "@/lib/format";
 import { menuJsonLd } from "@/lib/menu-jsonld";
 import { MenuSection } from "./MenuSection";
 import { MenuTabs } from "./MenuTabs";
 
 export function MenuPage({ dict }: { dict: Dictionary }) {
   const lang = dict.lang as Lang;
-  const tabs = dineInCategories.map((c) => ({ id: c.id, title: c.title[lang] }));
+  const tabs = menu.categories.map((c) => ({ id: c.id, title: menuText(c.name, lang) }));
 
   return (
     <>
@@ -29,7 +30,7 @@ export function MenuPage({ dict }: { dict: Dictionary }) {
         <Arcade className="text-paper" />
         <MenuTabs tabs={tabs} label={dict.a11y.categories} />
         <div id="menu-list">
-          {dineInCategories.map((c) => (
+          {menu.categories.map((c) => (
             <MenuSection key={c.id} category={c} dict={dict} />
           ))}
           <div className="container-x mx-auto max-w-[calc(83rem+2*var(--gutter))]">

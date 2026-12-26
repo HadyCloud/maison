@@ -105,6 +105,7 @@ export const fr = {
     title: "La *Carte*",
     priceTbd: "Prix sur place",
     pieces: "pièces",
+    extras: "En supplément :",
     enlargePhoto: "Agrandir la photo",
     closePhoto: "Fermer la photo",
     allergens: "Liste des allergènes disponible sur demande.",

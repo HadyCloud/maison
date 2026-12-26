@@ -1,10 +1,11 @@
 import { ImageReveal } from "@/components/motion/ImageReveal";
 import { TransitionLink } from "@/components/motion/TransitionLink";
+import { MenuText } from "@/components/ui/MenuText";
 import { Picture } from "@/components/ui/Picture";
 import type { MenuItem } from "@/content/menu-schema";
 import { photoById } from "@/content/photo-map";
 import { type Lang, routes } from "@/i18n";
-import { formatPrice } from "@/lib/format";
+import { formatPrice, menuText } from "@/lib/format";
 
 export function SignatureCard({
   item,
@@ -17,8 +18,8 @@ export function SignatureCard({
   lang: Lang;
   priceTbd: string;
 }) {
-  const photoId = item.photoIds[0];
-  const photo = photoId ? photoById(photoId) : undefined;
+  const name = menuText(item.name, lang);
+  const photo = item.homePhoto ? photoById(item.homePhoto) : undefined;
   return (
     <article
       className="relative flex w-full flex-col pt-[calc(var(--num)*0.82)]"
@@ -30,11 +31,12 @@ export function SignatureCard({
       >
         {String(index + 1).padStart(2, "0")}
       </span>
-      <TransitionLink href={`${routes.menu}#${item.id}`} className="block" aria-label={item.name[lang]}>
+      <TransitionLink href={`${routes.menu}#${item.id}`} className="block" aria-label={name}>
         <ImageReveal className="aspect-[4/5] w-full" delay={0.05 * index}>
           <Picture
-            id={photoId}
-            alt={photo?.alt[lang] ?? item.name[lang]}
+            id={item.homePhoto}
+            src={item.photo?.full}
+            alt={photo?.alt[lang] ?? name}
             placeholder={item.name.fr}
             sizes="(min-width: 1024px) 30vw, 92vw"
             className="h-full w-full"
@@ -43,12 +45,23 @@ export function SignatureCard({
         </ImageReveal>
       </TransitionLink>
       <div className="mt-4 grid grid-cols-[1fr_auto] items-baseline gap-x-6 gap-y-1 border-rule border-t pt-3">
-        <h3 className="display text-title text-fg">{item.name[lang]}</h3>
+        <h3 className="display text-title text-fg">
+          <MenuText text={item.name} lang={lang} />
+        </h3>
         <p className="label tabular text-accent">
           {item.price !== null ? formatPrice(item.price, lang) : priceTbd}
-          {item.priceNote && <span className="text-muted"> · {item.priceNote[lang]}</span>}
+          {item.priceNote && (
+            <span className="text-muted">
+              {" · "}
+              <MenuText text={item.priceNote} lang={lang} />
+            </span>
+          )}
         </p>
-        {item.description[lang] && <p className="col-span-2 mt-2 text-muted">{item.description[lang]}</p>}
+        {item.description && (
+          <p className="col-span-2 mt-2 text-muted">
+            <MenuText text={item.description} lang={lang} />
+          </p>
+        )}
       </div>
     </article>
   );

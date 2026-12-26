@@ -1,5 +1,6 @@
 import { expect, test } from "@playwright/test";
 import { expectNoA11yViolations } from "./axe";
+import { middleCategory } from "./carte";
 
 test("phone top bar shows every link and the language selector, with no hamburger", async ({ page }) => {
   await page.goto("/", { waitUntil: "networkidle" });
@@ -28,11 +29,13 @@ test("mobile menu page: sticky tabs stay under the header while scrolling", asyn
   await page.goto("/menu", { waitUntil: "networkidle" });
   const tabs = page.getByTestId("menu-tabs");
   await expect(tabs).toBeVisible();
-  await page.locator("#grillades").scrollIntoViewIfNeeded();
+  await page.locator(`#${middleCategory.id}`).evaluate((section) => section.scrollIntoView());
   await expect(tabs).toBeInViewport();
-  await expect(tabs.getByRole("link", { name: /Grillades/ })).toHaveAttribute("aria-current", "true", {
-    timeout: 5000,
-  });
+  await expect(tabs.getByRole("link", { name: middleCategory.name.fr, exact: true })).toHaveAttribute(
+    "aria-current",
+    "true",
+    { timeout: 5000 },
+  );
   expect(
     await page.evaluate(() => document.documentElement.scrollWidth <= document.documentElement.clientWidth),
   ).toBe(true);

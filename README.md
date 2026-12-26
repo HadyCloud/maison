@@ -38,24 +38,33 @@ pnpm build && pnpm e2e
 
 ## Edit content
 
-Everything editable is plain TypeScript data; components never hard-code facts.
+Everything editable is plain data; components never hard-code facts.
 
 | What | File | Notes |
 |---|---|---|
 | Address, phones, hours, socials, rating, legal | `src/config/site.ts` | Uncertain fields carry `confirmed: false`. The hours drive the live "CE SOIR · 19H – 23H" line (Europe/Paris). |
-| Menu | `src/content/menu.ts` | Validated with Zod at build time. Set `priceConfirmed: true` once checked; `price: null` shows "Prix sur place". |
-| Signatures | `SIGNATURES` / `signatureIds` in `menu.ts` | A signature must have a mapped photo, or the build fails. |
+| Menu | `content/carte.json` | Dishes, prices (in cents; none shows "Prix sur place"), extras, photos and translations. The restaurateur edits it in Locabey Editor: see below. Checked at build time by `src/content/menu-schema.ts`. |
+| Signatures | `"featured": true` in `content/carte.json` | Shown on the home page, in the order of the menu. A signature must have a photo, or the build fails. |
 | Copy, FR / EN | `src/i18n/fr.ts`, `src/i18n/en.ts` | `*word*` renders the italic serif word. The EN dictionary is type-checked against the FR one. |
 | Photo ↔ dish mapping | `src/content/photo-map.ts` | See below. |
 
 Open questions for the restaurant are listed in [`docs/CONTENT_TO_CONFIRM.md`](docs/CONTENT_TO_CONFIRM.md).
+
+### The menu is edited in Locabey Editor
+
+The restaurateur changes the dishes in Locabey Editor, https://editor.locabey.com (repo `HadyCloud/locabey-editor`, which owns the format of the file). Each publication is a commit here, so Cloudflare redeploys the site.
+
+- The editor only writes `content/carte.json` and `public/carte-photos/`: the photos it sends, and `version.json`, which tells it that a publication is online.
+- `content/carte.json` can still be edited by hand: the editor starts again from what is on GitHub. Categories are managed this way, as well as what only this site knows (`site`: pieces, diets, photo on the home page).
+- A text without an up-to-date translation is shown in French. Dishes with `"hidden": true` and empty categories are not shown.
+- No test may name a real dish: they use `tests/carte-fixture.ts`, or read the file.
 
 ## Add photos or a new video — `pnpm assets`
 
 Raw sources stay local and are gitignored (`photos/`, `photos-online/`, `video/`). Processed files live in `public/`.
 
 1. Drop photos into `photos/` (jpg, png, webp, heic; any names) or a single video into `video/` (mp4, mov or webm).
-2. For each new photo, add an entry in `src/content/photo-map.ts`: `kind`, `itemIds`, `confidence`, `focalPoint`, `usage`, `alt`, `process: true`. Then attach the photo id to the dish in `menu.ts` (`photos: [...]`).
+2. For each new photo, add an entry in `src/content/photo-map.ts`: `kind`, `itemIds`, `confidence`, `focalPoint`, `usage`, `alt`, `process: true`. To show it on the home page, give its id to a signature in `content/carte.json` (`site.homePhoto`).
 3. Run:
 
    ```bash

@@ -2,7 +2,7 @@ import { LineReveal } from "@/components/motion/Reveal";
 import { Arcade } from "@/components/ui/Arcade";
 import { ButtonLink } from "@/components/ui/ButtonLink";
 import { Emphasis } from "@/components/ui/Emphasis";
-import { menuItemById, signatureIds } from "@/content/menu";
+import { signatures } from "@/content/menu";
 import { type Dictionary, type Lang, routes } from "@/i18n";
 import { SignatureCard } from "./SignatureCard";
 import { SignaturesAccordion } from "./SignaturesAccordion";
@@ -10,7 +10,6 @@ import { SignaturesTrack } from "./SignaturesTrack";
 
 export function Signatures({ dict }: { dict: Dictionary }) {
   const lang = dict.lang as Lang;
-  const items = signatureIds.map((id) => menuItemById(id)).filter((i) => i !== undefined);
   return (
     <section
       id="signatures"
@@ -40,7 +39,7 @@ export function Signatures({ dict }: { dict: Dictionary }) {
           </div>
         }
       >
-        {items.map((item, i) => (
+        {signatures.map((item, i) => (
           <SignatureCard key={item.id} item={item} index={i} lang={lang} priceTbd={dict.menuPage.priceTbd} />
         ))}
       </SignaturesTrack>
@@ -62,7 +61,7 @@ export function Signatures({ dict }: { dict: Dictionary }) {
         </div>
       </div>
       <SignaturesAccordion
-        items={items}
+        items={signatures}
         lang={lang}
         priceTbd={dict.menuPage.priceTbd}
         cta={dict.signatures.discover}

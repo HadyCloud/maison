@@ -1,0 +1,1712 @@
+{
+  "version": 1,
+  "languages": [
+    "fr",
+    "en",
+    "ar"
+  ],
+  "categories": [
+    {
+      "id": "entrees-froides",
+      "name": {
+        "fr": "Entrées froides",
+        "en": "Cold starters",
+        "ar": "المقبلات الباردة"
+      },
+      "items": [
+        {
+          "id": "houmous",
+          "name": {
+            "fr": "Hommous",
+            "en": "Hummus",
+            "ar": "حمص"
+          },
+          "description": {
+            "fr": "Crème de pois chiche.",
+            "en": "Chickpea cream.",
+            "ar": "كريمة الحمص."
+          },
+          "prices": [
+            {
+              "amount": 800
+            }
+          ],
+          "photo": {
+            "small": "public/images/carte/houmous-480.webp",
+            "large": "public/images/carte/houmous-full.webp"
+          },
+          "site": {
+            "tags": [
+              "VG"
+            ],
+            "homePhoto": "houmous"
+          }
+        },
+        {
+          "id": "moussaka-libanaise",
+          "name": {
+            "fr": "Mousakka",
+            "en": "Moussaka",
+            "ar": "مسقعة"
+          },
+          "description": {
+            "fr": "Aubergine et pois chiche cuisinés à la libanaise.",
+            "en": "Aubergine and chickpeas, cooked the Lebanese way.",
+            "ar": "باذنجان وحمص مطبوخان على الطريقة اللبنانية."
+          },
+          "prices": [
+            {
+              "amount": 800
+            }
+          ],
+          "photo": {
+            "small": "public/images/carte/moussaka-libanaise-480.webp",
+            "large": "public/images/carte/moussaka-libanaise-full.webp"
+          },
+          "site": {
+            "tags": [
+              "VG"
+            ],
+            "homePhoto": "moussaka"
+          }
+        },
+        {
+          "id": "mouhammara",
+          "name": {
+            "fr": "Mouhammara",
+            "en": "Mouhammara",
+            "ar": "محمّرة"
+          },
+          "description": {
+            "fr": "Mélange à base de poivrons rouges, composé d'huile d'olive, noix, ail, citron et mélasse de grenade.",
+            "en": "A red pepper spread with olive oil, walnuts, garlic, lemon and pomegranate molasses.",
+            "ar": "فلفل أحمر، زيت زيتون، جوز، ثوم، ليمون ودبس الرمان."
+          },
+          "prices": [
+            {
+              "amount": 800
+            }
+          ],
+          "photo": {
+            "small": "public/images/carte/mouhammara-480.webp",
+            "large": "public/images/carte/mouhammara-full.webp"
+          },
+          "site": {
+            "tags": [
+              "VG"
+            ],
+            "homePhoto": "mouhammara"
+          }
+        },
+        {
+          "id": "moutabal",
+          "name": {
+            "fr": "Moutabal",
+            "en": "Moutabal",
+            "ar": "متبّل"
+          },
+          "description": {
+            "fr": "Caviar d'aubergine dont l'acidité agréable est relayée par la douceur savoureuse de la crème de sésame.",
+            "en": "Aubergine caviar, its pleasant acidity softened by sesame cream.",
+            "ar": "كافيار الباذنجان وكريمة الطحينة."
+          },
+          "prices": [
+            {
+              "amount": 800
+            }
+          ],
+          "photo": {
+            "small": "public/images/carte/moutabal-480.webp",
+            "large": "public/images/carte/moutabal-full.webp"
+          },
+          "site": {
+            "tags": [
+              "VG"
+            ],
+            "homePhoto": "moutabal"
+          }
+        },
+        {
+          "id": "warak-enab",
+          "name": {
+            "fr": "Warak enab",
+            "en": "Warak enab",
+            "ar": "ورق عنب"
+          },
+          "description": {
+            "fr": "De jeunes feuilles de vigne farcies de riz parfumé et citronné.",
+            "en": "Young vine leaves stuffed with fragrant, lemony rice.",
+            "ar": "ورق عنب طري محشو بأرز معطّر بالليمون."
+          },
+          "prices": [
+            {
+              "amount": 800
+            }
+          ],
+          "photo": {
+            "small": "public/images/carte/warak-enab-480.webp",
+            "large": "public/images/carte/warak-enab-full.webp"
+          },
+          "site": {
+            "tags": [
+              "VG"
+            ],
+            "homePhoto": "warak-enab"
+          }
+        },
+        {
+          "id": "labneh-bel-toum",
+          "name": {
+            "fr": "Labneh bel toum",
+            "en": "Labneh bel toum",
+            "ar": "لبنة بالثوم"
+          },
+          "description": {
+            "fr": "Crème de fromage blanc libanais légèrement relevée par une subtile note d'ail et de menthe séchée.",
+            "en": "Lebanese white cheese cream with a subtle note of garlic and dried mint.",
+            "ar": "كريمة اللبنة بلمسة ثوم ونعناع مجفف."
+          },
+          "prices": [
+            {
+              "amount": 800
+            }
+          ],
+          "photo": {
+            "small": "public/images/carte/labneh-bel-toum-480.webp",
+            "large": "public/images/carte/labneh-bel-toum-full.webp"
+          },
+          "site": {
+            "tags": [
+              "V"
+            ]
+          }
+        },
+        {
+          "id": "planche-mezze",
+          "name": {
+            "fr": "Planche de mézzé",
+            "en": "Mezze platter",
+            "ar": "طبق مازة"
+          },
+          "description": {
+            "fr": "Assortiment de 5 variétés de mézzé froids, sélectionnés par le chef.",
+            "en": "A selection of 5 cold mezze, chosen by the chef.",
+            "ar": "تشكيلة من 5 مازات باردة يختارها الشيف."
+          },
+          "prices": [
+            {
+              "amount": 1800
+            }
+          ],
+          "photo": {
+            "small": "public/images/carte/planche-mezze-480.webp",
+            "large": "public/images/carte/planche-mezze-full.webp"
+          },
+          "site": {
+            "tags": [
+              "A_PARTAGER"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "entrees-signatures",
+      "name": {
+        "fr": "Entrées signatures",
+        "en": "Signature starters",
+        "ar": "مقبلات التوقيع"
+      },
+      "items": [
+        {
+          "id": "moutabbal-noix-grenade",
+          "name": {
+            "fr": "Moutabbal noix grenade",
+            "en": "Moutabbal with walnuts and pomegranate",
+            "ar": "متبّل بالجوز والرمان"
+          },
+          "description": {
+            "fr": "Caviar d'aubergines et crème de sésame avec noix et mélasse de grenade.",
+            "en": "Aubergine caviar and sesame cream with walnuts and pomegranate molasses.",
+            "ar": "كافيار الباذنجان والطحينة مع جوز ودبس الرمان."
+          },
+          "prices": [
+            {
+              "amount": 1000
+            }
+          ],
+          "photo": {
+            "small": "public/images/carte/moutabbal-noix-grenade-480.webp",
+            "large": "public/images/carte/moutabbal-noix-grenade-full.webp"
+          },
+          "featured": true,
+          "site": {
+            "tags": [
+              "VG"
+            ],
+            "homePhoto": "moutabal"
+          }
+        },
+        {
+          "id": "houmous-basilic",
+          "name": {
+            "fr": "Hommous au basilic",
+            "en": "Basil hummus",
+            "ar": "حمص بالريحان"
+          },
+          "description": {
+            "fr": "Crème de pois chiche aromatisée d'une sauce à base de basilic, parsemée de pignons de pin grillés.",
+            "en": "Chickpea cream flavoured with a basil sauce, scattered with toasted pine nuts.",
+            "ar": "كريمة الحمص بصلصة الريحان وصنوبر محمّص."
+          },
+          "prices": [
+            {
+              "amount": 900
+            }
+          ],
+          "photo": {
+            "small": "public/images/carte/houmous-basilic-480.webp",
+            "large": "public/images/carte/houmous-basilic-full.webp"
+          },
+          "featured": true,
+          "site": {
+            "tags": [
+              "V"
+            ],
+            "homePhoto": "houmous-basilic"
+          }
+        },
+        {
+          "id": "houmous-betterave",
+          "name": {
+            "fr": "Hommous aux betteraves",
+            "en": "Beetroot hummus",
+            "ar": "حمص بالشمندر"
+          },
+          "description": {
+            "fr": "Crème de pois chiche aromatisée d'une délicieuse saveur de betterave.",
+            "en": "Chickpea cream with a delicious beetroot flavour.",
+            "ar": "كريمة الحمص بنكهة الشمندر."
+          },
+          "prices": [
+            {
+              "amount": 800
+            }
+          ],
+          "photo": {
+            "small": "public/images/carte/houmous-betterave-480.webp",
+            "large": "public/images/carte/houmous-betterave-full.webp"
+          },
+          "featured": true,
+          "site": {
+            "tags": [
+              "V"
+            ],
+            "homePhoto": "houmous-betterave"
+          }
+        },
+        {
+          "id": "labneh-makdous",
+          "name": {
+            "fr": "Labneh bil makdous",
+            "en": "Labneh bil makdous",
+            "ar": "لبنة بالمكدوس"
+          },
+          "description": {
+            "fr": "Crème de fromage blanc libanais accompagnée d'aubergine confite à l'huile d'olive et noix.",
+            "en": "Lebanese white cheese cream served with aubergine confit in olive oil and walnuts.",
+            "ar": "كريمة اللبنة مع باذنجان مكدوس بزيت الزيتون وجوز."
+          },
+          "prices": [
+            {
+              "amount": 900
+            }
+          ],
+          "photo": {
+            "small": "public/images/carte/labneh-makdous-480.webp",
+            "large": "public/images/carte/labneh-makdous-full.webp"
+          },
+          "featured": true,
+          "site": {
+            "tags": [
+              "V"
+            ],
+            "homePhoto": "labneh-makdous"
+          }
+        },
+        {
+          "id": "chankliche",
+          "name": {
+            "fr": "Chankliche",
+            "en": "Chankliche",
+            "ar": "شنكليش"
+          },
+          "description": {
+            "fr": "Un étonnant mariage de fromage frais, de tomates, d'oignons et de persil.",
+            "en": "A surprising marriage of fresh cheese, tomatoes, onions and parsley.",
+            "ar": "جبنة طازجة مع بندورة وبصل وبقدونس."
+          },
+          "prices": [
+            {
+              "amount": 900
+            }
+          ],
+          "photo": {
+            "small": "public/images/carte/chankliche-480.webp",
+            "large": "public/images/carte/chankliche-full.webp"
+          },
+          "featured": true,
+          "site": {
+            "tags": [
+              "V"
+            ],
+            "homePhoto": "chankliche"
+          }
+        },
+        {
+          "id": "trilogie-houmous",
+          "name": {
+            "fr": "Trilogie de hommous",
+            "en": "Hummus trilogy",
+            "ar": "ثلاثية الحمص"
+          },
+          "description": {
+            "fr": "Notre fameuse crème de pois chiche revisitée en 3 saveurs différentes, choix du chef.",
+            "en": "Our famous chickpea cream revisited in 3 different flavours, chef's choice.",
+            "ar": "الحمص بثلاث نكهات مختلفة، اختيار الشيف."
+          },
+          "prices": [
+            {
+              "amount": 1200
+            }
+          ],
+          "featured": true,
+          "site": {
+            "tags": [
+              "V"
+            ],
+            "homePhoto": "houmous"
+          }
+        }
+      ]
+    },
+    {
+      "id": "salades",
+      "name": {
+        "fr": "Les salades",
+        "en": "Salads",
+        "ar": "السلطات"
+      },
+      "items": [
+        {
+          "id": "taboule",
+          "name": {
+            "fr": "Taboulé",
+            "en": "Tabbouleh",
+            "ar": "تبولة"
+          },
+          "description": {
+            "fr": "Un judicieux mélange de persil haché et de dés de tomates, arrosé d'huile d'olive et de citron.",
+            "en": "Chopped parsley and diced tomatoes, dressed with olive oil and lemon.",
+            "ar": "بقدونس مفروم وبندورة مكعبة بزيت الزيتون والليمون."
+          },
+          "prices": [
+            {
+              "amount": 850
+            }
+          ],
+          "photo": {
+            "small": "public/images/carte/taboule-480.webp",
+            "large": "public/images/carte/taboule-full.webp"
+          },
+          "site": {
+            "tags": [
+              "VG"
+            ]
+          }
+        },
+        {
+          "id": "fattouche",
+          "name": {
+            "fr": "Fattouche",
+            "en": "Fattoush",
+            "ar": "فتوش"
+          },
+          "description": {
+            "fr": "Salade de crudités assaisonnée au sumac et à l'ail et parsemée de pain libanais grillé.",
+            "en": "Raw vegetable salad seasoned with sumac and garlic, scattered with toasted Lebanese bread.",
+            "ar": "خضار طازجة بالسماق والثوم وخبز لبناني محمّص."
+          },
+          "prices": [
+            {
+              "amount": 850
+            }
+          ],
+          "photo": {
+            "small": "public/images/carte/fattouche-480.webp",
+            "large": "public/images/carte/fattouche-full.webp"
+          },
+          "site": {
+            "tags": [
+              "VG"
+            ],
+            "homePhoto": "fattouche"
+          }
+        },
+        {
+          "id": "salade-du-moine",
+          "name": {
+            "fr": "Salade du moine",
+            "en": "Monk's salad",
+            "ar": "سلطة الراهب"
+          },
+          "description": {
+            "fr": "Aubergines grillées, tomates, oignons, persil arrosés d'une sauce au citron et de mélasse de grenade.",
+            "en": "Grilled aubergines, tomatoes, onions and parsley with a lemon and pomegranate molasses dressing.",
+            "ar": "باذنجان مشوي، بندورة، بصل، بقدونس، ليمون ودبس الرمان."
+          },
+          "prices": [
+            {
+              "amount": 1000
+            }
+          ],
+          "photo": {
+            "small": "public/images/carte/salade-du-moine-480.webp",
+            "large": "public/images/carte/salade-du-moine-full.webp"
+          },
+          "site": {
+            "tags": [
+              "VG"
+            ],
+            "homePhoto": "salade-du-moine"
+          }
+        }
+      ]
+    },
+    {
+      "id": "entrees-chaudes",
+      "name": {
+        "fr": "Entrées chaudes",
+        "en": "Hot starters",
+        "ar": "المقبلات الساخنة"
+      },
+      "items": [
+        {
+          "id": "houmous-viande",
+          "name": {
+            "fr": "Hommous viande",
+            "en": "Hummus with meat",
+            "ar": "حمص باللحمة"
+          },
+          "description": {
+            "fr": "Crème de pois chiche généreusement servie avec de l'émincé d'agneau et des pignons de pin.",
+            "en": "Chickpea cream generously topped with sliced lamb and pine nuts.",
+            "ar": "حمص مع شرائح لحم غنم وصنوبر."
+          },
+          "prices": [
+            {
+              "amount": 1100
+            }
+          ],
+          "photo": {
+            "small": "public/images/carte/houmous-viande-480.webp",
+            "large": "public/images/carte/houmous-viande-full.webp"
+          }
+        },
+        {
+          "id": "halloumi-grille",
+          "name": {
+            "fr": "Halloumi grillé",
+            "en": "Grilled halloumi",
+            "ar": "حلّوم مشوي"
+          },
+          "description": {
+            "fr": "Halloumi, fromage grillé.",
+            "en": "Grilled halloumi cheese.",
+            "ar": "جبنة حلّوم مشوية."
+          },
+          "prices": [
+            {
+              "amount": 1000
+            }
+          ],
+          "site": {
+            "tags": [
+              "V"
+            ]
+          }
+        },
+        {
+          "id": "batata-harra",
+          "name": {
+            "fr": "Batata harra",
+            "en": "Batata harra",
+            "ar": "بطاطا حرّة"
+          },
+          "description": {
+            "fr": "Morceaux de pomme de terre à l'ail et à la coriandre.",
+            "en": "Potato pieces with garlic and coriander.",
+            "ar": "مكعبات بطاطا بالثوم والكزبرة."
+          },
+          "prices": [
+            {
+              "amount": 900
+            }
+          ],
+          "photo": {
+            "small": "public/images/carte/batata-harra-480.webp",
+            "large": "public/images/carte/batata-harra-full.webp"
+          },
+          "site": {
+            "tags": [
+              "VG"
+            ],
+            "homePhoto": "batata-harra"
+          }
+        },
+        {
+          "id": "foie-de-volaille",
+          "name": {
+            "fr": "Foie de volaille",
+            "en": "Chicken liver",
+            "ar": "كبدة دجاج"
+          },
+          "description": {
+            "fr": "Foie de volaille cuisiné avec une sauce de mélasse de grenade et d'ail.",
+            "en": "Chicken liver cooked in a pomegranate molasses and garlic sauce.",
+            "ar": "كبدة دجاج بدبس الرمان والثوم."
+          },
+          "prices": [
+            {
+              "amount": 1000
+            }
+          ]
+        },
+        {
+          "id": "makanek",
+          "name": {
+            "fr": "Makanek",
+            "en": "Makanek",
+            "ar": "مقانق"
+          },
+          "description": {
+            "fr": "Saucisses libanaises au citron et mélasse de grenade.",
+            "en": "Lebanese sausages with lemon and pomegranate molasses.",
+            "ar": "مقانق لبنانية بالليمون ودبس الرمان."
+          },
+          "prices": [
+            {
+              "amount": 1000
+            }
+          ],
+          "photo": {
+            "small": "public/images/carte/makanek-480.webp",
+            "large": "public/images/carte/makanek-full.webp"
+          }
+        },
+        {
+          "id": "soujouk",
+          "name": {
+            "fr": "Soujouk",
+            "en": "Soujouk",
+            "ar": "سجق"
+          },
+          "description": {
+            "fr": "Saucisses relevées et cuisinées dans une sauce citron, tomate et cumin.",
+            "en": "Spiced sausages cooked in a lemon, tomato and cumin sauce.",
+            "ar": "سجق متبّل بصلصة الليمون والبندورة والكمون."
+          },
+          "prices": [
+            {
+              "amount": 1000
+            }
+          ],
+          "photo": {
+            "small": "public/images/carte/soujouk-480.webp",
+            "large": "public/images/carte/soujouk-full.webp"
+          },
+          "site": {
+            "tags": [
+              "EPICE"
+            ]
+          }
+        },
+        {
+          "id": "houmous-chawarma",
+          "name": {
+            "fr": "Hommous charawarma",
+            "en": "Hummus with shawarma",
+            "ar": "حمص بالشاورما"
+          },
+          "description": {
+            "fr": "Hommous avec du chawarma bœuf et mélasse de grenade.",
+            "en": "Hummus topped with beef shawarma and pomegranate molasses.",
+            "ar": "حمص مع شاورما لحم ودبس الرمان."
+          },
+          "prices": [
+            {
+              "amount": 1500
+            }
+          ]
+        },
+        {
+          "id": "viande-cerise",
+          "name": {
+            "fr": "Viande aux cerises",
+            "en": "Lamb with cherries",
+            "ar": "لحم بالكرز"
+          },
+          "description": {
+            "fr": "Cerises cuisinées avec de l'émincé d'agneau et des pignons de pin.",
+            "en": "Cherries cooked with sliced lamb and pine nuts.",
+            "ar": "كرز مطبوخ مع شرائح لحم غنم وصنوبر."
+          },
+          "prices": [
+            {
+              "amount": 1200
+            }
+          ]
+        },
+        {
+          "id": "frites",
+          "name": {
+            "fr": "Frites",
+            "en": "Fries",
+            "ar": "بطاطا مقلية"
+          },
+          "prices": [
+            {
+              "amount": 400
+            }
+          ],
+          "site": {
+            "tags": [
+              "VG"
+            ]
+          }
+        },
+        {
+          "id": "planche-beignets",
+          "name": {
+            "fr": "Planche de beignets",
+            "en": "Fritter platter",
+            "ar": "طبق مقليات"
+          },
+          "description": {
+            "fr": "8 pièces de beignets, sélectionnées par le chef.",
+            "en": "8 pieces of fritters, chosen by the chef.",
+            "ar": "8 قطع من المقليات يختارها الشيف."
+          },
+          "prices": [
+            {
+              "amount": 1800
+            }
+          ],
+          "photo": {
+            "small": "public/images/carte/planche-beignets-480.webp",
+            "large": "public/images/carte/planche-beignets-full.webp"
+          },
+          "site": {
+            "pieces": 8,
+            "tags": [
+              "A_PARTAGER"
+            ],
+            "homePhoto": "planche-beignets"
+          }
+        }
+      ]
+    },
+    {
+      "id": "beignets-chauds",
+      "name": {
+        "fr": "Beignets chauds",
+        "en": "Hot fritters",
+        "ar": "المقليات الساخنة"
+      },
+      "items": [
+        {
+          "id": "kebbe-viande",
+          "name": {
+            "fr": "Kebbi viande",
+            "en": "Meat kibbeh",
+            "ar": "كبّة لحم"
+          },
+          "description": {
+            "fr": "Boulettes de viande hachée et de blé concassé, qui cachent une farce à base de viande, oignons et pignons de pin.",
+            "en": "Minced meat and cracked wheat croquettes hiding a filling of meat, onions and pine nuts.",
+            "ar": "كرات لحم وبرغل تُخفي حشوة لحم وبصل وصنوبر."
+          },
+          "prices": [
+            {
+              "amount": 900
+            }
+          ],
+          "photo": {
+            "small": "public/images/carte/kebbe-viande-480.webp",
+            "large": "public/images/carte/kebbe-viande-full.webp"
+          },
+          "site": {
+            "pieces": 3,
+            "homePhoto": "kebbe-viande"
+          }
+        },
+        {
+          "id": "kebbe-citrouille",
+          "name": {
+            "fr": "Kebbi citrouille",
+            "en": "Pumpkin kibbeh",
+            "ar": "كبّة قرع"
+          },
+          "description": {
+            "fr": "Kebbi végétarien à base de citrouille, farci de blettes et pois chiches, légèrement citronné.",
+            "en": "Vegetarian pumpkin kibbeh stuffed with chard and chickpeas, lightly lemony.",
+            "ar": "كبّة نباتية بالقرع محشوة بسلق وحمص، بلمسة ليمون."
+          },
+          "prices": [
+            {
+              "amount": 900
+            }
+          ],
+          "photo": {
+            "small": "public/images/carte/kebbe-citrouille-480.webp",
+            "large": "public/images/carte/kebbe-citrouille-full.webp"
+          },
+          "site": {
+            "pieces": 3,
+            "tags": [
+              "V"
+            ],
+            "homePhoto": "kebbe-citrouille"
+          }
+        },
+        {
+          "id": "kebbe-soujouk",
+          "name": {
+            "fr": "Kebbi soujouk",
+            "en": "Soujouk kibbeh",
+            "ar": "كبّة سجق"
+          },
+          "description": {
+            "fr": "Kebbi garni de viande hachée à la saveur de soujouk.",
+            "en": "Kibbeh filled with minced meat flavoured like soujouk.",
+            "ar": "كبّة محشوة بلحم مفروم بنكهة السجق."
+          },
+          "prices": [
+            {
+              "amount": 900
+            }
+          ],
+          "site": {
+            "pieces": 3
+          }
+        },
+        {
+          "id": "kebbe-cup",
+          "name": {
+            "fr": "Kebbi cup",
+            "en": "Kibbeh cups",
+            "ar": "كبّة كاب"
+          },
+          "description": {
+            "fr": "4 cups de kebbi farcis, hommous et caviar d'aubergines.",
+            "en": "4 stuffed kibbeh cups, with hummus and aubergine caviar.",
+            "ar": "4 أكواب كبّة محشوة مع حمص وكافيار الباذنجان."
+          },
+          "prices": [
+            {
+              "amount": 800
+            }
+          ],
+          "photo": {
+            "small": "public/images/carte/kebbe-cup-480.webp",
+            "large": "public/images/carte/kebbe-cup-full.webp"
+          },
+          "site": {
+            "pieces": 4
+          }
+        },
+        {
+          "id": "kebbe-assortis",
+          "name": {
+            "fr": "Kebbi assorti",
+            "en": "Mixed kibbeh",
+            "ar": "كبّة مشكّلة"
+          },
+          "description": {
+            "fr": "Kebbi assorti (viande, hommous, aubergines, soujouk et citrouille).",
+            "en": "Mixed kibbeh (meat, hummus, aubergine, soujouk and pumpkin).",
+            "ar": "لحم، حمص، باذنجان، سجق وقرع."
+          },
+          "prices": [
+            {
+              "amount": 1200
+            }
+          ],
+          "site": {
+            "pieces": 5
+          }
+        },
+        {
+          "id": "falafel",
+          "name": {
+            "fr": "Falafel",
+            "en": "Falafel",
+            "ar": "فلافل"
+          },
+          "description": {
+            "fr": "Boulettes de fèves et de pois chiche avec du tarator (sauce sésame).",
+            "en": "Fava bean and chickpea balls with tarator (sesame sauce).",
+            "ar": "كرات فول وحمص مع الطرطور (صلصة الطحينة)."
+          },
+          "prices": [
+            {
+              "amount": 800
+            }
+          ],
+          "site": {
+            "pieces": 4,
+            "tags": [
+              "VG"
+            ]
+          }
+        },
+        {
+          "id": "samboussek-viande",
+          "name": {
+            "fr": "Sambousek viande",
+            "en": "Meat sambousek",
+            "ar": "سمبوسك لحم"
+          },
+          "description": {
+            "fr": "Rissoles fourrés à la viande hachée.",
+            "en": "Pastries filled with minced meat.",
+            "ar": "فطائر محشوة بلحم مفروم."
+          },
+          "prices": [
+            {
+              "amount": 800
+            }
+          ],
+          "photo": {
+            "small": "public/images/carte/samboussek-viande-480.webp",
+            "large": "public/images/carte/samboussek-viande-full.webp"
+          },
+          "site": {
+            "pieces": 4,
+            "homePhoto": "samboussek"
+          }
+        },
+        {
+          "id": "fatayer-epinards",
+          "name": {
+            "fr": "Fatayer épinards",
+            "en": "Spinach fatayer",
+            "ar": "فطاير سبانخ"
+          },
+          "description": {
+            "fr": "Une légère pâte brisée qui enveloppe des épinards assaisonnés.",
+            "en": "A light shortcrust pastry wrapped around seasoned spinach.",
+            "ar": "عجينة خفيفة تلفّ سبانخ متبّلة."
+          },
+          "prices": [
+            {
+              "amount": 800
+            }
+          ],
+          "site": {
+            "pieces": 4,
+            "tags": [
+              "VG"
+            ]
+          }
+        },
+        {
+          "id": "rakakat-fromage",
+          "name": {
+            "fr": "Rakakat fromage",
+            "en": "Cheese rakakat",
+            "ar": "رقاقات جبنة"
+          },
+          "description": {
+            "fr": "Pâte feuilletée qui cache une crème de fromages fondue.",
+            "en": "Flaky pastry hiding a melted cheese cream.",
+            "ar": "عجينة مورّقة تُخفي كريمة جبنة ذائبة."
+          },
+          "prices": [
+            {
+              "amount": 800
+            }
+          ],
+          "photo": {
+            "small": "public/images/carte/rakakat-fromage-480.webp",
+            "large": "public/images/carte/rakakat-fromage-full.webp"
+          },
+          "site": {
+            "pieces": 4,
+            "tags": [
+              "V"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "plats-grillades",
+      "name": {
+        "fr": "Plats et grillades",
+        "en": "Mains and grills",
+        "ar": "الأطباق والمشاوي"
+      },
+      "items": [
+        {
+          "id": "chiche-taouk",
+          "name": {
+            "fr": "Chiche taouk",
+            "en": "Chicken taouk",
+            "ar": "شيش طاووق"
+          },
+          "description": {
+            "fr": "2 brochettes de blanc de poulet dans une subtile marinade à l'ail et au citron, servies avec de la crème d'ail, frites et salade.",
+            "en": "2 chicken breast skewers in a subtle garlic and lemon marinade, with garlic cream, fries and salad.",
+            "ar": "سيخان من صدر الدجاج بتتبيلة الثوم والليمون، مع توم وبطاطا مقلية وسلطة."
+          },
+          "prices": [
+            {
+              "amount": 1900
+            }
+          ]
+        },
+        {
+          "id": "brochettes-agneau",
+          "name": {
+            "fr": "Brochettes d'agneau",
+            "en": "Lamb skewers",
+            "ar": "أسياخ لحم غنم"
+          },
+          "description": {
+            "fr": "2 brochettes de viande d'agneau en morceaux (accompagnement salade et frites).",
+            "en": "2 skewers of lamb pieces (served with salad and fries).",
+            "ar": "سيخان من قطع لحم الغنم (مع سلطة وبطاطا مقلية)."
+          },
+          "prices": [
+            {
+              "amount": 2200
+            }
+          ]
+        },
+        {
+          "id": "grillade-mixte",
+          "name": {
+            "fr": "Grillades mixtes",
+            "en": "Mixed grill",
+            "ar": "مشاوي مشكّلة"
+          },
+          "description": {
+            "fr": "3 brochettes : kafta, chiche taouk et brochette d'agneau (accompagnement salade et frites).",
+            "en": "3 skewers: kafta, chicken taouk and lamb (served with salad and fries).",
+            "ar": "3 أسياخ: كفتة، شيش طاووق ولحم غنم (مع سلطة وبطاطا مقلية)."
+          },
+          "prices": [
+            {
+              "amount": 2400
+            }
+          ],
+          "photo": {
+            "small": "public/images/carte/grillade-mixte-480.webp",
+            "large": "public/images/carte/grillade-mixte-full.webp"
+          },
+          "site": {
+            "homePhoto": "grillades-feu"
+          }
+        },
+        {
+          "id": "kafta",
+          "name": {
+            "fr": "Kafta",
+            "en": "Kafta",
+            "ar": "كفتة"
+          },
+          "description": {
+            "fr": "3 brochettes d'agneau haché (accompagnement salade et frites).",
+            "en": "3 skewers of minced lamb (served with salad and fries).",
+            "ar": "3 أسياخ من لحم غنم مفروم (مع سلطة وبطاطا مقلية)."
+          },
+          "prices": [
+            {
+              "amount": 2050
+            }
+          ],
+          "photo": {
+            "small": "public/images/carte/kafta-480.webp",
+            "large": "public/images/carte/kafta-full.webp"
+          }
+        },
+        {
+          "id": "kafta-maison-l",
+          "name": {
+            "fr": "Kafta Maison L",
+            "en": "Kafta Maison L",
+            "ar": "كفتة ميزون إل"
+          },
+          "description": {
+            "fr": "3 brochettes de viande hachée avec pistache, coriandre, tomate et oignons grillés (accompagnement salade et frites).",
+            "en": "3 skewers of minced meat with pistachio, coriander, tomato and grilled onions (served with salad and fries).",
+            "ar": "3 أسياخ لحم مفروم بالفستق والكزبرة والبندورة والبصل المشوي (مع سلطة وبطاطا مقلية)."
+          },
+          "prices": [
+            {
+              "amount": 2150
+            }
+          ],
+          "photo": {
+            "small": "public/images/carte/kafta-maison-l-480.webp",
+            "large": "public/images/carte/kafta-maison-l-full.webp"
+          },
+          "site": {
+            "homePhoto": "kafta-maison-l"
+          }
+        },
+        {
+          "id": "poulet-desosse",
+          "name": {
+            "fr": "Poulet désossé",
+            "en": "Boneless chicken",
+            "ar": "دجاج مفرّغ"
+          },
+          "description": {
+            "fr": "Cuisse de poulet désossée marinée, servie avec salade, frites et crème d'ail.",
+            "en": "Marinated boneless chicken thigh, served with salad, fries and garlic cream.",
+            "ar": "فخذ دجاج مفرّغ متبّل، مع سلطة وبطاطا مقلية وتوم."
+          },
+          "prices": [
+            {
+              "amount": 2050
+            }
+          ]
+        },
+        {
+          "id": "kafta-poivrons",
+          "name": {
+            "fr": "Kafta aux poivrons rouges",
+            "en": "Kafta with red peppers",
+            "ar": "كفتة بالفلفل الأحمر"
+          },
+          "description": {
+            "fr": "3 brochettes de viande hachée avec un mélange de poivrons (accompagnement salade et frites).",
+            "en": "3 skewers of minced meat with a mix of peppers (served with salad and fries).",
+            "ar": "3 أسياخ لحم مفروم مع تشكيلة فلفل (مع سلطة وبطاطا مقلية)."
+          },
+          "prices": [
+            {
+              "amount": 2050
+            }
+          ]
+        },
+        {
+          "id": "trilogie-kafta",
+          "name": {
+            "fr": "Trilogie de kafta",
+            "en": "Kafta trilogy",
+            "ar": "ثلاثية الكفتة"
+          },
+          "description": {
+            "fr": "Assortiment de 3 brochettes de kafta (accompagnement salade et frites).",
+            "en": "An assortment of 3 kafta skewers (served with salad and fries).",
+            "ar": "تشكيلة من 3 أسياخ كفتة (مع سلطة وبطاطا مقلية)."
+          },
+          "prices": [
+            {
+              "amount": 2200
+            }
+          ]
+        },
+        {
+          "id": "chawarma-poulet",
+          "name": {
+            "fr": "Chawarma poulet",
+            "en": "Chicken shawarma",
+            "ar": "شاورما دجاج"
+          },
+          "description": {
+            "fr": "Émincé de poulet mariné à la libanaise, accompagné de crème d'ail, servi avec frites et salade.",
+            "en": "Lebanese-marinated sliced chicken with garlic cream, served with fries and salad.",
+            "ar": "دجاج متبّل على الطريقة اللبنانية مع توم، وبطاطا مقلية وسلطة."
+          },
+          "prices": [
+            {
+              "amount": 1900
+            }
+          ]
+        },
+        {
+          "id": "chawarma-boeuf",
+          "name": {
+            "fr": "Chawarma bœuf",
+            "en": "Beef shawarma",
+            "ar": "شاورما لحم"
+          },
+          "description": {
+            "fr": "Émincé de filet de bœuf avec une salade nappée de sauce sésame et de tomate grillée.",
+            "en": "Sliced beef fillet with a salad dressed in sesame sauce and grilled tomato.",
+            "ar": "شرائح فيليه لحم بقري مع سلطة بصلصة الطحينة وبندورة مشوية."
+          },
+          "prices": [
+            {
+              "amount": 2100
+            }
+          ]
+        },
+        {
+          "id": "chawarma-mixte",
+          "name": {
+            "fr": "Chawarma mixte",
+            "en": "Mixed shawarma",
+            "ar": "شاورما مشكّلة"
+          },
+          "description": {
+            "fr": "Émincé de filet de bœuf et poulet mariné à la libanaise, accompagné de sauce sésame et crème d'ail, servi avec frites et salade.",
+            "en": "Sliced beef fillet and Lebanese-marinated chicken with sesame sauce and garlic cream, served with fries and salad.",
+            "ar": "لحم بقري ودجاج متبّل مع طحينة وتوم، وبطاطا مقلية وسلطة."
+          },
+          "prices": [
+            {
+              "amount": 2200
+            }
+          ]
+        },
+        {
+          "id": "arayess",
+          "name": {
+            "fr": "Arayess",
+            "en": "Arayess",
+            "ar": "عرايس"
+          },
+          "description": {
+            "fr": "Le pain libanais se met en quatre pour couver chaudement ce mélange d'agneau haché, servi avec du yaourt.",
+            "en": "Lebanese bread warmly wrapped around minced lamb, served with yoghurt.",
+            "ar": "خبز لبناني يحتضن لحم غنم مفروماً، يُقدَّم مع اللبن."
+          },
+          "prices": [
+            {
+              "amount": 1800
+            }
+          ],
+          "photo": {
+            "small": "public/images/carte/arayess-480.webp",
+            "large": "public/images/carte/arayess-full.webp"
+          }
+        },
+        {
+          "id": "accompagnement",
+          "name": {
+            "fr": "Accompagnement",
+            "en": "Side",
+            "ar": "طبق جانبي"
+          },
+          "description": {
+            "fr": "Frites, hommous, moutabbal ou labneh.",
+            "en": "Fries, hummus, moutabbal or labneh.",
+            "ar": "بطاطا مقلية، حمص، متبّل أو لبنة."
+          },
+          "prices": [
+            {
+              "amount": 300
+            }
+          ]
+        },
+        {
+          "id": "mezze-chef",
+          "name": {
+            "fr": "Mézzé",
+            "en": "Mezze",
+            "ar": "مازة"
+          },
+          "description": {
+            "fr": "Assortiment d'entrées et de beignets sélectionné par le chef (option végétarienne). Servi à partir de 2 personnes.",
+            "en": "An assortment of starters and fritters chosen by the chef (vegetarian option). Served from 2 people.",
+            "ar": "تشكيلة مقبلات ومقليات يختارها الشيف (خيار نباتي). من شخصين."
+          },
+          "prices": [
+            {
+              "label": {
+                "fr": "par personne",
+                "en": "per person",
+                "ar": "للشخص"
+              },
+              "amount": 2500
+            }
+          ],
+          "photo": {
+            "small": "public/images/carte/mezze-chef-480.webp",
+            "large": "public/images/carte/mezze-chef-full.webp"
+          },
+          "site": {
+            "tags": [
+              "A_PARTAGER"
+            ]
+          }
+        },
+        {
+          "id": "mezze-maison-l",
+          "name": {
+            "fr": "Mézzé Maison L",
+            "en": "Mezze Maison L",
+            "ar": "مازة ميزون إل"
+          },
+          "description": {
+            "fr": "Assortiment d'entrées et de beignets sélectionné par le chef, accompagné de 2 brochettes : kafta et taouk. Servi à partir de 2 personnes.",
+            "en": "An assortment of starters and fritters chosen by the chef, with 2 skewers: kafta and taouk. Served from 2 people.",
+            "ar": "تشكيلة مقبلات ومقليات يختارها الشيف مع سيخي كفتة وطاووق. من شخصين."
+          },
+          "prices": [
+            {
+              "label": {
+                "fr": "par personne",
+                "en": "per person",
+                "ar": "للشخص"
+              },
+              "amount": 3600
+            }
+          ],
+          "photo": {
+            "small": "public/images/carte/mezze-maison-l-480.webp",
+            "large": "public/images/carte/mezze-maison-l-full.webp"
+          },
+          "site": {
+            "tags": [
+              "A_PARTAGER"
+            ]
+          }
+        },
+        {
+          "id": "midi-express",
+          "name": {
+            "fr": "Midi express",
+            "en": "Express lunch",
+            "ar": "غداء سريع"
+          },
+          "description": {
+            "fr": "Chawarma poulet, ou 2 brochettes (taouk et kafta), ou une assiette falafel (accompagnement salade et frites).",
+            "en": "Chicken shawarma, or 2 skewers (taouk and kafta), or a falafel plate (served with salad and fries).",
+            "ar": "شاورما دجاج، أو سيخان (طاووق وكفتة)، أو طبق فلافل (مع سلطة وبطاطا مقلية)."
+          },
+          "prices": [
+            {
+              "amount": 1700
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "name": {
+        "fr": "Desserts libanais",
+        "en": "Lebanese desserts",
+        "ar": "الحلويات اللبنانية"
+      },
+      "items": [
+        {
+          "id": "nammoura",
+          "name": {
+            "fr": "Nammoura",
+            "en": "Nammoura",
+            "ar": "نمّورة"
+          },
+          "description": {
+            "fr": "Gâteau de semoule au miel préparé avec de la fleur d'oranger et de l'eau de rose, présenté avec sa petite amande.",
+            "en": "Semolina cake with honey, orange blossom and rose water, topped with a small almond.",
+            "ar": "كعكة سميد بالعسل وماء الزهر وماء الورد، مع لوزة صغيرة."
+          },
+          "prices": [
+            {
+              "amount": 400
+            }
+          ],
+          "photo": {
+            "small": "public/images/carte/nammoura-480.webp",
+            "large": "public/images/carte/nammoura-full.webp"
+          }
+        },
+        {
+          "id": "mouhalabiyeh",
+          "name": {
+            "fr": "Mouhalabiyé",
+            "en": "Mouhalabiyeh",
+            "ar": "مهلبية"
+          },
+          "description": {
+            "fr": "Flan libanais à la fleur d'oranger, arrosé de sirop de sucre, saupoudré de pistaches et d'amandes effilées.",
+            "en": "Lebanese orange-blossom flan with sugar syrup, pistachios and flaked almonds.",
+            "ar": "مهلبية بماء الزهر مع قطر وفستق ولوز مشرّح."
+          },
+          "prices": [
+            {
+              "amount": 450
+            }
+          ],
+          "photo": {
+            "small": "public/images/carte/mouhalabiyeh-480.webp",
+            "large": "public/images/carte/mouhalabiyeh-full.webp"
+          },
+          "site": {
+            "homePhoto": "mouhalabiyeh"
+          }
+        },
+        {
+          "id": "baklawa",
+          "name": {
+            "fr": "Baklawa",
+            "en": "Baklawa",
+            "ar": "بقلاوة"
+          },
+          "description": {
+            "fr": "Petit gâteau libanais subtilement fourré de noix de cajou ou de pistaches.",
+            "en": "A small Lebanese pastry subtly filled with cashews or pistachios.",
+            "ar": "حلوى لبنانية محشوة بالكاجو أو الفستق."
+          },
+          "prices": [
+            {
+              "amount": 450
+            }
+          ],
+          "photo": {
+            "small": "public/images/carte/baklawa-480.webp",
+            "large": "public/images/carte/baklawa-full.webp"
+          }
+        },
+        {
+          "id": "aych-el-saray",
+          "name": {
+            "fr": "Aych el saray",
+            "en": "Aych el saray",
+            "ar": "عيش السرايا"
+          },
+          "description": {
+            "fr": "Une crème de lait couvrant une couche de biscottes caramélisées, saupoudrée de pistaches.",
+            "en": "Milk cream over a layer of caramelised rusks, sprinkled with pistachios.",
+            "ar": "قشطة فوق طبقة بسكويت بالكراميل مع فستق."
+          },
+          "prices": [
+            {
+              "amount": 500
+            }
+          ],
+          "photo": {
+            "small": "public/images/carte/aych-el-saray-480.webp",
+            "large": "public/images/carte/aych-el-saray-full.webp"
+          }
+        },
+        {
+          "id": "osmalliyeh",
+          "name": {
+            "fr": "Osmaliye",
+            "en": "Osmalliyeh",
+            "ar": "عثمللية"
+          },
+          "description": {
+            "fr": "Galette de cheveux d'ange fourrée à la crème de lait et pistaches.",
+            "en": "Angel-hair pastry filled with milk cream and pistachios.",
+            "ar": "كنافة شعر الملاك محشوة بالقشطة والفستق."
+          },
+          "prices": [
+            {
+              "amount": 700
+            }
+          ],
+          "photo": {
+            "small": "public/images/carte/osmalliyeh-480.webp",
+            "large": "public/images/carte/osmalliyeh-full.webp"
+          },
+          "site": {
+            "homePhoto": "osmalliyeh"
+          }
+        },
+        {
+          "id": "halawet-el-jeben",
+          "name": {
+            "fr": "Halawet el jeben",
+            "en": "Halawet el jeben",
+            "ar": "حلاوة الجبن"
+          },
+          "description": {
+            "fr": "Pâte à base de fromages farcie de crème de lait et pistaches.",
+            "en": "Cheese-based dough filled with milk cream and pistachios.",
+            "ar": "عجينة جبنة محشوة بالقشطة والفستق."
+          },
+          "prices": [
+            {
+              "amount": 700
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "boissons-fraiches",
+      "name": {
+        "fr": "Boissons fraîches",
+        "en": "Cold drinks",
+        "ar": "المشروبات الباردة"
+      },
+      "items": [
+        {
+          "id": "boisson-maison-l",
+          "name": {
+            "fr": "Maison L",
+            "en": "Maison L",
+            "ar": "ميزون إل"
+          },
+          "description": {
+            "fr": "Jus d'ananas, jus d'orange et sirop de rose, 33 cl.",
+            "en": "Pineapple juice, orange juice and rose syrup, 33 cl.",
+            "ar": "عصير أناناس وبرتقال وشراب الورد، 33 سل."
+          },
+          "prices": [
+            {
+              "amount": 600
+            }
+          ],
+          "photo": {
+            "small": "public/images/carte/boisson-maison-l-480.webp",
+            "large": "public/images/carte/boisson-maison-l-full.webp"
+          }
+        },
+        {
+          "id": "ward",
+          "name": {
+            "fr": "Ward",
+            "en": "Ward",
+            "ar": "ورد"
+          },
+          "description": {
+            "fr": "Sirop de rose à l'eau, 33 cl.",
+            "en": "Rose syrup with water, 33 cl.",
+            "ar": "شراب الورد بالماء، 33 سل."
+          },
+          "prices": [
+            {
+              "amount": 500
+            }
+          ]
+        },
+        {
+          "id": "limonade",
+          "name": {
+            "fr": "Limonade libanaise",
+            "en": "Lebanese lemonade",
+            "ar": "ليموناضة لبنانية"
+          },
+          "description": {
+            "fr": "Citron pressé, fleur d'oranger (option gazeuse).",
+            "en": "Pressed lemon, orange blossom (sparkling option).",
+            "ar": "ليمون معصور وماء زهر (خيار فوّار)."
+          },
+          "prices": [
+            {
+              "amount": 700
+            }
+          ]
+        },
+        {
+          "id": "jallab",
+          "name": {
+            "fr": "Jallab",
+            "en": "Jallab",
+            "ar": "جلّاب"
+          },
+          "description": {
+            "fr": "Sirop de dattes, pignons de pin.",
+            "en": "Date syrup, pine nuts.",
+            "ar": "شراب التمر وصنوبر."
+          },
+          "prices": [
+            {
+              "amount": 600
+            }
+          ],
+          "photo": {
+            "small": "public/images/carte/jallab-480.webp",
+            "large": "public/images/carte/jallab-full.webp"
+          }
+        },
+        {
+          "id": "jus-fruits",
+          "name": {
+            "fr": "Jus de fruits",
+            "en": "Fruit juice",
+            "ar": "عصائر فواكه"
+          },
+          "description": {
+            "fr": "Orange, ananas, tomate ou pomme, 35 cl.",
+            "en": "Orange, pineapple, tomato or apple, 35 cl.",
+            "ar": "برتقال، أناناس، بندورة أو تفاح، 35 سل."
+          },
+          "prices": [
+            {
+              "amount": 400
+            }
+          ],
+          "photo": {
+            "small": "public/images/carte/jus-fruits-480.webp",
+            "large": "public/images/carte/jus-fruits-full.webp"
+          }
+        },
+        {
+          "id": "sodas",
+          "name": {
+            "fr": "Sodas",
+            "en": "Sodas",
+            "ar": "مشروبات غازية"
+          },
+          "description": {
+            "fr": "Coca, Coca zéro ou Perrier 33 cl, Seven Up, Schweppes ou Orangina 33 cl.",
+            "en": "Coca-Cola, Coca-Cola Zero or Perrier 33 cl, Seven Up, Schweppes or Orangina 33 cl.",
+            "ar": "كوكا، كوكا زيرو أو بيرييه 33 سل، سفن أب، شويبس أو أورانجينا 33 سل."
+          },
+          "prices": [
+            {
+              "amount": 400
+            }
+          ]
+        },
+        {
+          "id": "eau-50",
+          "name": {
+            "fr": "Evian, San Pellegrino 50 cl",
+            "en": "Evian, San Pellegrino 50 cl",
+            "ar": "إيفيان، سان بيليغرينو 50 سل"
+          },
+          "prices": [
+            {
+              "amount": 400
+            }
+          ]
+        },
+        {
+          "id": "eau-100",
+          "name": {
+            "fr": "Evian, San Pellegrino 100 cl",
+            "en": "Evian, San Pellegrino 100 cl",
+            "ar": "إيفيان، سان بيليغرينو 100 سل"
+          },
+          "prices": [
+            {
+              "amount": 550
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "boissons-chaudes",
+      "name": {
+        "fr": "Boissons chaudes",
+        "en": "Hot drinks",
+        "ar": "المشروبات الساخنة"
+      },
+      "items": [
+        {
+          "id": "cafe",
+          "name": {
+            "fr": "Café",
+            "en": "Coffee",
+            "ar": "قهوة"
+          },
+          "prices": [
+            {
+              "amount": 250
+            }
+          ]
+        },
+        {
+          "id": "cafe-blanc",
+          "name": {
+            "fr": "Café blanc",
+            "en": "White coffee",
+            "ar": "قهوة بيضاء"
+          },
+          "prices": [
+            {
+              "amount": 300
+            }
+          ]
+        },
+        {
+          "id": "deca",
+          "name": {
+            "fr": "Déca",
+            "en": "Decaf",
+            "ar": "قهوة منزوعة الكافيين"
+          },
+          "prices": [
+            {
+              "amount": 250
+            }
+          ]
+        },
+        {
+          "id": "the-menthe",
+          "name": {
+            "fr": "Verre de thé à la menthe",
+            "en": "Glass of mint tea",
+            "ar": "كأس شاي بالنعناع"
+          },
+          "prices": [
+            {
+              "amount": 300
+            }
+          ]
+        },
+        {
+          "id": "cafe-au-lait",
+          "name": {
+            "fr": "Café au lait",
+            "en": "Coffee with milk",
+            "ar": "قهوة بالحليب"
+          },
+          "prices": [
+            {
+              "amount": 500
+            }
+          ]
+        },
+        {
+          "id": "chocolat-chaud",
+          "name": {
+            "fr": "Chocolat chaud",
+            "en": "Hot chocolate",
+            "ar": "شوكولا ساخنة"
+          },
+          "prices": [
+            {
+              "amount": 500
+            }
+          ]
+        },
+        {
+          "id": "cafe-douceur",
+          "name": {
+            "fr": "Café ou thé douceur",
+            "en": "Coffee or tea with a sweet",
+            "ar": "قهوة أو شاي مع حلوى"
+          },
+          "description": {
+            "fr": "Un café ou un thé à la menthe accompagné d'un dessert libanais.",
+            "en": "A coffee or mint tea served with a Lebanese dessert.",
+            "ar": "قهوة أو شاي بالنعناع مع حلوى لبنانية."
+          },
+          "prices": [
+            {
+              "amount": 700
+            }
+          ],
+          "photo": {
+            "small": "public/images/carte/cafe-douceur-480.webp",
+            "large": "public/images/carte/cafe-douceur-full.webp"
+          }
+        }
+      ]
+    }
+  ]
+}

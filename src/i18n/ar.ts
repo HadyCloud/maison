@@ -100,6 +100,7 @@ export const ar = {
     title: "*القائمة*",
     priceTbd: "السعر في المطعم",
     pieces: "قطع",
+    extras: "إضافات:",
     enlargePhoto: "تكبير الصورة",
     closePhoto: "إغلاق الصورة",
     allergens: "قائمة مسببات الحساسية متوفرة عند الطلب.",
