@@ -679,6 +679,10 @@
               "amount": 400
             }
           ],
+          "photo": {
+            "small": "public/carte-photos/frites-9dmavl1h-480.jpg",
+            "large": "public/carte-photos/frites-9dmavl1h-1280.jpg"
+          },
           "site": {
             "tags": [
               "VG"
