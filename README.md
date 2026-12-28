@@ -43,7 +43,7 @@ Everything editable is plain data; components never hard-code facts.
 | What | File | Notes |
 |---|---|---|
 | Address, phones, hours, socials, rating, legal | `src/config/site.ts` | Uncertain fields carry `confirmed: false`. The hours drive the live "CE SOIR · 19H – 23H" line (Europe/Paris). |
-| Menu | `content/carte.json` | Dishes, prices (in cents; none shows "Prix sur place"), extras, photos and translations. The restaurateur edits it in Locabey Editor: see below. Checked at build time by `src/content/menu-schema.ts`. |
+| Menu | `content/carte.json` | Dishes, prices (in cents; none shows "Prix sur place"), extras, allergens, photos and translations. The restaurateur edits it in Locabey Editor: see below. Checked at build time by `src/content/menu-schema.ts`. |
 | Signatures | `"featured": true` in `content/carte.json` | Shown on the home page, in the order of the menu. A signature must have a photo, or the build fails. |
 | Copy, FR / EN | `src/i18n/fr.ts`, `src/i18n/en.ts` | `*word*` renders the italic serif word. The EN dictionary is type-checked against the FR one. |
 | Photo ↔ dish mapping | `src/content/photo-map.ts` | See below. |
@@ -57,6 +57,8 @@ The restaurateur changes the dishes in Locabey Editor, https://editor.locabey.co
 - The editor only writes `content/carte.json` and `public/carte-photos/`: the photos it sends, and `version.json`, which tells it that a publication is online.
 - `content/carte.json` can still be edited by hand: the editor starts again from what is on GitHub. Categories are managed this way, as well as what only this site knows (`site`: pieces, diets, photo on the home page).
 - A text without an up-to-date translation is shown in French. Dishes with `"hidden": true` and empty categories are not shown.
+- The allergens a dish lists show as icons under it, and with their names at the end of the menu. Icons and names are in `src/content/allergens.ts`, the same file as in the editor.
+- `content/carte-pdf.css` is the look of the menu the restaurateur prints from the editor (its `docs/carte-pdf.md`). The site does not use it.
 - No test may name a real dish: they use `tests/carte-fixture.ts`, or read the file.
 
 ## Add photos or a new video — `pnpm assets`

@@ -4,6 +4,7 @@
  * file when the site is built, and turns it into what the pages show.
  */
 import { z } from "zod";
+import { ALLERGEN_KEYS } from "./allergens";
 import { cartePhoto } from "./carte-photos";
 
 /** French, and the translations that are up to date. The pages show the French when one is missing. */
@@ -36,6 +37,7 @@ const menuItemSchema = z
     /** One price per dish on this site, with an optional note ("par personne"). None: "Prix sur place". */
     prices: z.array(z.object({ label: text.optional(), amount })).max(1),
     addons: z.array(z.object({ name: text, amount })).default([]),
+    allergens: z.array(z.enum(ALLERGEN_KEYS)).default([]),
     photo: z.object({ small: z.string(), large: z.string() }).optional(),
     /** Sold out: not shown. */
     hidden: z.boolean().default(false),

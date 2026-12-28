@@ -3,6 +3,7 @@ import { join } from "node:path";
 import { render, screen, within } from "@testing-library/react";
 import { describe, expect, it } from "vitest";
 import { SignatureCard } from "@/components/sections/home/SignatureCard";
+import { AllergenLegend } from "@/components/sections/menu/Allergens";
 import { MenuItemRow } from "@/components/sections/menu/MenuItemRow";
 import { MenuSection } from "@/components/sections/menu/MenuSection";
 import { menu } from "@/content/menu";
@@ -84,6 +85,7 @@ describe("reading the carte", () => {
     expect(() => menuSchema.parse(withFirst({ prices: [{ amount: 800 }, { amount: 900 }] }))).toThrow();
     expect(() => menuSchema.parse(withFirst({ prices: [{ amount: 8.5 }] }))).toThrow();
     expect(() => menuSchema.parse(withFirst({ name: { fr: "" } }))).toThrow();
+    expect(() => menuSchema.parse(withFirst({ allergens: ["noix"] }))).toThrow();
   });
 
   it("formats prices with two decimals per locale", () => {
@@ -138,6 +140,19 @@ describe("menu list rendering", () => {
     );
   });
 
+  it("shows the allergens as icons, with their names in the language of the page", () => {
+    render2(
+      <>
+        <MenuItemRow item={dish("mouhammara")} dict={en} />
+        <MenuItemRow item={dish("sans-prix")} dict={en} />
+      </>,
+    );
+    const [some, none] = screen.getAllByTestId("menu-item");
+    const icons = within(some as HTMLElement).getByLabelText("Allergens: Nuts, Sesame");
+    expect(icons.querySelectorAll("svg")).toHaveLength(2);
+    expect(none?.querySelector("details")).toBeNull();
+  });
+
   it("shows a small photo only for items that have one", () => {
     render2(
       <>
@@ -166,6 +181,28 @@ describe("menu list rendering", () => {
     render(<MenuSection category={category} dict={fr} />);
     expect(screen.getByRole("heading", { level: 2, name: "Mezzés" })).toBeInTheDocument();
     expect(screen.getAllByTestId("menu-item")).toHaveLength(category.items.length);
+  });
+});
+
+describe("the end of the carte", () => {
+  it("names the icons that are used, and only them", () => {
+    render(<AllergenLegend menu={fixture} dict={fr} />);
+    expect(screen.getAllByRole("listitem").map((li) => li.textContent)).toEqual([
+      "Gluten",
+      "Fruits à coque",
+      "Sésame",
+    ]);
+    expect(screen.getByText(/^Un plat sans icône peut quand même contenir un allergène/)).toBeInTheDocument();
+  });
+
+  it("says how to know the allergens as long as no dish lists any", () => {
+    const categories = fixture.categories.map((c) => ({
+      ...c,
+      items: c.items.map((i) => ({ ...i, allergens: [] })),
+    }));
+    render(<AllergenLegend menu={{ categories }} dict={fr} />);
+    expect(screen.getByText(fr.menuPage.allergens)).toBeInTheDocument();
+    expect(screen.queryByRole("list")).toBeNull();
   });
 });
 
