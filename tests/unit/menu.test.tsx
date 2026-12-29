@@ -45,7 +45,7 @@ describe("content/carte.json", () => {
 describe("reading the carte", () => {
   it("leaves out the sold-out dishes, and the categories they leave empty", () => {
     expect(fixture.categories.map((c) => [c.id, c.items.map((i) => i.id)])).toEqual([
-      ["mezzes", ["mouhammara", "kebbe", "a-partager", "sans-prix"]],
+      ["mezzes", ["mouhammara", "kebbe", "a-partager", "vin", "sans-prix"]],
       ["douceurs", ["knefe-ab12"]],
     ]);
   });
@@ -53,7 +53,11 @@ describe("reading the carte", () => {
   it("gives prices in euros, with their note", () => {
     expect(dish("mouhammara")).toMatchObject({ price: 8.5, priceNote: undefined });
     expect(dish("a-partager")).toMatchObject({ price: 25, priceNote: { en: "per person" } });
-    expect(dish("sans-prix").price).toBeNull();
+    expect(dish("vin").prices).toMatchObject([
+      { value: 28, note: { fr: "bouteille" } },
+      { value: 6.5, note: { fr: "verre" } },
+    ]);
+    expect(dish("sans-prix")).toMatchObject({ price: null, prices: [] });
   });
 
   it("drops the translations of a former French text", () => {
@@ -81,7 +85,6 @@ describe("reading the carte", () => {
   it("refuses what the pages cannot show", () => {
     expect(() => menuSchema.parse(withFirst({ id: "kebbe" }))).toThrow(/Duplicate item ids: kebbe/);
     expect(() => menuSchema.parse(withFirst({ photo: undefined, site: {} }))).toThrow(/needs a photo/);
-    expect(() => menuSchema.parse(withFirst({ prices: [{ amount: 800 }, { amount: 900 }] }))).toThrow();
     expect(() => menuSchema.parse(withFirst({ prices: [{ amount: 8.5 }] }))).toThrow();
     expect(() => menuSchema.parse(withFirst({ name: { fr: "" } }))).toThrow();
   });
@@ -118,6 +121,12 @@ describe("menu list rendering", () => {
     );
     expect(screen.getByText("per person")).toBeInTheDocument();
     expect(screen.getByText(/3 pieces/)).toBeInTheDocument();
+  });
+
+  it("shows every price of a dish with its label", () => {
+    render2(<MenuItemRow item={dish("vin")} dict={fr} />);
+    expect(screen.getByText("28,00 €")).toHaveTextContent("28,00 € bouteille");
+    expect(screen.getByText("6,50 €")).toHaveTextContent("6,50 € verre");
   });
 
   it("lists the extras with their price", () => {
@@ -183,7 +192,7 @@ it("tells Google what the page shows", () => {
   expect(hasMenuSection[0]?.hasMenuItem[0]).toMatchObject({
     description: "Red peppers and walnuts.",
     suitableForDiet: "https://schema.org/VeganDiet",
-    offers: { price: "8.50", priceCurrency: "EUR" },
+    offers: [{ price: "8.50", priceCurrency: "EUR" }],
   });
   expect(hasMenuSection[1]?.hasMenuItem[0]?.name).toBe("Knefé au fromage");
 });

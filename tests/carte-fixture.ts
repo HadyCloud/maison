@@ -43,6 +43,14 @@ export const CARTE = {
           name: { fr: "Mezzé du chef", en: "Chef's mezze", ar: "مازة الشيف" },
           prices: [{ label: { fr: "par personne", en: "per person", ar: "للشخص" }, amount: 2500 }],
         },
+        {
+          id: "vin",
+          name: { fr: "Vin rouge", en: "Red wine", ar: "نبيذ أحمر" },
+          prices: [
+            { label: { fr: "bouteille", en: "bottle", ar: "زجاجة" }, amount: 2800 },
+            { label: { fr: "verre", en: "glass", ar: "كأس" }, amount: 650 },
+          ],
+        },
         { id: "sans-prix", name: { fr: "Poisson du jour" }, prices: [] },
         { id: "epuise", name: { fr: "Halloumi" }, prices: [{ amount: 900 }], hidden: true },
       ],

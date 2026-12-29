@@ -5,11 +5,24 @@ import type { Dictionary, Lang } from "@/i18n";
 import { cn, formatPrice, menuText } from "@/lib/format";
 import { MenuPhoto } from "./MenuPhoto";
 
-/** One dish: name and price on the first line, description, extras. A small photo on the left when it has one. */
-export function MenuItemRow({ item, dict }: { item: MenuItem; dict: Dictionary }) {
+/**
+ * One dish: name and price on the first line, description, extras. A small photo on the left when it has one.
+ * `compact`: a lower card, for the categories without photos.
+ */
+export function MenuItemRow({
+  item,
+  dict,
+  compact = false,
+}: {
+  item: MenuItem;
+  dict: Dictionary;
+  compact?: boolean;
+}) {
   const lang = dict.lang as Lang;
-  const { photo, priceNote } = item;
-  const priceText = item.price !== null ? formatPrice(item.price, lang) : dict.menuPage.priceTbd;
+  const { photo } = item;
+  const prices = item.prices.length
+    ? item.prices.map(({ value, note }) => ({ text: formatPrice(value, lang), note }))
+    : [{ text: dict.menuPage.priceTbd, note: undefined }];
   const name = menuText(item.name, lang);
   const words = name.split(" ");
   const last = words.pop();
@@ -19,8 +32,11 @@ export function MenuItemRow({ item, dict }: { item: MenuItem; dict: Dictionary }
       id={item.id}
       data-testid="menu-item"
       className={cn(
-        "grid grid-cols-[1fr_4rem] gap-x-5 border-rule border-b py-5 sm:grid-cols-[1fr_5rem] sm:gap-x-6",
-        "lg:min-h-[12.1rem] lg:items-center lg:gap-x-7 lg:rounded-[1.5rem] lg:border-0 lg:bg-paper-deep/60 lg:p-5",
+        "grid gap-x-5 border-rule border-b py-5 sm:gap-x-6",
+        // The column of the photo stays, empty, among dishes that have one: the prices line up.
+        (photo || !compact) && "grid-cols-[1fr_4rem] sm:grid-cols-[1fr_5rem]",
+        compact ? "lg:items-start" : "lg:min-h-[12.1rem] lg:items-center",
+        "lg:gap-x-7 lg:rounded-[1.5rem] lg:border-0 lg:bg-paper-deep/60 lg:p-5",
         photo ? "lg:grid-cols-[9.35rem_1fr]" : "lg:grid-cols-1",
       )}
     >
@@ -37,18 +53,27 @@ export function MenuItemRow({ item, dict }: { item: MenuItem; dict: Dictionary }
               </span>
             )}
           </h3>
-          <span
-            aria-hidden="true"
-            className="hidden flex-1 -translate-y-1.5 self-end border-fg/25 border-b border-dotted lg:block"
-          />
-          <p className="label tabular whitespace-nowrap rounded-full bg-paper-deep px-2.5 py-0.5 text-wood-ink lg:bg-forest lg:px-4 lg:py-1.5 lg:text-base lg:text-paper">
-            {priceText}
-            {priceNote && (
-              <span className="ml-2 text-muted">
-                <MenuText text={priceNote} lang={lang} />
-              </span>
-            )}
-          </p>
+          {prices.length === 1 && (
+            <span
+              aria-hidden="true"
+              className="hidden flex-1 -translate-y-1.5 self-end border-fg/25 border-b border-dotted lg:block"
+            />
+          )}
+          <div className="flex shrink-0 flex-col items-end gap-1.5">
+            {prices.map(({ text, note }) => (
+              <p
+                key={`${note?.fr} ${text}`}
+                className="label tabular whitespace-nowrap rounded-full bg-paper-deep px-2.5 py-0.5 text-wood-ink lg:bg-forest lg:px-4 lg:py-1.5 lg:text-base lg:text-paper"
+              >
+                {text}{" "}
+                {note && (
+                  <span className="ms-1 text-muted lg:text-paper/80">
+                    <MenuText text={note} lang={lang} />
+                  </span>
+                )}
+              </p>
+            ))}
+          </div>
         </div>
         {item.description && (
           <p className="mt-2 max-w-[56ch] text-fg/85 lg:text-lg">
@@ -76,7 +101,7 @@ export function MenuItemRow({ item, dict }: { item: MenuItem; dict: Dictionary }
           name={name}
           title={<MenuText text={item.name} lang={lang} />}
           description={item.description && <MenuText text={item.description} lang={lang} />}
-          price={priceNote ? `${priceText} ${menuText(priceNote, lang)}` : priceText}
+          price={prices.map((p) => (p.note ? `${p.text} ${menuText(p.note, lang)}` : p.text)).join(" · ")}
           enlargeLabel={dict.menuPage.enlargePhoto}
           closeLabel={dict.menuPage.closePhoto}
           className="size-16 self-start rounded-xl sm:size-20 lg:order-1 lg:size-[9.35rem] lg:self-center"

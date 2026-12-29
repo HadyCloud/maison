@@ -21,7 +21,8 @@ export function MenuTabs({ tabs, label }: { tabs: Tab[]; label: string }) {
           .sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top)[0];
         if (hit) setActive(hit.target.id);
       },
-      { rootMargin: "-25% 0px -65% 0px" },
+      // A thin line, below where a click on a tab brings the title: the end of the category above must not count.
+      { rootMargin: "-35% 0px -64% 0px" },
     );
     for (const s of sections) io.observe(s);
     return () => io.disconnect();

@@ -1711,6 +1711,1581 @@
           }
         }
       ]
+    },
+    {
+      "id": "aperitifs-bieres",
+      "name": {
+        "fr": "Apéritifs et bière",
+        "en": "Aperitifs and beer",
+        "ar": "المشروبات الكحولية والبيرة"
+      },
+      "photos": false,
+      "items": [
+        {
+          "id": "bumbu",
+          "name": {
+            "fr": "Bumbu 2 cl",
+            "en": "Bumbu 2 cl",
+            "ar": "Bumbu 2 سل"
+          },
+          "prices": [
+            {
+              "amount": 500
+            }
+          ]
+        },
+        {
+          "id": "ricard",
+          "name": {
+            "fr": "Ricard 2 cl",
+            "en": "Ricard 2 cl",
+            "ar": "Ricard 2 سل"
+          },
+          "prices": [
+            {
+              "amount": 500
+            }
+          ]
+        },
+        {
+          "id": "vodka-gin-tequila",
+          "name": {
+            "fr": "Vodka, gin, tequila 4 cl",
+            "en": "Vodka, gin, tequila 4 cl",
+            "ar": "فودكا، جن، تكيلا 4 سل"
+          },
+          "prices": [
+            {
+              "amount": 600
+            }
+          ]
+        },
+        {
+          "id": "rhum",
+          "name": {
+            "fr": "Rhum 4 cl",
+            "en": "Rum 4 cl",
+            "ar": "رم 4 سل"
+          },
+          "prices": [
+            {
+              "amount": 600
+            }
+          ]
+        },
+        {
+          "id": "jack-daniel-s",
+          "name": {
+            "fr": "Jack Daniel's 4 cl",
+            "en": "Jack Daniel's 4 cl",
+            "ar": "Jack Daniel's 4 سل"
+          },
+          "prices": [
+            {
+              "amount": 800
+            }
+          ]
+        },
+        {
+          "id": "red-label",
+          "name": {
+            "fr": "Red Label 4 cl",
+            "en": "Red Label 4 cl",
+            "ar": "Red Label 4 سل"
+          },
+          "prices": [
+            {
+              "amount": 800
+            }
+          ]
+        },
+        {
+          "id": "black-label",
+          "name": {
+            "fr": "Black Label 4 cl",
+            "en": "Black Label 4 cl",
+            "ar": "Black Label 4 سل"
+          },
+          "prices": [
+            {
+              "amount": 900
+            }
+          ]
+        },
+        {
+          "id": "aberlour",
+          "name": {
+            "fr": "Aberlour 4 cl",
+            "en": "Aberlour 4 cl",
+            "ar": "Aberlour 4 سل"
+          },
+          "prices": [
+            {
+              "amount": 800
+            }
+          ]
+        },
+        {
+          "id": "woodford-reserve",
+          "name": {
+            "fr": "Woodford Reserve 4 cl",
+            "en": "Woodford Reserve 4 cl",
+            "ar": "Woodford Reserve 4 سل"
+          },
+          "prices": [
+            {
+              "amount": 900
+            }
+          ]
+        },
+        {
+          "id": "monkey-shoulder",
+          "name": {
+            "fr": "Monkey Shoulder 4 cl",
+            "en": "Monkey Shoulder 4 cl",
+            "ar": "Monkey Shoulder 4 سل"
+          },
+          "prices": [
+            {
+              "amount": 900
+            }
+          ]
+        },
+        {
+          "id": "hendrick-s",
+          "name": {
+            "fr": "Hendrick's 4 cl",
+            "en": "Hendrick's 4 cl",
+            "ar": "Hendrick's 4 سل"
+          },
+          "prices": [
+            {
+              "amount": 900
+            }
+          ]
+        },
+        {
+          "id": "sexton-single-malt",
+          "name": {
+            "fr": "Sexton Single Malt 4 cl",
+            "en": "Sexton Single Malt 4 cl",
+            "ar": "Sexton Single Malt 4 سل"
+          },
+          "prices": [
+            {
+              "amount": 900
+            }
+          ]
+        },
+        {
+          "id": "bombay-sapphire-gin",
+          "name": {
+            "fr": "Bombay Sapphire Gin 4 cl",
+            "en": "Bombay Sapphire Gin 4 cl",
+            "ar": "Bombay Sapphire Gin 4 سل"
+          },
+          "prices": [
+            {
+              "amount": 900
+            }
+          ]
+        },
+        {
+          "id": "absolut-vodka",
+          "name": {
+            "fr": "Absolut Vodka 4 cl",
+            "en": "Absolut Vodka 4 cl",
+            "ar": "Absolut Vodka 4 سل"
+          },
+          "prices": [
+            {
+              "amount": 800
+            }
+          ]
+        },
+        {
+          "id": "baileys",
+          "name": {
+            "fr": "Baileys 4 cl",
+            "en": "Baileys 4 cl",
+            "ar": "Baileys 4 سل"
+          },
+          "prices": [
+            {
+              "amount": 600
+            }
+          ]
+        },
+        {
+          "id": "santa-ana-gin",
+          "name": {
+            "fr": "Santa Ana Gin 4 cl",
+            "en": "Santa Ana Gin 4 cl",
+            "ar": "Santa Ana Gin 4 سل"
+          },
+          "prices": [
+            {
+              "amount": 1000
+            }
+          ]
+        },
+        {
+          "id": "arak",
+          "name": {
+            "fr": "Arak 6 cl",
+            "en": "Arak 6 cl",
+            "ar": "عرق 6 سل"
+          },
+          "prices": [
+            {
+              "amount": 600
+            }
+          ]
+        },
+        {
+          "id": "kir-vin-blanc",
+          "name": {
+            "fr": "Kir vin blanc 12 cl",
+            "en": "White wine kir 12 cl",
+            "ar": "كير بالنبيذ الأبيض 12 سل"
+          },
+          "description": {
+            "fr": "Cassis, pêche ou framboise.",
+            "en": "Blackcurrant, peach or raspberry.",
+            "ar": "كشمش أسود، دراق أو توت العليق."
+          },
+          "prices": [
+            {
+              "amount": 600
+            }
+          ]
+        },
+        {
+          "id": "aperol-spritz",
+          "name": {
+            "fr": "Aperol Spritz 18 cl",
+            "en": "Aperol Spritz 18 cl",
+            "ar": "Aperol Spritz 18 سل"
+          },
+          "prices": [
+            {
+              "amount": 800
+            }
+          ]
+        },
+        {
+          "id": "biere-libanaise",
+          "name": {
+            "fr": "Bière libanaise importée 33 cl",
+            "en": "Imported Lebanese beer 33 cl",
+            "ar": "بيرة لبنانية مستوردة 33 سل"
+          },
+          "prices": [
+            {
+              "amount": 600
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cocktails",
+      "name": {
+        "fr": "Cocktails alcoolisés",
+        "en": "Cocktails",
+        "ar": "الكوكتيلات الكحولية"
+      },
+      "photos": false,
+      "items": [
+        {
+          "id": "byblos-sunrise",
+          "name": {
+            "fr": "Byblos Sunrise",
+            "en": "Byblos Sunrise",
+            "ar": "بيبلوس صنرايز"
+          },
+          "description": {
+            "fr": "Arak, jus d'orange et grenadine.",
+            "en": "Arak, orange juice and grenadine.",
+            "ar": "عرق، عصير برتقال وغرينادين."
+          },
+          "prices": [
+            {
+              "amount": 950
+            }
+          ]
+        },
+        {
+          "id": "kaslik",
+          "name": {
+            "fr": "Kaslik",
+            "en": "Kaslik",
+            "ar": "كسليك"
+          },
+          "description": {
+            "fr": "Champagne, jus d'orange et sirop de rose.",
+            "en": "Champagne, orange juice and rose syrup.",
+            "ar": "شمبانيا، عصير برتقال وشراب الورد."
+          },
+          "prices": [
+            {
+              "amount": 950
+            }
+          ]
+        },
+        {
+          "id": "arz",
+          "name": {
+            "fr": "Arz",
+            "en": "Arz",
+            "ar": "أرز"
+          },
+          "description": {
+            "fr": "Gin, citron pressé, sirop de sucre et de menthe.",
+            "en": "Gin, pressed lemon, sugar and mint syrup.",
+            "ar": "جن، ليمون معصور، شراب السكر والنعناع."
+          },
+          "prices": [
+            {
+              "amount": 950
+            }
+          ]
+        },
+        {
+          "id": "faraya",
+          "name": {
+            "fr": "Faraya",
+            "en": "Faraya",
+            "ar": "فاريا"
+          },
+          "description": {
+            "fr": "Jack Daniel's, citron pressé, sirop de sucre et jus d'orange.",
+            "en": "Jack Daniel's, pressed lemon, sugar syrup and orange juice.",
+            "ar": "Jack Daniel's، ليمون معصور، شراب السكر وعصير برتقال."
+          },
+          "prices": [
+            {
+              "amount": 950
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "champagnes",
+      "name": {
+        "fr": "Champagnes et pétillants",
+        "en": "Champagne and sparkling",
+        "ar": "الشمبانيا والنبيذ الفوّار"
+      },
+      "photos": false,
+      "priceLabels": [
+        {
+          "fr": "bouteille",
+          "en": "bottle",
+          "ar": "زجاجة"
+        },
+        {
+          "fr": "verre",
+          "en": "glass",
+          "ar": "كأس"
+        }
+      ],
+      "items": [
+        {
+          "id": "martini-spumante",
+          "name": {
+            "fr": "Martini Spumante",
+            "en": "Martini Spumante",
+            "ar": "Martini Spumante"
+          },
+          "description": {
+            "fr": "Prosecco DOC, 75 cl.",
+            "en": "Prosecco DOC, 75 cl.",
+            "ar": "Prosecco DOC، 75 سل."
+          },
+          "prices": [
+            {
+              "label": {
+                "fr": "bouteille",
+                "en": "bottle",
+                "ar": "زجاجة"
+              },
+              "amount": 2400
+            },
+            {
+              "label": {
+                "fr": "verre",
+                "en": "glass",
+                "ar": "كأس"
+              },
+              "amount": 500
+            }
+          ]
+        },
+        {
+          "id": "epc-blanc-de-noirs",
+          "name": {
+            "fr": "EPC « Blanc de Noirs »",
+            "en": "EPC “Blanc de Noirs”",
+            "ar": "EPC « Blanc de Noirs »"
+          },
+          "description": {
+            "fr": "Champagne AOP, 75 cl.",
+            "en": "Champagne AOP, 75 cl.",
+            "ar": "Champagne AOP، 75 سل."
+          },
+          "prices": [
+            {
+              "label": {
+                "fr": "bouteille",
+                "en": "bottle",
+                "ar": "زجاجة"
+              },
+              "amount": 5500
+            }
+          ]
+        },
+        {
+          "id": "epc-blanc-de-blancs",
+          "name": {
+            "fr": "EPC « Blanc de Blancs »",
+            "en": "EPC “Blanc de Blancs”",
+            "ar": "EPC « Blanc de Blancs »"
+          },
+          "description": {
+            "fr": "Champagne AOP, 75 cl.",
+            "en": "Champagne AOP, 75 cl.",
+            "ar": "Champagne AOP، 75 سل."
+          },
+          "prices": [
+            {
+              "label": {
+                "fr": "bouteille",
+                "en": "bottle",
+                "ar": "زجاجة"
+              },
+              "amount": 6200
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vins-libanais",
+      "name": {
+        "fr": "Vins libanais",
+        "en": "Lebanese wines",
+        "ar": "النبيذ اللبناني"
+      },
+      "photos": false,
+      "priceLabels": [
+        {
+          "fr": "bouteille",
+          "en": "bottle",
+          "ar": "زجاجة"
+        },
+        {
+          "fr": "verre",
+          "en": "glass",
+          "ar": "كأس"
+        }
+      ],
+      "items": [
+        {
+          "id": "vin-st-thomas-gourmet-rouge",
+          "name": {
+            "fr": "St Thomas Gourmet rouge",
+            "en": "St Thomas Gourmet red",
+            "ar": "St Thomas Gourmet أحمر"
+          },
+          "description": {
+            "fr": "Cabernet sauvignon, cinsault, grenache, syrah, 75 cl.",
+            "en": "Cabernet sauvignon, cinsault, grenache, syrah, 75 cl.",
+            "ar": "كابرنيه سوفينيون، سينسو، غرناش، سيرا، 75 سل."
+          },
+          "prices": [
+            {
+              "label": {
+                "fr": "bouteille",
+                "en": "bottle",
+                "ar": "زجاجة"
+              },
+              "amount": 2800
+            },
+            {
+              "label": {
+                "fr": "verre",
+                "en": "glass",
+                "ar": "كأس"
+              },
+              "amount": 650
+            }
+          ]
+        },
+        {
+          "id": "vin-st-thomas-gourmet-rouge-37-5-cl",
+          "name": {
+            "fr": "St Thomas Gourmet rouge 37,5 cl",
+            "en": "St Thomas Gourmet red 37,5 cl",
+            "ar": "St Thomas Gourmet أحمر 37,5 سل"
+          },
+          "description": {
+            "fr": "Cabernet sauvignon, cinsault, grenache, syrah.",
+            "en": "Cabernet sauvignon, cinsault, grenache, syrah.",
+            "ar": "كابرنيه سوفينيون، سينسو، غرناش، سيرا."
+          },
+          "prices": [
+            {
+              "label": {
+                "fr": "bouteille",
+                "en": "bottle",
+                "ar": "زجاجة"
+              },
+              "amount": 1700
+            }
+          ]
+        },
+        {
+          "id": "vin-st-thomas-pinot-noir-rouge",
+          "name": {
+            "fr": "St Thomas Pinot Noir rouge",
+            "en": "St Thomas Pinot Noir red",
+            "ar": "St Thomas Pinot Noir أحمر"
+          },
+          "description": {
+            "fr": "Pinot noir, fruité, sec, 75 cl.",
+            "en": "Pinot noir, fruity, dry, 75 cl.",
+            "ar": "بينو نوار، بنكهة الفواكه، جاف، 75 سل."
+          },
+          "prices": [
+            {
+              "label": {
+                "fr": "bouteille",
+                "en": "bottle",
+                "ar": "زجاجة"
+              },
+              "amount": 4200
+            }
+          ]
+        },
+        {
+          "id": "vin-chateau-st-thomas-2014-rouge",
+          "name": {
+            "fr": "Château St Thomas 2014 rouge",
+            "en": "Château St Thomas 2014 red",
+            "ar": "Château St Thomas 2014 أحمر"
+          },
+          "description": {
+            "fr": "Cabernet sauvignon, merlot, syrah, 75 cl.",
+            "en": "Cabernet sauvignon, merlot, syrah, 75 cl.",
+            "ar": "كابرنيه سوفينيون، ميرلو، سيرا، 75 سل."
+          },
+          "prices": [
+            {
+              "label": {
+                "fr": "bouteille",
+                "en": "bottle",
+                "ar": "زجاجة"
+              },
+              "amount": 4800
+            }
+          ]
+        },
+        {
+          "id": "vin-chateau-st-thomas-les-emirs-rouge",
+          "name": {
+            "fr": "Château St Thomas Les Émirs rouge",
+            "en": "Château St Thomas Les Émirs red",
+            "ar": "Château St Thomas Les Émirs أحمر"
+          },
+          "description": {
+            "fr": "Cabernet sauvignon, grenache, syrah, fruité, 75 cl.",
+            "en": "Cabernet sauvignon, grenache, syrah, fruity, 75 cl.",
+            "ar": "كابرنيه سوفينيون، غرناش، سيرا، بنكهة الفواكه، 75 سل."
+          },
+          "prices": [
+            {
+              "label": {
+                "fr": "bouteille",
+                "en": "bottle",
+                "ar": "زجاجة"
+              },
+              "amount": 3800
+            }
+          ]
+        },
+        {
+          "id": "vin-chateau-kefraya-les-breteches-rouge",
+          "name": {
+            "fr": "Château Kefraya Les Bretèches rouge",
+            "en": "Château Kefraya Les Bretèches red",
+            "ar": "Château Kefraya Les Bretèches أحمر"
+          },
+          "description": {
+            "fr": "Cinsault libanais, fruité, 75 cl.",
+            "en": "Lebanese cinsault, fruity, 75 cl.",
+            "ar": "سينسو لبناني، بنكهة الفواكه، 75 سل."
+          },
+          "prices": [
+            {
+              "label": {
+                "fr": "bouteille",
+                "en": "bottle",
+                "ar": "زجاجة"
+              },
+              "amount": 3000
+            },
+            {
+              "label": {
+                "fr": "verre",
+                "en": "glass",
+                "ar": "كأس"
+              },
+              "amount": 650
+            }
+          ]
+        },
+        {
+          "id": "vin-chateau-kefraya-les-breteches-rouge-37-5-cl",
+          "name": {
+            "fr": "Château Kefraya Les Bretèches rouge 37,5 cl",
+            "en": "Château Kefraya Les Bretèches red 37,5 cl",
+            "ar": "Château Kefraya Les Bretèches أحمر 37,5 سل"
+          },
+          "description": {
+            "fr": "Cinsault libanais, fruité.",
+            "en": "Lebanese cinsault, fruity.",
+            "ar": "سينسو لبناني، بنكهة الفواكه."
+          },
+          "prices": [
+            {
+              "label": {
+                "fr": "bouteille",
+                "en": "bottle",
+                "ar": "زجاجة"
+              },
+              "amount": 1800
+            }
+          ]
+        },
+        {
+          "id": "vin-chateau-kefraya-les-coteaux-rouge",
+          "name": {
+            "fr": "Château Kefraya Les Coteaux rouge",
+            "en": "Château Kefraya Les Coteaux red",
+            "ar": "Château Kefraya Les Coteaux أحمر"
+          },
+          "description": {
+            "fr": "Cabernet sauvignon, carignan, syrah, tempranillo, cinsault, 75 cl.",
+            "en": "Cabernet sauvignon, carignan, syrah, tempranillo, cinsault, 75 cl.",
+            "ar": "كابرنيه سوفينيون، كارينيان، سيرا، تمبرانيو، سينسو، 75 سل."
+          },
+          "prices": [
+            {
+              "label": {
+                "fr": "bouteille",
+                "en": "bottle",
+                "ar": "زجاجة"
+              },
+              "amount": 3800
+            }
+          ]
+        },
+        {
+          "id": "vin-chateau-kefraya-rouge",
+          "name": {
+            "fr": "Château Kefraya rouge",
+            "en": "Château Kefraya red",
+            "ar": "Château Kefraya أحمر"
+          },
+          "description": {
+            "fr": "Syrah, cabernet sauvignon, mourvèdre, 75 cl.",
+            "en": "Syrah, cabernet sauvignon, mourvèdre, 75 cl.",
+            "ar": "سيرا، كابرنيه سوفينيون، مورفيدر، 75 سل."
+          },
+          "prices": [
+            {
+              "label": {
+                "fr": "bouteille",
+                "en": "bottle",
+                "ar": "زجاجة"
+              },
+              "amount": 4200
+            }
+          ]
+        },
+        {
+          "id": "vin-chateau-kefraya-les-breteches-blanc",
+          "name": {
+            "fr": "Château Kefraya Les Bretèches blanc",
+            "en": "Château Kefraya Les Bretèches white",
+            "ar": "Château Kefraya Les Bretèches أبيض"
+          },
+          "description": {
+            "fr": "Viognier, chardonnay, 75 cl.",
+            "en": "Viognier, chardonnay, 75 cl.",
+            "ar": "فيونييه، شاردونيه، 75 سل."
+          },
+          "prices": [
+            {
+              "label": {
+                "fr": "bouteille",
+                "en": "bottle",
+                "ar": "زجاجة"
+              },
+              "amount": 3000
+            },
+            {
+              "label": {
+                "fr": "verre",
+                "en": "glass",
+                "ar": "كأس"
+              },
+              "amount": 650
+            }
+          ]
+        },
+        {
+          "id": "vin-st-thomas-gourmet-blanc",
+          "name": {
+            "fr": "St Thomas Gourmet blanc",
+            "en": "St Thomas Gourmet white",
+            "ar": "St Thomas Gourmet أبيض"
+          },
+          "description": {
+            "fr": "Vin frais aux fruits exotiques et à la pêche, 75 cl.",
+            "en": "Fresh, with exotic fruit and peach, 75 cl.",
+            "ar": "نبيذ منعش بنكهة الفواكه الاستوائية والدراق، 75 سل."
+          },
+          "prices": [
+            {
+              "label": {
+                "fr": "bouteille",
+                "en": "bottle",
+                "ar": "زجاجة"
+              },
+              "amount": 2800
+            },
+            {
+              "label": {
+                "fr": "verre",
+                "en": "glass",
+                "ar": "كأس"
+              },
+              "amount": 650
+            }
+          ]
+        },
+        {
+          "id": "vin-st-thomas-chardonnay-blanc",
+          "name": {
+            "fr": "St Thomas Chardonnay blanc",
+            "en": "St Thomas Chardonnay white",
+            "ar": "St Thomas Chardonnay أبيض"
+          },
+          "description": {
+            "fr": "Fruité, demi-sec, 75 cl.",
+            "en": "Fruity, off-dry, 75 cl.",
+            "ar": "بنكهة الفواكه، نصف جاف، 75 سل."
+          },
+          "prices": [
+            {
+              "label": {
+                "fr": "bouteille",
+                "en": "bottle",
+                "ar": "زجاجة"
+              },
+              "amount": 3600
+            }
+          ]
+        },
+        {
+          "id": "vin-st-thomas-obeidi-blanc",
+          "name": {
+            "fr": "St Thomas Obeidi blanc",
+            "en": "St Thomas Obeidi white",
+            "ar": "St Thomas Obeidi أبيض"
+          },
+          "description": {
+            "fr": "Vigne libanaise obeidi, demi-sec, 75 cl.",
+            "en": "Lebanese obeidi grape, off-dry, 75 cl.",
+            "ar": "عنب عبيدي لبناني، نصف جاف، 75 سل."
+          },
+          "prices": [
+            {
+              "label": {
+                "fr": "bouteille",
+                "en": "bottle",
+                "ar": "زجاجة"
+              },
+              "amount": 3500
+            }
+          ]
+        },
+        {
+          "id": "vin-chateau-kefraya-les-breteches-rose",
+          "name": {
+            "fr": "Château Kefraya Les Bretèches rosé",
+            "en": "Château Kefraya Les Bretèches rosé",
+            "ar": "Château Kefraya Les Bretèches وردي"
+          },
+          "description": {
+            "fr": "Cinsault, syrah, petit verdot, fruité, 75 cl.",
+            "en": "Cinsault, syrah, petit verdot, fruity, 75 cl.",
+            "ar": "سينسو، سيرا، بوتي فيردو، بنكهة الفواكه، 75 سل."
+          },
+          "prices": [
+            {
+              "label": {
+                "fr": "bouteille",
+                "en": "bottle",
+                "ar": "زجاجة"
+              },
+              "amount": 3000
+            },
+            {
+              "label": {
+                "fr": "verre",
+                "en": "glass",
+                "ar": "كأس"
+              },
+              "amount": 650
+            }
+          ]
+        },
+        {
+          "id": "vin-st-thomas-gourmet-rose",
+          "name": {
+            "fr": "St Thomas Gourmet rosé",
+            "en": "St Thomas Gourmet rosé",
+            "ar": "St Thomas Gourmet وردي"
+          },
+          "description": {
+            "fr": "Cinsault, syrah, petit verdot, fruité, 75 cl.",
+            "en": "Cinsault, syrah, petit verdot, fruity, 75 cl.",
+            "ar": "سينسو، سيرا، بوتي فيردو، بنكهة الفواكه، 75 سل."
+          },
+          "prices": [
+            {
+              "label": {
+                "fr": "bouteille",
+                "en": "bottle",
+                "ar": "زجاجة"
+              },
+              "amount": 2800
+            },
+            {
+              "label": {
+                "fr": "verre",
+                "en": "glass",
+                "ar": "كأس"
+              },
+              "amount": 650
+            }
+          ]
+        },
+        {
+          "id": "vin-st-thomas-noor-el-ain-rose",
+          "name": {
+            "fr": "St Thomas Noor el Ain rosé",
+            "en": "St Thomas Noor el Ain rosé",
+            "ar": "St Thomas Noor el Ain وردي"
+          },
+          "description": {
+            "fr": "Syrah, carignan, obeidi, fruité, 75 cl.",
+            "en": "Syrah, carignan, obeidi, fruity, 75 cl.",
+            "ar": "سيرا، كارينيان، عبيدي، بنكهة الفواكه، 75 سل."
+          },
+          "prices": [
+            {
+              "label": {
+                "fr": "bouteille",
+                "en": "bottle",
+                "ar": "زجاجة"
+              },
+              "amount": 3800
+            }
+          ]
+        },
+        {
+          "id": "vin-chateau-kefraya-myst-rose-37-5-cl",
+          "name": {
+            "fr": "Château Kefraya Myst rosé 37,5 cl",
+            "en": "Château Kefraya Myst rosé 37,5 cl",
+            "ar": "Château Kefraya Myst وردي 37,5 سل"
+          },
+          "description": {
+            "fr": "Cinsault, syrah, tempranillo, sauvignon, carignan, grenache, marselan.",
+            "en": "Cinsault, syrah, tempranillo, sauvignon, carignan, grenache, marselan.",
+            "ar": "سينسو، سيرا، تمبرانيو، سوفينيون، كارينيان، غرناش، مارسلان."
+          },
+          "prices": [
+            {
+              "label": {
+                "fr": "bouteille",
+                "en": "bottle",
+                "ar": "زجاجة"
+              },
+              "amount": 2000
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vins-francais",
+      "name": {
+        "fr": "Vins français",
+        "en": "French wines",
+        "ar": "النبيذ الفرنسي"
+      },
+      "photos": false,
+      "priceLabels": [
+        {
+          "fr": "bouteille",
+          "en": "bottle",
+          "ar": "زجاجة"
+        },
+        {
+          "fr": "verre",
+          "en": "glass",
+          "ar": "كأس"
+        }
+      ],
+      "items": [
+        {
+          "id": "vin-marrenon-classique-rouge",
+          "name": {
+            "fr": "Marrenon Classique rouge",
+            "en": "Marrenon Classique red",
+            "ar": "Marrenon Classique أحمر"
+          },
+          "description": {
+            "fr": "AOP, 75 cl.",
+            "en": "AOP, 75 cl.",
+            "ar": "AOP، 75 سل."
+          },
+          "prices": [
+            {
+              "label": {
+                "fr": "bouteille",
+                "en": "bottle",
+                "ar": "زجاجة"
+              },
+              "amount": 2500
+            },
+            {
+              "label": {
+                "fr": "verre",
+                "en": "glass",
+                "ar": "كأس"
+              },
+              "amount": 500
+            }
+          ]
+        },
+        {
+          "id": "vin-les-jamelles-syrah-rouge",
+          "name": {
+            "fr": "Les Jamelles Syrah rouge",
+            "en": "Les Jamelles Syrah red",
+            "ar": "Les Jamelles Syrah أحمر"
+          },
+          "description": {
+            "fr": "IGP Pays d'Oc, 75 cl.",
+            "en": "IGP Pays d'Oc, 75 cl.",
+            "ar": "IGP Pays d'Oc، 75 سل."
+          },
+          "prices": [
+            {
+              "label": {
+                "fr": "bouteille",
+                "en": "bottle",
+                "ar": "زجاجة"
+              },
+              "amount": 2800
+            },
+            {
+              "label": {
+                "fr": "verre",
+                "en": "glass",
+                "ar": "كأس"
+              },
+              "amount": 500
+            }
+          ]
+        },
+        {
+          "id": "vin-les-grains-de-pinot-noir-rouge",
+          "name": {
+            "fr": "Les Grains de Pinot Noir rouge",
+            "en": "Les Grains de Pinot Noir red",
+            "ar": "Les Grains de Pinot Noir أحمر"
+          },
+          "description": {
+            "fr": "IGP, 75 cl.",
+            "en": "IGP, 75 cl.",
+            "ar": "IGP، 75 سل."
+          },
+          "prices": [
+            {
+              "label": {
+                "fr": "bouteille",
+                "en": "bottle",
+                "ar": "زجاجة"
+              },
+              "amount": 2800
+            }
+          ]
+        },
+        {
+          "id": "vin-chateau-malbec-rouge",
+          "name": {
+            "fr": "Château Malbec rouge",
+            "en": "Château Malbec red",
+            "ar": "Château Malbec أحمر"
+          },
+          "description": {
+            "fr": "Bordeaux AOP, 75 cl.",
+            "en": "Bordeaux AOP, 75 cl.",
+            "ar": "Bordeaux AOP، 75 سل."
+          },
+          "prices": [
+            {
+              "label": {
+                "fr": "bouteille",
+                "en": "bottle",
+                "ar": "زجاجة"
+              },
+              "amount": 2800
+            }
+          ]
+        },
+        {
+          "id": "vin-grand-marrenon-rouge",
+          "name": {
+            "fr": "Grand Marrenon rouge",
+            "en": "Grand Marrenon red",
+            "ar": "Grand Marrenon أحمر"
+          },
+          "description": {
+            "fr": "Luberon AOP, 75 cl.",
+            "en": "Luberon AOP, 75 cl.",
+            "ar": "Luberon AOP، 75 سل."
+          },
+          "prices": [
+            {
+              "label": {
+                "fr": "bouteille",
+                "en": "bottle",
+                "ar": "زجاجة"
+              },
+              "amount": 3200
+            }
+          ]
+        },
+        {
+          "id": "vin-frederic-mabileau-les-petits-grains-rouge",
+          "name": {
+            "fr": "Frédéric Mabileau « Les petits grains » rouge",
+            "en": "Frédéric Mabileau “Les petits grains” red",
+            "ar": "Frédéric Mabileau « Les petits grains » أحمر"
+          },
+          "description": {
+            "fr": "Saint-Nicolas-de-Bourgueil AOP, 75 cl.",
+            "en": "Saint-Nicolas-de-Bourgueil AOP, 75 cl.",
+            "ar": "Saint-Nicolas-de-Bourgueil AOP، 75 سل."
+          },
+          "prices": [
+            {
+              "label": {
+                "fr": "bouteille",
+                "en": "bottle",
+                "ar": "زجاجة"
+              },
+              "amount": 2900
+            }
+          ]
+        },
+        {
+          "id": "vin-e-guigal-cotes-du-rhone-rouge",
+          "name": {
+            "fr": "E. Guigal Côtes-du-Rhône rouge",
+            "en": "E. Guigal Côtes-du-Rhône red",
+            "ar": "E. Guigal Côtes-du-Rhône أحمر"
+          },
+          "description": {
+            "fr": "Côtes-du-Rhône AOP, 75 cl.",
+            "en": "Côtes-du-Rhône AOP, 75 cl.",
+            "ar": "Côtes-du-Rhône AOP، 75 سل."
+          },
+          "prices": [
+            {
+              "label": {
+                "fr": "bouteille",
+                "en": "bottle",
+                "ar": "زجاجة"
+              },
+              "amount": 3200
+            }
+          ]
+        },
+        {
+          "id": "vin-orca-marrenon-rouge",
+          "name": {
+            "fr": "Orca Marrenon rouge",
+            "en": "Orca Marrenon red",
+            "ar": "Orca Marrenon أحمر"
+          },
+          "description": {
+            "fr": "Ventoux AOP, 75 cl.",
+            "en": "Ventoux AOP, 75 cl.",
+            "ar": "Ventoux AOP، 75 سل."
+          },
+          "prices": [
+            {
+              "label": {
+                "fr": "bouteille",
+                "en": "bottle",
+                "ar": "زجاجة"
+              },
+              "amount": 3600
+            }
+          ]
+        },
+        {
+          "id": "vin-chateau-ferrande-rouge",
+          "name": {
+            "fr": "Château Ferrande rouge",
+            "en": "Château Ferrande red",
+            "ar": "Château Ferrande أحمر"
+          },
+          "description": {
+            "fr": "Graves AOP, 75 cl.",
+            "en": "Graves AOP, 75 cl.",
+            "ar": "Graves AOP، 75 سل."
+          },
+          "prices": [
+            {
+              "label": {
+                "fr": "bouteille",
+                "en": "bottle",
+                "ar": "زجاجة"
+              },
+              "amount": 3600
+            }
+          ]
+        },
+        {
+          "id": "vin-e-guigal-crozes-hermitage-rouge",
+          "name": {
+            "fr": "E. Guigal Crozes-Hermitage rouge",
+            "en": "E. Guigal Crozes-Hermitage red",
+            "ar": "E. Guigal Crozes-Hermitage أحمر"
+          },
+          "description": {
+            "fr": "Crozes-Hermitage AOP, 75 cl.",
+            "en": "Crozes-Hermitage AOP, 75 cl.",
+            "ar": "Crozes-Hermitage AOP، 75 سل."
+          },
+          "prices": [
+            {
+              "label": {
+                "fr": "bouteille",
+                "en": "bottle",
+                "ar": "زجاجة"
+              },
+              "amount": 4500
+            }
+          ]
+        },
+        {
+          "id": "vin-cigalus-rouge",
+          "name": {
+            "fr": "Cigalus rouge",
+            "en": "Cigalus red",
+            "ar": "Cigalus أحمر"
+          },
+          "description": {
+            "fr": "Aude Hauterive, 75 cl.",
+            "en": "Aude Hauterive, 75 cl.",
+            "ar": "Aude Hauterive، 75 سل."
+          },
+          "prices": [
+            {
+              "label": {
+                "fr": "bouteille",
+                "en": "bottle",
+                "ar": "زجاجة"
+              },
+              "amount": 4900
+            }
+          ]
+        },
+        {
+          "id": "vin-baron-de-luze-rouge",
+          "name": {
+            "fr": "Baron de Luze rouge",
+            "en": "Baron de Luze red",
+            "ar": "Baron de Luze أحمر"
+          },
+          "description": {
+            "fr": "Bordeaux AOP, 75 cl.",
+            "en": "Bordeaux AOP, 75 cl.",
+            "ar": "Bordeaux AOP، 75 سل."
+          },
+          "prices": [
+            {
+              "label": {
+                "fr": "bouteille",
+                "en": "bottle",
+                "ar": "زجاجة"
+              },
+              "amount": 2600
+            }
+          ]
+        },
+        {
+          "id": "vin-baron-de-luze-rouge-37-5-cl",
+          "name": {
+            "fr": "Baron de Luze rouge 37,5 cl",
+            "en": "Baron de Luze red 37,5 cl",
+            "ar": "Baron de Luze أحمر 37,5 سل"
+          },
+          "description": {
+            "fr": "Bordeaux AOP.",
+            "en": "Bordeaux AOP.",
+            "ar": "Bordeaux AOP."
+          },
+          "prices": [
+            {
+              "label": {
+                "fr": "bouteille",
+                "en": "bottle",
+                "ar": "زجاجة"
+              },
+              "amount": 1500
+            }
+          ]
+        },
+        {
+          "id": "vin-les-jamelles-pinot-noir-rouge",
+          "name": {
+            "fr": "Les Jamelles Pinot Noir rouge",
+            "en": "Les Jamelles Pinot Noir red",
+            "ar": "Les Jamelles Pinot Noir أحمر"
+          },
+          "description": {
+            "fr": "IGP Pays d'Oc, 75 cl.",
+            "en": "IGP Pays d'Oc, 75 cl.",
+            "ar": "IGP Pays d'Oc، 75 سل."
+          },
+          "prices": [
+            {
+              "label": {
+                "fr": "bouteille",
+                "en": "bottle",
+                "ar": "زجاجة"
+              },
+              "amount": 2800
+            }
+          ]
+        },
+        {
+          "id": "vin-e-guigal-brune-et-blonde-rouge",
+          "name": {
+            "fr": "E. Guigal « Brune et Blonde » rouge",
+            "en": "E. Guigal “Brune et Blonde” red",
+            "ar": "E. Guigal « Brune et Blonde » أحمر"
+          },
+          "description": {
+            "fr": "Côte-Rôtie AOP, 75 cl.",
+            "en": "Côte-Rôtie AOP, 75 cl.",
+            "ar": "Côte-Rôtie AOP، 75 سل."
+          },
+          "prices": [
+            {
+              "label": {
+                "fr": "bouteille",
+                "en": "bottle",
+                "ar": "زجاجة"
+              },
+              "amount": 7200
+            }
+          ]
+        },
+        {
+          "id": "vin-marrenon-classique-blanc",
+          "name": {
+            "fr": "Marrenon Classique blanc",
+            "en": "Marrenon Classique white",
+            "ar": "Marrenon Classique أبيض"
+          },
+          "prices": [
+            {
+              "label": {
+                "fr": "bouteille",
+                "en": "bottle",
+                "ar": "زجاجة"
+              },
+              "amount": 2300
+            },
+            {
+              "label": {
+                "fr": "verre",
+                "en": "glass",
+                "ar": "كأس"
+              },
+              "amount": 500
+            }
+          ]
+        },
+        {
+          "id": "vin-les-jamelles-viognier-blanc",
+          "name": {
+            "fr": "Les Jamelles Viognier blanc",
+            "en": "Les Jamelles Viognier white",
+            "ar": "Les Jamelles Viognier أبيض"
+          },
+          "description": {
+            "fr": "IGP Pays d'Oc, 75 cl.",
+            "en": "IGP Pays d'Oc, 75 cl.",
+            "ar": "IGP Pays d'Oc، 75 سل."
+          },
+          "prices": [
+            {
+              "label": {
+                "fr": "bouteille",
+                "en": "bottle",
+                "ar": "زجاجة"
+              },
+              "amount": 2600
+            }
+          ]
+        },
+        {
+          "id": "vin-grand-marrenon-blanc",
+          "name": {
+            "fr": "Grand Marrenon blanc",
+            "en": "Grand Marrenon white",
+            "ar": "Grand Marrenon أبيض"
+          },
+          "description": {
+            "fr": "Luberon AOP, 75 cl.",
+            "en": "Luberon AOP, 75 cl.",
+            "ar": "Luberon AOP، 75 سل."
+          },
+          "prices": [
+            {
+              "label": {
+                "fr": "bouteille",
+                "en": "bottle",
+                "ar": "زجاجة"
+              },
+              "amount": 3000
+            }
+          ]
+        },
+        {
+          "id": "vin-domaine-tariquet-premieres-grives-blanc",
+          "name": {
+            "fr": "Domaine Tariquet « Premières Grives » blanc",
+            "en": "Domaine Tariquet “Premières Grives” white",
+            "ar": "Domaine Tariquet « Premières Grives » أبيض"
+          },
+          "description": {
+            "fr": "Côtes de Gascogne, 75 cl.",
+            "en": "Côtes de Gascogne, 75 cl.",
+            "ar": "Côtes de Gascogne، 75 سل."
+          },
+          "prices": [
+            {
+              "label": {
+                "fr": "bouteille",
+                "en": "bottle",
+                "ar": "زجاجة"
+              },
+              "amount": 3100
+            }
+          ]
+        },
+        {
+          "id": "vin-la-chablisienne-le-finage-blanc",
+          "name": {
+            "fr": "La Chablisienne « Le Finage » blanc",
+            "en": "La Chablisienne “Le Finage” white",
+            "ar": "La Chablisienne « Le Finage » أبيض"
+          },
+          "description": {
+            "fr": "Chablis AOP, 75 cl.",
+            "en": "Chablis AOP, 75 cl.",
+            "ar": "Chablis AOP، 75 سل."
+          },
+          "prices": [
+            {
+              "label": {
+                "fr": "bouteille",
+                "en": "bottle",
+                "ar": "زجاجة"
+              },
+              "amount": 3400
+            }
+          ]
+        },
+        {
+          "id": "vin-gerard-bertrand-cigalus-blanc",
+          "name": {
+            "fr": "Gérard Bertrand « Cigalus » blanc",
+            "en": "Gérard Bertrand “Cigalus” white",
+            "ar": "Gérard Bertrand « Cigalus » أبيض"
+          },
+          "description": {
+            "fr": "Aude Hauterive IGP, 75 cl.",
+            "en": "Aude Hauterive IGP, 75 cl.",
+            "ar": "Aude Hauterive IGP، 75 سل."
+          },
+          "prices": [
+            {
+              "label": {
+                "fr": "bouteille",
+                "en": "bottle",
+                "ar": "زجاجة"
+              },
+              "amount": 4800
+            }
+          ]
+        },
+        {
+          "id": "vin-les-jamelles-chardonnay-blanc",
+          "name": {
+            "fr": "Les Jamelles Chardonnay blanc",
+            "en": "Les Jamelles Chardonnay white",
+            "ar": "Les Jamelles Chardonnay أبيض"
+          },
+          "prices": [
+            {
+              "label": {
+                "fr": "bouteille",
+                "en": "bottle",
+                "ar": "زجاجة"
+              },
+              "amount": 2300
+            },
+            {
+              "label": {
+                "fr": "verre",
+                "en": "glass",
+                "ar": "كأس"
+              },
+              "amount": 500
+            }
+          ]
+        },
+        {
+          "id": "vin-marrenon-classique-rose",
+          "name": {
+            "fr": "Marrenon Classique rosé",
+            "en": "Marrenon Classique rosé",
+            "ar": "Marrenon Classique وردي"
+          },
+          "prices": [
+            {
+              "label": {
+                "fr": "bouteille",
+                "en": "bottle",
+                "ar": "زجاجة"
+              },
+              "amount": 2300
+            },
+            {
+              "label": {
+                "fr": "verre",
+                "en": "glass",
+                "ar": "كأس"
+              },
+              "amount": 500
+            }
+          ]
+        },
+        {
+          "id": "vin-les-jamelles-cinsault-rose",
+          "name": {
+            "fr": "Les Jamelles Cinsault rosé",
+            "en": "Les Jamelles Cinsault rosé",
+            "ar": "Les Jamelles Cinsault وردي"
+          },
+          "description": {
+            "fr": "IGP Pays d'Oc, 75 cl.",
+            "en": "IGP Pays d'Oc, 75 cl.",
+            "ar": "IGP Pays d'Oc، 75 سل."
+          },
+          "prices": [
+            {
+              "label": {
+                "fr": "bouteille",
+                "en": "bottle",
+                "ar": "زجاجة"
+              },
+              "amount": 2500
+            },
+            {
+              "label": {
+                "fr": "verre",
+                "en": "glass",
+                "ar": "كأس"
+              },
+              "amount": 500
+            }
+          ]
+        },
+        {
+          "id": "vin-rose-petula",
+          "name": {
+            "fr": "Rosé Pétula",
+            "en": "Rosé Pétula",
+            "ar": "Rosé Pétula"
+          },
+          "description": {
+            "fr": "Luberon AOP, 75 cl.",
+            "en": "Luberon AOP, 75 cl.",
+            "ar": "Luberon AOP، 75 سل."
+          },
+          "prices": [
+            {
+              "label": {
+                "fr": "bouteille",
+                "en": "bottle",
+                "ar": "زجاجة"
+              },
+              "amount": 3100
+            }
+          ]
+        },
+        {
+          "id": "vin-carte-noire-rose",
+          "name": {
+            "fr": "Carte Noire rosé",
+            "en": "Carte Noire rosé",
+            "ar": "Carte Noire وردي"
+          },
+          "description": {
+            "fr": "Côtes de Provence AOP, 75 cl.",
+            "en": "Côtes de Provence AOP, 75 cl.",
+            "ar": "Côtes de Provence AOP، 75 سل."
+          },
+          "prices": [
+            {
+              "label": {
+                "fr": "bouteille",
+                "en": "bottle",
+                "ar": "زجاجة"
+              },
+              "amount": 3500
+            }
+          ]
+        }
+      ]
     }
   ]
 }

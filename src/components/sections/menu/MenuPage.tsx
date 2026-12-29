@@ -37,6 +37,7 @@ export function MenuPage({ dict }: { dict: Dictionary }) {
             <p id="allergenes" className="label mt-12 text-muted md:text-center">
               {dict.menuPage.allergens}
             </p>
+            <p className="label mt-3 text-muted md:text-center">{dict.menuPage.alcohol}</p>
           </div>
         </div>
       </div>
