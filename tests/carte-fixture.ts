@@ -21,6 +21,7 @@ export const CARTE = {
             ar: "فلفل أحمر وجوز.",
           },
           prices: [{ amount: 850 }],
+          allergens: ["nuts", "sesame"],
           photo: {
             small: "public/images/carte/mouhammara-480.webp",
             large: "public/images/carte/mouhammara-full.webp",
@@ -36,6 +37,7 @@ export const CARTE = {
             { name: { fr: "Sauce tahini", en: "Tahini sauce", ar: "طرطور" }, amount: 150 },
             { name: { fr: "Pain libanais" }, amount: 100 },
           ],
+          allergens: ["gluten", "nuts"],
           site: { pieces: 3 },
         },
         {

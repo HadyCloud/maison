@@ -3,10 +3,11 @@ import { CARTE_SIZES } from "@/content/carte-photos";
 import type { MenuItem } from "@/content/menu-schema";
 import type { Dictionary, Lang } from "@/i18n";
 import { cn, formatPrice, menuText } from "@/lib/format";
+import { DishAllergens } from "./Allergens";
 import { MenuPhoto } from "./MenuPhoto";
 
 /**
- * One dish: name and price on the first line, description, extras. A small photo on the left when it has one.
+ * One dish: name and price on the first line, description, allergens, extras. A small photo on the left when it has one.
  * `compact`: a lower card, for the categories without photos.
  */
 export function MenuItemRow({
@@ -80,6 +81,7 @@ export function MenuItemRow({
             <MenuText text={item.description} lang={lang} />
           </p>
         )}
+        <DishAllergens allergens={item.allergens} lang={lang} />
         {item.addons.length > 0 && (
           <p className="mt-2 max-w-[56ch] text-muted">
             {dict.menuPage.extras}{" "}

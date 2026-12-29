@@ -7,6 +7,7 @@ import type { Dictionary, Lang } from "@/i18n";
 import { menuText } from "@/lib/format";
 import { menuJsonLd } from "@/lib/menu-jsonld";
 import { AlcoholCover } from "./AlcoholCover";
+import { AllergenLegend } from "./Allergens";
 import { MenuSection } from "./MenuSection";
 import { MenuTabs } from "./MenuTabs";
 
@@ -44,9 +45,7 @@ export function MenuPage({ dict }: { dict: Dictionary }) {
             </Fragment>
           ))}
           <div className="container-x mx-auto max-w-[calc(83rem+2*var(--gutter))]">
-            <p id="allergenes" className="label mt-12 text-muted md:text-center">
-              {dict.menuPage.allergens}
-            </p>
+            <AllergenLegend menu={menu} dict={dict} />
             <p className="label mt-3 text-muted md:text-center">{dict.menuPage.alcohol}</p>
           </div>
         </div>
