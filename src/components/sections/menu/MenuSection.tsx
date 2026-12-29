@@ -24,7 +24,7 @@ export function MenuSection({ category, dict }: { category: MenuCategory; dict: 
       <div className="container-x mx-auto max-w-[calc(83rem+2*var(--gutter))]">
         <ul className="lg:grid lg:grid-cols-2 lg:gap-5 lg:py-8">
           {category.items.map((item) => (
-            <MenuItemRow key={item.id} item={item} dict={dict} />
+            <MenuItemRow key={item.id} item={item} dict={dict} compact={!category.photos} />
           ))}
         </ul>
       </div>

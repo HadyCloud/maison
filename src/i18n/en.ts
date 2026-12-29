@@ -110,6 +110,8 @@ export const en = {
     enlargePhoto: "Enlarge photo",
     closePhoto: "Close photo",
     allergens: "Allergen information available on request.",
+    alcoholTitle: "Alcoholic drinks",
+    alcohol: "Alcohol abuse is dangerous for your health. Drink in moderation.",
     tags: {
       V: "Vegetarian",
       VG: "Vegan",

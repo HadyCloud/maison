@@ -23,8 +23,15 @@ export function menuJsonLd(menu: Menu, lang: Lang) {
           : i.tags.includes("V")
             ? { suitableForDiet: "https://schema.org/VegetarianDiet" }
             : {}),
-        ...(i.price !== null
-          ? { offers: { "@type": "Offer", price: i.price.toFixed(2), priceCurrency: "EUR" } }
+        ...(i.prices.length
+          ? {
+              offers: i.prices.map(({ value, note }) => ({
+                "@type": "Offer",
+                ...(note && { name: menuText(note, lang) }),
+                price: value.toFixed(2),
+                priceCurrency: "EUR",
+              })),
+            }
           : {}),
       })),
     })),

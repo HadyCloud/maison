@@ -86,6 +86,15 @@ Raw sources stay local and are gitignored (`photos/`, `photos-online/`, `video/`
 
 Missing shots and their ideal framing: [`docs/PHOTO_REQUEST.md`](docs/PHOTO_REQUEST.md). Until they exist, intentional placeholders render (tonal green block, "PHOTO · …" caption).
 
+## QR code of the menu — `pnpm assets:qr`
+
+Files in `brand/qr/`. The code opens `https://restaurantmaisonl.fr/menu`, so it follows every change of the menu.
+
+- `qr-carte.svg` / `.png`: the code in the frame of the logo, on the brand green.
+- `qr-carte-simple.svg` / `.png`: the code alone, for another document. Keep the beige margin around it.
+
+Print them at least 3 cm wide. Once they are printed, `/menu` must keep working on this domain.
+
 ## Deploy on Cloudflare Workers
 
 The site runs on Cloudflare Workers through [`@opennextjs/cloudflare`](https://opennext.js.org/cloudflare) (config: `wrangler.jsonc`, `open-next.config.ts`, `public/_headers`).

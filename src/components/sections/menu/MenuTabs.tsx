@@ -1,10 +1,11 @@
 "use client";
 
 import { useLenis } from "lenis/react";
-import { type MouseEvent, useEffect, useRef, useState } from "react";
+import { Fragment, type MouseEvent, useEffect, useRef, useState } from "react";
 import { cn } from "@/lib/format";
 
-export type Tab = { id: string; title: string };
+/** `newPart`: a line before the tab, where the second part of the menu starts. */
+export type Tab = { id: string; title: string; newPart?: boolean };
 
 /** Sticky category tabs under the header; the active one follows the scroll position. */
 export function MenuTabs({ tabs, label }: { tabs: Tab[]; label: string }) {
@@ -21,7 +22,8 @@ export function MenuTabs({ tabs, label }: { tabs: Tab[]; label: string }) {
           .sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top)[0];
         if (hit) setActive(hit.target.id);
       },
-      { rootMargin: "-25% 0px -65% 0px" },
+      // A thin line, below where a click on a tab brings the title: the end of the category above must not count.
+      { rootMargin: "-35% 0px -64% 0px" },
     );
     for (const s of sections) io.observe(s);
     return () => io.disconnect();
@@ -54,19 +56,21 @@ export function MenuTabs({ tabs, label }: { tabs: Tab[]; label: string }) {
       <div ref={rowRef} className="container-x relative overflow-x-auto py-2 [scrollbar-width:none]">
         <div className="mx-auto flex w-full min-w-max max-w-[83rem] gap-2 md:gap-1 lg:justify-between">
           {tabs.map((t) => (
-            <a
-              key={t.id}
-              href={`#${t.id}`}
-              data-tab={t.id}
-              onClick={(e) => go(e, t.id)}
-              aria-current={active === t.id ? "true" : undefined}
-              className={cn(
-                "label inline-flex shrink-0 items-center rounded-full px-4 md:px-3 transition-colors duration-500 min-h-9 border-0",
-                active === t.id ? "bg-forest text-paper" : "bg-paper-deep text-muted hover:text-fg",
-              )}
-            >
-              {t.title}
-            </a>
+            <Fragment key={t.id}>
+              {t.newPart && <span aria-hidden="true" className="mx-1 w-px shrink-0 self-stretch bg-fg/40" />}
+              <a
+                href={`#${t.id}`}
+                data-tab={t.id}
+                onClick={(e) => go(e, t.id)}
+                aria-current={active === t.id ? "true" : undefined}
+                className={cn(
+                  "label inline-flex shrink-0 items-center rounded-full px-4 md:px-3 transition-colors duration-500 min-h-9 border-0",
+                  active === t.id ? "bg-forest text-paper" : "bg-paper-deep text-muted hover:text-fg",
+                )}
+              >
+                {t.title}
+              </a>
+            </Fragment>
           ))}
         </div>
       </div>

@@ -34,8 +34,8 @@ const menuItemSchema = z
     id: z.string().regex(/^[a-z0-9-]+$/),
     name: text,
     description: text.optional(),
-    /** One price per dish on this site, with an optional note ("par personne"). None: "Prix sur place". */
-    prices: z.array(z.object({ label: text.optional(), amount })).max(1),
+    /** One price, with an optional note ("par personne"), or several ("bouteille", "verre"). None: "Prix sur place". */
+    prices: z.array(z.object({ label: text.optional(), amount })),
     addons: z.array(z.object({ name: text, amount })).default([]),
     allergens: z.array(z.enum(ALLERGEN_KEYS)).default([]),
     photo: z.object({ small: z.string(), large: z.string() }).optional(),
@@ -54,13 +54,15 @@ const menuItemSchema = z
       })
       .prefault({}),
   })
-  .transform(({ prices: [price], addons, photo: files, site, ...item }) => {
+  .transform(({ prices, addons, photo: files, site, ...item }) => {
     const photo = files && cartePhoto(files);
     return {
       ...item,
       /** Euros. */
-      price: price ? price.amount / 100 : null,
-      priceNote: price?.label,
+      prices: prices.map((p) => ({ value: p.amount / 100, note: p.label })),
+      /** The first one, for the home page. */
+      price: prices[0] ? prices[0].amount / 100 : null,
+      priceNote: prices[0]?.label,
       addons: addons.map((a) => ({ name: a.name, price: a.amount / 100 })),
       photo,
       pieces: site.pieces,
@@ -74,6 +76,10 @@ export type MenuItem = z.infer<typeof menuItemSchema>;
 const menuCategorySchema = z.object({
   id: z.string().regex(/^[a-z0-9-]+$/),
   name: text,
+  /** false: a plain list without photos (drinks…). */
+  photos: z.boolean().default(true),
+  /** `alcohol`: in the second part of the menu, after its own cover. The editor keeps it as it is. */
+  site: z.object({ alcohol: z.boolean().default(false) }).prefault({}),
   items: z.array(menuItemSchema),
 });
 export type MenuCategory = z.infer<typeof menuCategorySchema>;
