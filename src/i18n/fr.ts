@@ -109,6 +109,7 @@ export const fr = {
     enlargePhoto: "Agrandir la photo",
     closePhoto: "Fermer la photo",
     allergens: "Liste des allergènes disponible sur demande.",
+    alcoholTitle: "Boissons alcoolisées",
     alcohol: "L'abus d'alcool est dangereux pour la santé, à consommer avec modération.",
     tags: {
       V: "Végétarien",

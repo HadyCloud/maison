@@ -1717,16 +1717,19 @@
       "name": {
         "fr": "Apéritifs et bière",
         "en": "Aperitifs and beer",
-        "ar": "المشروبات الكحولية والبيرة"
+        "ar": "مشروبات فاتحة للشهية وبيرة"
       },
       "photos": false,
+      "site": {
+        "alcohol": true
+      },
       "items": [
         {
           "id": "bumbu",
           "name": {
             "fr": "Bumbu 2 cl",
             "en": "Bumbu 2 cl",
-            "ar": "Bumbu 2 سل"
+            "ar": "Bumbu ‏2 سل"
           },
           "prices": [
             {
@@ -1739,7 +1742,7 @@
           "name": {
             "fr": "Ricard 2 cl",
             "en": "Ricard 2 cl",
-            "ar": "Ricard 2 سل"
+            "ar": "Ricard ‏2 سل"
           },
           "prices": [
             {
@@ -1778,7 +1781,7 @@
           "name": {
             "fr": "Jack Daniel's 4 cl",
             "en": "Jack Daniel's 4 cl",
-            "ar": "Jack Daniel's 4 سل"
+            "ar": "Jack Daniel's ‏4 سل"
           },
           "prices": [
             {
@@ -1791,7 +1794,7 @@
           "name": {
             "fr": "Red Label 4 cl",
             "en": "Red Label 4 cl",
-            "ar": "Red Label 4 سل"
+            "ar": "Red Label ‏4 سل"
           },
           "prices": [
             {
@@ -1804,7 +1807,7 @@
           "name": {
             "fr": "Black Label 4 cl",
             "en": "Black Label 4 cl",
-            "ar": "Black Label 4 سل"
+            "ar": "Black Label ‏4 سل"
           },
           "prices": [
             {
@@ -1817,7 +1820,7 @@
           "name": {
             "fr": "Aberlour 4 cl",
             "en": "Aberlour 4 cl",
-            "ar": "Aberlour 4 سل"
+            "ar": "Aberlour ‏4 سل"
           },
           "prices": [
             {
@@ -1830,7 +1833,7 @@
           "name": {
             "fr": "Woodford Reserve 4 cl",
             "en": "Woodford Reserve 4 cl",
-            "ar": "Woodford Reserve 4 سل"
+            "ar": "Woodford Reserve ‏4 سل"
           },
           "prices": [
             {
@@ -1843,7 +1846,7 @@
           "name": {
             "fr": "Monkey Shoulder 4 cl",
             "en": "Monkey Shoulder 4 cl",
-            "ar": "Monkey Shoulder 4 سل"
+            "ar": "Monkey Shoulder ‏4 سل"
           },
           "prices": [
             {
@@ -1856,7 +1859,7 @@
           "name": {
             "fr": "Hendrick's 4 cl",
             "en": "Hendrick's 4 cl",
-            "ar": "Hendrick's 4 سل"
+            "ar": "Hendrick's ‏4 سل"
           },
           "prices": [
             {
@@ -1869,7 +1872,7 @@
           "name": {
             "fr": "Sexton Single Malt 4 cl",
             "en": "Sexton Single Malt 4 cl",
-            "ar": "Sexton Single Malt 4 سل"
+            "ar": "Sexton Single Malt ‏4 سل"
           },
           "prices": [
             {
@@ -1882,7 +1885,7 @@
           "name": {
             "fr": "Bombay Sapphire Gin 4 cl",
             "en": "Bombay Sapphire Gin 4 cl",
-            "ar": "Bombay Sapphire Gin 4 سل"
+            "ar": "Bombay Sapphire Gin ‏4 سل"
           },
           "prices": [
             {
@@ -1895,7 +1898,7 @@
           "name": {
             "fr": "Absolut Vodka 4 cl",
             "en": "Absolut Vodka 4 cl",
-            "ar": "Absolut Vodka 4 سل"
+            "ar": "Absolut Vodka ‏4 سل"
           },
           "prices": [
             {
@@ -1908,7 +1911,7 @@
           "name": {
             "fr": "Baileys 4 cl",
             "en": "Baileys 4 cl",
-            "ar": "Baileys 4 سل"
+            "ar": "Baileys ‏4 سل"
           },
           "prices": [
             {
@@ -1921,7 +1924,7 @@
           "name": {
             "fr": "Santa Ana Gin 4 cl",
             "en": "Santa Ana Gin 4 cl",
-            "ar": "Santa Ana Gin 4 سل"
+            "ar": "Santa Ana Gin ‏4 سل"
           },
           "prices": [
             {
@@ -1965,7 +1968,7 @@
           "name": {
             "fr": "Aperol Spritz 18 cl",
             "en": "Aperol Spritz 18 cl",
-            "ar": "Aperol Spritz 18 سل"
+            "ar": "Aperol Spritz ‏18 سل"
           },
           "prices": [
             {
@@ -1996,6 +1999,9 @@
         "ar": "الكوكتيلات الكحولية"
       },
       "photos": false,
+      "site": {
+        "alcohol": true
+      },
       "items": [
         {
           "id": "byblos-sunrise",
@@ -2091,6 +2097,9 @@
           "ar": "كأس"
         }
       ],
+      "site": {
+        "alcohol": true
+      },
       "items": [
         {
           "id": "martini-spumante",
@@ -2191,6 +2200,9 @@
           "ar": "كأس"
         }
       ],
+      "site": {
+        "alcohol": true
+      },
       "items": [
         {
           "id": "vin-st-thomas-gourmet-rouge",
@@ -2653,6 +2665,9 @@
           "ar": "كأس"
         }
       ],
+      "site": {
+        "alcohol": true
+      },
       "items": [
         {
           "id": "vin-marrenon-classique-rouge",

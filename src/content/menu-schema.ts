@@ -76,6 +76,8 @@ const menuCategorySchema = z.object({
   name: text,
   /** false: a plain list without photos (drinks…). */
   photos: z.boolean().default(true),
+  /** `alcohol`: in the second part of the menu, after its own cover. The editor keeps it as it is. */
+  site: z.object({ alcohol: z.boolean().default(false) }).prefault({}),
   items: z.array(menuItemSchema),
 });
 export type MenuCategory = z.infer<typeof menuCategorySchema>;
