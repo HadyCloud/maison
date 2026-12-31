@@ -31,6 +31,9 @@
               "amount": 800
             }
           ],
+          "allergens": [
+            "sesame"
+          ],
           "photo": {
             "small": "public/images/carte/houmous-480.webp",
             "large": "public/images/carte/houmous-full.webp"
@@ -115,6 +118,9 @@
               "amount": 800
             }
           ],
+          "allergens": [
+            "sesame"
+          ],
           "photo": {
             "small": "public/images/carte/moutabal-480.webp",
             "large": "public/images/carte/moutabal-full.webp"
@@ -171,6 +177,9 @@
               "amount": 800
             }
           ],
+          "allergens": [
+            "milk"
+          ],
           "photo": {
             "small": "public/images/carte/labneh-bel-toum-480.webp",
             "large": "public/images/carte/labneh-bel-toum-full.webp"
@@ -197,6 +206,10 @@
             {
               "amount": 1800
             }
+          ],
+          "allergens": [
+            "gluten",
+            "sesame"
           ],
           "photo": {
             "small": "public/images/carte/planche-mezze-480.webp",
@@ -235,6 +248,9 @@
               "amount": 1000
             }
           ],
+          "allergens": [
+            "sesame"
+          ],
           "photo": {
             "small": "public/images/carte/moutabbal-noix-grenade-480.webp",
             "large": "public/images/carte/moutabbal-noix-grenade-full.webp"
@@ -263,6 +279,9 @@
             {
               "amount": 900
             }
+          ],
+          "allergens": [
+            "sesame"
           ],
           "photo": {
             "small": "public/images/carte/houmous-basilic-480.webp",
@@ -293,6 +312,9 @@
               "amount": 800
             }
           ],
+          "allergens": [
+            "sesame"
+          ],
           "photo": {
             "small": "public/images/carte/houmous-betterave-480.webp",
             "large": "public/images/carte/houmous-betterave-full.webp"
@@ -321,6 +343,9 @@
             {
               "amount": 900
             }
+          ],
+          "allergens": [
+            "milk"
           ],
           "photo": {
             "small": "public/images/carte/labneh-makdous-480.webp",
@@ -351,6 +376,9 @@
               "amount": 900
             }
           ],
+          "allergens": [
+            "milk"
+          ],
           "photo": {
             "small": "public/images/carte/chankliche-480.webp",
             "large": "public/images/carte/chankliche-full.webp"
@@ -379,6 +407,9 @@
             {
               "amount": 1200
             }
+          ],
+          "allergens": [
+            "sesame"
           ],
           "featured": true,
           "site": {
@@ -441,6 +472,9 @@
             {
               "amount": 850
             }
+          ],
+          "allergens": [
+            "gluten"
           ],
           "photo": {
             "small": "public/images/carte/fattouche-480.webp",
@@ -508,6 +542,9 @@
               "amount": 1100
             }
           ],
+          "allergens": [
+            "sesame"
+          ],
           "photo": {
             "small": "public/images/carte/houmous-viande-480.webp",
             "large": "public/images/carte/houmous-viande-full.webp"
@@ -529,6 +566,9 @@
             {
               "amount": 1000
             }
+          ],
+          "allergens": [
+            "milk"
           ],
           "site": {
             "tags": [
@@ -647,6 +687,9 @@
             {
               "amount": 1500
             }
+          ],
+          "allergens": [
+            "sesame"
           ]
         },
         {
@@ -706,6 +749,10 @@
               "amount": 1800
             }
           ],
+          "allergens": [
+            "gluten",
+            "milk"
+          ],
           "photo": {
             "small": "public/images/carte/planche-beignets-480.webp",
             "large": "public/images/carte/planche-beignets-full.webp"
@@ -745,6 +792,9 @@
               "amount": 900
             }
           ],
+          "allergens": [
+            "gluten"
+          ],
           "photo": {
             "small": "public/images/carte/kebbe-viande-480.webp",
             "large": "public/images/carte/kebbe-viande-full.webp"
@@ -770,6 +820,9 @@
             {
               "amount": 900
             }
+          ],
+          "allergens": [
+            "gluten"
           ],
           "photo": {
             "small": "public/images/carte/kebbe-citrouille-480.webp",
@@ -800,6 +853,9 @@
               "amount": 900
             }
           ],
+          "allergens": [
+            "gluten"
+          ],
           "site": {
             "pieces": 3
           }
@@ -820,6 +876,9 @@
             {
               "amount": 800
             }
+          ],
+          "allergens": [
+            "gluten"
           ],
           "photo": {
             "small": "public/images/carte/kebbe-cup-480.webp",
@@ -845,6 +904,11 @@
             {
               "amount": 1200
             }
+          ],
+          "allergens": [
+            "gluten",
+            "milk",
+            "sesame"
           ],
           "site": {
             "pieces": 5
@@ -891,6 +955,11 @@
               "amount": 800
             }
           ],
+          "allergens": [
+            "gluten",
+            "eggs",
+            "milk"
+          ],
           "photo": {
             "small": "public/images/carte/samboussek-viande-480.webp",
             "large": "public/images/carte/samboussek-viande-full.webp"
@@ -917,6 +986,11 @@
               "amount": 800
             }
           ],
+          "allergens": [
+            "gluten",
+            "eggs",
+            "milk"
+          ],
           "site": {
             "pieces": 4,
             "tags": [
@@ -940,6 +1014,11 @@
             {
               "amount": 800
             }
+          ],
+          "allergens": [
+            "gluten",
+            "eggs",
+            "milk"
           ],
           "photo": {
             "small": "public/images/carte/rakakat-fromage-480.webp",
@@ -978,6 +1057,9 @@
             {
               "amount": 1900
             }
+          ],
+          "allergens": [
+            "milk"
           ]
         },
         {
@@ -1014,6 +1096,9 @@
             {
               "amount": 2400
             }
+          ],
+          "allergens": [
+            "milk"
           ],
           "photo": {
             "small": "public/images/carte/grillade-mixte-480.webp",
@@ -1140,6 +1225,9 @@
             {
               "amount": 1900
             }
+          ],
+          "allergens": [
+            "milk"
           ]
         },
         {
@@ -1158,6 +1246,9 @@
             {
               "amount": 2100
             }
+          ],
+          "allergens": [
+            "milk"
           ]
         },
         {
@@ -1176,6 +1267,9 @@
             {
               "amount": 2200
             }
+          ],
+          "allergens": [
+            "milk"
           ]
         },
         {
@@ -1194,6 +1288,9 @@
             {
               "amount": 1800
             }
+          ],
+          "allergens": [
+            "gluten"
           ],
           "photo": {
             "small": "public/images/carte/arayess-480.webp",
@@ -1327,6 +1424,9 @@
               "amount": 400
             }
           ],
+          "allergens": [
+            "gluten"
+          ],
           "photo": {
             "small": "public/images/carte/nammoura-480.webp",
             "large": "public/images/carte/nammoura-full.webp"
@@ -1348,6 +1448,10 @@
             {
               "amount": 450
             }
+          ],
+          "allergens": [
+            "gluten",
+            "milk"
           ],
           "photo": {
             "small": "public/images/carte/mouhalabiyeh-480.webp",
@@ -1374,6 +1478,10 @@
               "amount": 450
             }
           ],
+          "allergens": [
+            "gluten",
+            "milk"
+          ],
           "photo": {
             "small": "public/images/carte/baklawa-480.webp",
             "large": "public/images/carte/baklawa-full.webp"
@@ -1396,6 +1504,10 @@
               "amount": 500
             }
           ],
+          "allergens": [
+            "gluten",
+            "milk"
+          ],
           "photo": {
             "small": "public/images/carte/aych-el-saray-480.webp",
             "large": "public/images/carte/aych-el-saray-full.webp"
@@ -1417,6 +1529,10 @@
             {
               "amount": 700
             }
+          ],
+          "allergens": [
+            "gluten",
+            "milk"
           ],
           "photo": {
             "small": "public/images/carte/osmalliyeh-480.webp",
@@ -1442,6 +1558,10 @@
             {
               "amount": 700
             }
+          ],
+          "allergens": [
+            "gluten",
+            "milk"
           ]
         }
       ]
