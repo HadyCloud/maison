@@ -1,10 +1,9 @@
 import { expect, test } from "@playwright/test";
+import { site } from "@/config/site";
 import { expectNoA11yViolations } from "./axe";
 
-/** Reservations platform shown in section #reserver (same default as src/config/site.ts). */
-const PLATFORM = (
-  process.env.NEXT_PUBLIC_RESERVATIONS_URL || "https://reservations.hadyjomaa0.workers.dev"
-).replace(/\/+$/, "");
+/** Reservations platform shown in section #reserver. */
+const PLATFORM = site.reservations.url;
 const BOOKING = "/#reserver";
 
 test("reservation links point to the booking section, the phone stays a phone link", async ({ page }) => {

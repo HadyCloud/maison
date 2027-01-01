@@ -1,7 +1,7 @@
 import { Fragment } from "react";
 import { Arcade } from "@/components/ui/Arcade";
-import { Emphasis } from "@/components/ui/Emphasis";
 import { JsonLd } from "@/components/ui/JsonLd";
+import { TitleBand } from "@/components/ui/TitleBand";
 import { menu } from "@/content/menu";
 import type { Dictionary, Lang } from "@/i18n";
 import { menuText } from "@/lib/format";
@@ -22,17 +22,7 @@ export function MenuPage({ dict }: { dict: Dictionary }) {
 
   return (
     <>
-      <header className="theme-forest bg-surface pt-[calc(var(--header-h)+clamp(1.5rem,4vh,2.5rem))] pb-12 md:pb-14">
-        <div className="container-x mx-auto max-w-[calc(83rem+2*var(--gutter))] md:text-center">
-          <h1 className="display text-display text-fg">
-            <span className="block overflow-hidden pb-[0.08em]">
-              <span className="rise [animation-delay:120ms]">
-                <Emphasis text={dict.menuPage.title} />
-              </span>
-            </span>
-          </h1>
-        </div>
-      </header>
+      <TitleBand title={dict.menuPage.title} />
 
       <div className="theme-paper relative bg-surface pb-24">
         <Arcade className="text-paper" />

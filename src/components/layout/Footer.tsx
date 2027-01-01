@@ -3,7 +3,7 @@ import { Arcade } from "@/components/ui/Arcade";
 import { Logo } from "@/components/ui/Logo";
 import { type Dictionary, routes } from "@/i18n";
 
-/** Slim footer: logo, social links, sister venue, and the legal mentions as small print (no separate page). */
+/** Slim footer: logo, sister venue, and a small link to the legal page. */
 export function Footer({ dict }: { dict: Dictionary }) {
   const f = dict.footer;
   return (
@@ -18,9 +18,15 @@ export function Footer({ dict }: { dict: Dictionary }) {
 
         <p className="mt-5 text-muted text-sm">{f.sister}</p>
 
-        <p className="mt-5 border-rule border-t pt-4 text-muted text-xs">
-          © {new Date().getFullYear()} Maison L
-        </p>
+        <div className="mt-5 flex flex-wrap items-center gap-x-5 border-rule border-t pt-4 text-muted text-xs">
+          <p>© {new Date().getFullYear()} Maison L</p>
+          <TransitionLink
+            href={routes.legal}
+            className="-my-3 py-3 underline decoration-rule underline-offset-4 transition-colors duration-500 hover:text-fg"
+          >
+            {dict.legal.link}
+          </TransitionLink>
+        </div>
       </div>
     </footer>
   );
