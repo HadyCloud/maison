@@ -190,7 +190,7 @@ export const site = {
     rcs: "RCS Lille Métropole 922\u00a0730\u00a0023",
     vat: "FR07922730023",
     registeredOffice: "324 rue Léon Gambetta, 59000 Lille",
-    /** "Directeur de la publication": he represents DUO GHANTOUS, the company's president. */
+    /** "Directeur de la publication": the person who represents DUO GHANTOUS, the company's president. */
     publisher: "Jalal Ghantous",
     host: {
       name: "Cloudflare, Inc.",
