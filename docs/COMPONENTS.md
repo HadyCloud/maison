@@ -41,6 +41,7 @@ src/components/
                    Info · MapPlan · HomePage
             menu/  MenuPage · MenuSection · MenuItemRow · MenuTabs
                    Takeaway
+            legal/ LegalPage
 ```
 
 ## Revision (Oct 2026)

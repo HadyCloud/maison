@@ -83,8 +83,8 @@ export const site = {
     },
   },
 
-  /** Not confirmed for publication: hidden everywhere while null. */
-  email: null as string | null,
+  /** Shown on the legal page only: the law asks for an email address there. */
+  email: "restaurantmaisonl@gmail.com",
 
   /**
    * Opening hours per weekday (0 = Sunday). Google listing values.
@@ -178,21 +178,24 @@ export const site = {
     confirmed: false,
   },
 
+  /**
+   * The company behind the restaurant, shown on /mentions-legales. Checked on 1 Jan 2027 in the official register
+   * (https://annuaire-entreprises.data.gouv.fr/entreprise/922730023), the BODACC notice of 3 Dec 2026 and VIES.
+   * If the company's president changes, change `publisher`.
+   */
   legal: {
-    company: "SAS Maison L",
+    company: "ST.JOHN",
     form: "SAS",
-    capital: "2 000 €",
-    rcs: "RCS Lille Métropole 922 730 023",
+    capital: "2\u00a0000\u00a0€",
+    rcs: "RCS Lille Métropole 922\u00a0730\u00a0023",
     vat: "FR07922730023",
     registeredOffice: "324 rue Léon Gambetta, 59000 Lille",
-    representative: {
-      value: "Kamal Ghantous",
-      confirmed: false,
-      source: "Imprint de maison-l.eatbu.com (champs Prénom/Nom)",
-    } satisfies Checked<string>,
+    /** "Directeur de la publication": he represents DUO GHANTOUS, the company's president. */
+    publisher: "Jalal Ghantous",
     host: {
       name: "Cloudflare, Inc.",
-      address: "101 Townsend St, San Francisco, CA 94107, États-Unis",
+      address: "101 Townsend St., San Francisco, CA 94107, USA",
+      phone: "+1 (650) 319-8930",
       url: "https://www.cloudflare.com",
     },
   },

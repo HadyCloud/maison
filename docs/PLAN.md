@@ -58,3 +58,7 @@ The separate `/en` routes were removed. There is no hreflang or language alterna
 ## Revision (Oct 2026): quieter hero
 
 The opening-status line moved from the hero to a pill at the right end of the wood ticker (open/closed dot, Europe/Paris time). The "Défiler" hint, the hero tagline, the Signatures intro line and all Arabic dish names were removed.
+
+## Revision (Jan 2027): legal page
+
+The legal small print left the footer in Oct 2026, but a company's website must show it. It is back as its own page, `/mentions-legales`, in the three languages, with a small link at the bottom of every page. The facts are in `site.legal`; the texts are `legal` in `src/i18n`.

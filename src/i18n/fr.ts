@@ -91,15 +91,32 @@ export const fr = {
   footer: {
     sister: "La maison sœur\u00a0: Za'atar, boulangerie libanaise, 139 rue des Postes, 59000 Lille.",
     allergens: "Allergènes",
-    legalNotes: {
-      capital: "capital social",
-      office: "Siège\u00a0:",
-      publisher: "Directeur de la publication\u00a0:",
-      host: "Hébergeur\u00a0:",
-      privacy:
-        "Ce site n'utilise aucun traceur ni outil de mesure d'audience. Un cookie de préférence de langue n'est déposé que si vous changez de langue.",
-      map: "Plan © les contributeurs d'OpenStreetMap (ODbL).",
-    },
+  },
+  legal: {
+    link: "Mentions légales",
+    title: "Mentions *légales*",
+    metaTitle: "Mentions légales de Maison L, Lille",
+    metaDescription:
+      "Qui édite et qui héberge le site du restaurant Maison L à Lille, et ce que deviennent vos données.",
+    publisher: "Éditeur du site",
+    capital: "au capital de",
+    runs: ", qui exploite le restaurant Maison L.",
+    tradeName: "Nom commercial\u00a0:",
+    office: "Siège\u00a0:",
+    registration: "Immatriculation\u00a0:",
+    vat: "TVA\u00a0:",
+    phone: "Téléphone\u00a0:",
+    email: "Email\u00a0:",
+    director: "Directeur de la publication",
+    host: "Hébergeur",
+    data: "Données personnelles",
+    booking:
+      "La réservation en ligne passe par Locabey, qui traite vos données pour le compte du restaurant. Les données utilisées, leur durée de conservation et vos droits sont expliqués dans sa",
+    policy: "politique de confidentialité",
+    map: "Le plan vient d'OpenStreetMap, qui reçoit votre adresse IP quand il s'affiche.",
+    cookies: "Cookies",
+    cookiesText:
+      "Ce site n'utilise aucun cookie publicitaire ni de mesure d'audience. Si vous changez de langue, un cookie garde votre choix pendant un an.",
   },
   menuPage: {
     title: "La *Carte*",

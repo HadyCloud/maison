@@ -92,15 +92,32 @@ export const en = {
   footer: {
     sister: "The sister house: Za'atar, Lebanese bakery, 139 rue des Postes, 59000 Lille.",
     allergens: "Allergens",
-    legalNotes: {
-      capital: "share capital",
-      office: "Registered office:",
-      publisher: "Publisher:",
-      host: "Hosting:",
-      privacy:
-        "This site uses no trackers and no analytics. A language-preference cookie is set only if you change language.",
-      map: "Map © OpenStreetMap contributors (ODbL).",
-    },
+  },
+  legal: {
+    link: "Legal notice",
+    title: "Legal *notice*",
+    metaTitle: "Legal notice of Maison L, Lille",
+    metaDescription:
+      "Who publishes and hosts the website of the restaurant Maison L in Lille, and what happens to your data.",
+    publisher: "Publisher",
+    capital: "with a share capital of",
+    runs: ", which runs the restaurant Maison L.",
+    tradeName: "Trade name:",
+    office: "Registered office:",
+    registration: "Registration:",
+    vat: "VAT:",
+    phone: "Phone:",
+    email: "Email:",
+    director: "Publication director",
+    host: "Hosting",
+    data: "Personal data",
+    booking:
+      "Online booking goes through Locabey, which handles your details on behalf of the restaurant. What is used, how long it is kept and your rights are explained (in French) in its",
+    policy: "privacy policy",
+    map: "The map comes from OpenStreetMap, which receives your IP address when it is displayed.",
+    cookies: "Cookies",
+    cookiesText:
+      "This site uses no advertising or analytics cookies. If you change language, one cookie keeps your choice for a year.",
   },
   menuPage: {
     title: "The *Menu*",
